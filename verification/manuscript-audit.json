@@ -1,0 +1,14 @@
+{
+  "verified": true,
+  "manuscript": "experiments.tex",
+  "scored_records": 18900,
+  "source_prediction_identity": "18900 keys/gold/prediction/subset match",
+  "table1_rows_8_metrics": 21,
+  "table2_rows": 9,
+  "table3_rows_8_metrics_and_delta": 12,
+  "table3_strata_rows": 3,
+  "table6_rows": 27,
+  "paired_tests": 16,
+  "narrative_p_value_links": 9,
+  "model_calls": 0
+}

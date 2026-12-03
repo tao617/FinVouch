@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the FinVouch manuscript when using these materials."
+type: software
+title: "FinVouch: Financial Claim Verification over Long Filings via Structure-Aware Retrieval Routing and Dimension-Aligned Reasoning"
+version: 1.0.0
+date-released: 2026-12-03
+repository-code: "https://github.com/tao617/FinVouch"
+url: "https://github.com/tao617/FinVouch/releases/tag/v1.0.0"
+license: MIT
+authors:
+  - family-names: Bi
+    given-names: Zhen
+  - family-names: Tao
+    given-names: Xin
+  - family-names: Chen
+    given-names: XueShu
+  - family-names: Shen
+    given-names: Qing
+  - family-names: Zhao
+    given-names: Kang

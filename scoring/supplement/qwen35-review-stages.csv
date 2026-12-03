@@ -1,0 +1,1401 @@
+configuration,example_id,independently_checked,conditionally_reviewed
+Full,ie-val-0,1,1
+Full,ie-val-1,1,0
+Full,ie-val-10,1,1
+Full,ie-val-100,1,0
+Full,ie-val-101,1,1
+Full,ie-val-102,1,1
+Full,ie-val-103,1,1
+Full,ie-val-104,1,0
+Full,ie-val-105,1,0
+Full,ie-val-106,1,0
+Full,ie-val-107,1,0
+Full,ie-val-108,1,0
+Full,ie-val-109,1,0
+Full,ie-val-11,1,1
+Full,ie-val-110,1,1
+Full,ie-val-111,1,1
+Full,ie-val-112,1,0
+Full,ie-val-113,1,1
+Full,ie-val-114,1,1
+Full,ie-val-115,1,0
+Full,ie-val-116,1,0
+Full,ie-val-117,1,0
+Full,ie-val-118,1,0
+Full,ie-val-119,1,0
+Full,ie-val-12,1,1
+Full,ie-val-120,1,0
+Full,ie-val-121,1,0
+Full,ie-val-122,1,1
+Full,ie-val-123,1,0
+Full,ie-val-124,1,1
+Full,ie-val-125,1,0
+Full,ie-val-126,1,0
+Full,ie-val-127,1,0
+Full,ie-val-128,1,0
+Full,ie-val-129,1,0
+Full,ie-val-13,1,1
+Full,ie-val-130,1,0
+Full,ie-val-131,1,0
+Full,ie-val-132,1,0
+Full,ie-val-133,1,0
+Full,ie-val-134,1,0
+Full,ie-val-135,1,1
+Full,ie-val-136,1,0
+Full,ie-val-137,1,0
+Full,ie-val-138,1,0
+Full,ie-val-139,1,0
+Full,ie-val-14,1,1
+Full,ie-val-140,1,0
+Full,ie-val-141,1,0
+Full,ie-val-142,1,0
+Full,ie-val-143,1,0
+Full,ie-val-144,1,0
+Full,ie-val-145,1,0
+Full,ie-val-146,1,0
+Full,ie-val-147,1,1
+Full,ie-val-148,1,0
+Full,ie-val-149,1,0
+Full,ie-val-15,1,0
+Full,ie-val-150,1,0
+Full,ie-val-151,1,0
+Full,ie-val-152,1,0
+Full,ie-val-153,1,0
+Full,ie-val-154,1,0
+Full,ie-val-155,1,0
+Full,ie-val-156,1,0
+Full,ie-val-157,1,0
+Full,ie-val-158,1,0
+Full,ie-val-159,1,0
+Full,ie-val-16,1,1
+Full,ie-val-160,1,0
+Full,ie-val-161,1,0
+Full,ie-val-162,1,0
+Full,ie-val-163,1,0
+Full,ie-val-164,1,0
+Full,ie-val-165,1,0
+Full,ie-val-166,1,0
+Full,ie-val-167,1,0
+Full,ie-val-168,1,1
+Full,ie-val-169,1,0
+Full,ie-val-17,1,1
+Full,ie-val-170,1,0
+Full,ie-val-171,1,0
+Full,ie-val-172,1,0
+Full,ie-val-173,1,0
+Full,ie-val-174,1,0
+Full,ie-val-175,1,0
+Full,ie-val-176,1,0
+Full,ie-val-177,1,0
+Full,ie-val-178,1,0
+Full,ie-val-179,1,0
+Full,ie-val-18,1,1
+Full,ie-val-180,1,0
+Full,ie-val-181,1,1
+Full,ie-val-182,1,0
+Full,ie-val-183,1,0
+Full,ie-val-184,1,0
+Full,ie-val-185,1,0
+Full,ie-val-186,1,0
+Full,ie-val-187,1,0
+Full,ie-val-188,1,0
+Full,ie-val-189,1,0
+Full,ie-val-19,1,1
+Full,ie-val-190,1,0
+Full,ie-val-191,1,0
+Full,ie-val-192,1,0
+Full,ie-val-193,1,0
+Full,ie-val-194,1,0
+Full,ie-val-195,1,0
+Full,ie-val-196,1,0
+Full,ie-val-197,1,0
+Full,ie-val-198,1,0
+Full,ie-val-199,1,0
+Full,ie-val-2,1,0
+Full,ie-val-20,1,0
+Full,ie-val-200,1,0
+Full,ie-val-201,1,1
+Full,ie-val-202,1,0
+Full,ie-val-203,1,0
+Full,ie-val-204,1,0
+Full,ie-val-205,1,0
+Full,ie-val-206,1,0
+Full,ie-val-207,1,0
+Full,ie-val-208,1,1
+Full,ie-val-209,1,0
+Full,ie-val-21,1,1
+Full,ie-val-210,1,0
+Full,ie-val-211,1,0
+Full,ie-val-212,1,0
+Full,ie-val-213,1,0
+Full,ie-val-214,1,0
+Full,ie-val-215,1,0
+Full,ie-val-216,1,0
+Full,ie-val-217,1,0
+Full,ie-val-218,1,0
+Full,ie-val-219,1,0
+Full,ie-val-22,1,1
+Full,ie-val-220,1,0
+Full,ie-val-221,1,0
+Full,ie-val-222,1,0
+Full,ie-val-223,1,0
+Full,ie-val-224,1,0
+Full,ie-val-225,1,0
+Full,ie-val-226,1,0
+Full,ie-val-227,1,0
+Full,ie-val-228,1,0
+Full,ie-val-229,1,0
+Full,ie-val-23,1,1
+Full,ie-val-230,1,0
+Full,ie-val-231,1,0
+Full,ie-val-232,1,0
+Full,ie-val-233,1,0
+Full,ie-val-234,1,0
+Full,ie-val-235,1,0
+Full,ie-val-236,1,0
+Full,ie-val-237,1,0
+Full,ie-val-238,1,0
+Full,ie-val-239,1,0
+Full,ie-val-24,1,1
+Full,ie-val-240,1,0
+Full,ie-val-241,1,0
+Full,ie-val-242,1,0
+Full,ie-val-243,1,0
+Full,ie-val-244,1,0
+Full,ie-val-245,1,0
+Full,ie-val-246,1,0
+Full,ie-val-247,1,0
+Full,ie-val-248,1,0
+Full,ie-val-249,1,0
+Full,ie-val-25,1,1
+Full,ie-val-26,1,1
+Full,ie-val-27,1,1
+Full,ie-val-28,1,0
+Full,ie-val-29,1,1
+Full,ie-val-3,1,1
+Full,ie-val-30,1,1
+Full,ie-val-31,1,1
+Full,ie-val-32,1,1
+Full,ie-val-33,1,0
+Full,ie-val-34,1,1
+Full,ie-val-35,1,1
+Full,ie-val-36,1,1
+Full,ie-val-37,1,1
+Full,ie-val-38,1,1
+Full,ie-val-39,1,1
+Full,ie-val-4,1,0
+Full,ie-val-40,1,0
+Full,ie-val-41,1,1
+Full,ie-val-42,1,0
+Full,ie-val-43,1,1
+Full,ie-val-44,1,1
+Full,ie-val-45,1,1
+Full,ie-val-46,1,1
+Full,ie-val-47,1,0
+Full,ie-val-48,1,0
+Full,ie-val-49,1,0
+Full,ie-val-5,1,1
+Full,ie-val-50,1,0
+Full,ie-val-51,1,1
+Full,ie-val-52,1,0
+Full,ie-val-53,1,1
+Full,ie-val-54,1,1
+Full,ie-val-55,1,1
+Full,ie-val-56,1,1
+Full,ie-val-57,1,1
+Full,ie-val-58,1,0
+Full,ie-val-59,1,1
+Full,ie-val-6,1,1
+Full,ie-val-60,1,1
+Full,ie-val-61,1,1
+Full,ie-val-62,1,0
+Full,ie-val-63,1,1
+Full,ie-val-64,1,0
+Full,ie-val-65,1,0
+Full,ie-val-66,1,0
+Full,ie-val-67,1,1
+Full,ie-val-68,1,1
+Full,ie-val-69,1,1
+Full,ie-val-7,1,0
+Full,ie-val-70,1,1
+Full,ie-val-71,1,0
+Full,ie-val-72,1,1
+Full,ie-val-73,1,0
+Full,ie-val-74,1,0
+Full,ie-val-75,1,1
+Full,ie-val-76,1,1
+Full,ie-val-77,1,0
+Full,ie-val-78,1,0
+Full,ie-val-79,1,1
+Full,ie-val-8,1,1
+Full,ie-val-80,1,1
+Full,ie-val-81,1,1
+Full,ie-val-82,1,1
+Full,ie-val-83,1,0
+Full,ie-val-84,1,0
+Full,ie-val-85,1,0
+Full,ie-val-86,1,0
+Full,ie-val-87,1,0
+Full,ie-val-88,1,1
+Full,ie-val-89,1,0
+Full,ie-val-9,1,0
+Full,ie-val-90,1,1
+Full,ie-val-91,1,0
+Full,ie-val-92,1,1
+Full,ie-val-93,1,1
+Full,ie-val-94,1,1
+Full,ie-val-95,1,0
+Full,ie-val-96,1,1
+Full,ie-val-97,1,0
+Full,ie-val-98,1,1
+Full,ie-val-99,1,0
+Full,knowledge-val-0,1,0
+Full,knowledge-val-1,1,0
+Full,knowledge-val-10,1,0
+Full,knowledge-val-100,1,1
+Full,knowledge-val-101,1,1
+Full,knowledge-val-102,1,1
+Full,knowledge-val-103,1,0
+Full,knowledge-val-104,1,0
+Full,knowledge-val-105,1,0
+Full,knowledge-val-106,1,1
+Full,knowledge-val-107,1,1
+Full,knowledge-val-108,1,0
+Full,knowledge-val-109,1,1
+Full,knowledge-val-11,1,0
+Full,knowledge-val-110,1,1
+Full,knowledge-val-111,1,1
+Full,knowledge-val-112,1,1
+Full,knowledge-val-113,1,0
+Full,knowledge-val-114,1,0
+Full,knowledge-val-115,1,1
+Full,knowledge-val-116,1,1
+Full,knowledge-val-117,1,0
+Full,knowledge-val-118,1,0
+Full,knowledge-val-119,1,0
+Full,knowledge-val-12,1,0
+Full,knowledge-val-120,1,1
+Full,knowledge-val-121,1,0
+Full,knowledge-val-122,1,1
+Full,knowledge-val-123,1,1
+Full,knowledge-val-124,1,0
+Full,knowledge-val-125,1,0
+Full,knowledge-val-126,1,1
+Full,knowledge-val-127,1,1
+Full,knowledge-val-128,1,1
+Full,knowledge-val-129,1,0
+Full,knowledge-val-13,1,1
+Full,knowledge-val-130,1,1
+Full,knowledge-val-131,1,0
+Full,knowledge-val-132,1,1
+Full,knowledge-val-133,1,0
+Full,knowledge-val-134,1,0
+Full,knowledge-val-135,1,0
+Full,knowledge-val-136,1,1
+Full,knowledge-val-137,1,1
+Full,knowledge-val-138,1,1
+Full,knowledge-val-139,1,1
+Full,knowledge-val-14,1,0
+Full,knowledge-val-140,1,0
+Full,knowledge-val-141,1,1
+Full,knowledge-val-142,1,1
+Full,knowledge-val-143,1,0
+Full,knowledge-val-144,1,0
+Full,knowledge-val-145,1,1
+Full,knowledge-val-146,1,0
+Full,knowledge-val-147,1,0
+Full,knowledge-val-148,1,1
+Full,knowledge-val-149,1,1
+Full,knowledge-val-15,1,0
+Full,knowledge-val-150,1,0
+Full,knowledge-val-151,1,0
+Full,knowledge-val-152,1,1
+Full,knowledge-val-153,1,0
+Full,knowledge-val-154,1,0
+Full,knowledge-val-155,1,1
+Full,knowledge-val-156,1,1
+Full,knowledge-val-157,1,0
+Full,knowledge-val-158,1,0
+Full,knowledge-val-159,1,1
+Full,knowledge-val-16,1,0
+Full,knowledge-val-160,1,1
+Full,knowledge-val-161,1,0
+Full,knowledge-val-162,1,1
+Full,knowledge-val-163,1,0
+Full,knowledge-val-164,1,0
+Full,knowledge-val-165,1,0
+Full,knowledge-val-166,1,0
+Full,knowledge-val-167,1,1
+Full,knowledge-val-168,1,0
+Full,knowledge-val-169,1,0
+Full,knowledge-val-17,1,0
+Full,knowledge-val-170,1,0
+Full,knowledge-val-171,1,0
+Full,knowledge-val-172,1,1
+Full,knowledge-val-173,1,0
+Full,knowledge-val-174,1,0
+Full,knowledge-val-175,1,1
+Full,knowledge-val-176,1,1
+Full,knowledge-val-177,1,1
+Full,knowledge-val-178,1,0
+Full,knowledge-val-179,1,0
+Full,knowledge-val-18,1,0
+Full,knowledge-val-180,1,0
+Full,knowledge-val-181,1,0
+Full,knowledge-val-182,1,0
+Full,knowledge-val-183,1,1
+Full,knowledge-val-184,1,0
+Full,knowledge-val-185,1,0
+Full,knowledge-val-186,1,1
+Full,knowledge-val-187,1,0
+Full,knowledge-val-188,1,1
+Full,knowledge-val-189,1,1
+Full,knowledge-val-19,1,0
+Full,knowledge-val-190,1,1
+Full,knowledge-val-191,1,0
+Full,knowledge-val-192,1,0
+Full,knowledge-val-193,1,1
+Full,knowledge-val-194,1,1
+Full,knowledge-val-195,1,1
+Full,knowledge-val-196,1,1
+Full,knowledge-val-197,1,0
+Full,knowledge-val-198,1,0
+Full,knowledge-val-199,1,1
+Full,knowledge-val-2,1,0
+Full,knowledge-val-20,1,0
+Full,knowledge-val-21,1,0
+Full,knowledge-val-22,1,0
+Full,knowledge-val-23,1,1
+Full,knowledge-val-24,1,0
+Full,knowledge-val-25,1,0
+Full,knowledge-val-26,1,0
+Full,knowledge-val-27,1,0
+Full,knowledge-val-28,1,0
+Full,knowledge-val-29,1,0
+Full,knowledge-val-3,1,0
+Full,knowledge-val-30,1,0
+Full,knowledge-val-31,1,0
+Full,knowledge-val-32,1,0
+Full,knowledge-val-33,1,0
+Full,knowledge-val-34,1,0
+Full,knowledge-val-35,1,0
+Full,knowledge-val-36,1,0
+Full,knowledge-val-37,1,0
+Full,knowledge-val-38,1,0
+Full,knowledge-val-39,1,0
+Full,knowledge-val-4,1,0
+Full,knowledge-val-40,1,0
+Full,knowledge-val-41,1,0
+Full,knowledge-val-42,1,0
+Full,knowledge-val-43,1,0
+Full,knowledge-val-44,1,0
+Full,knowledge-val-45,1,0
+Full,knowledge-val-46,1,0
+Full,knowledge-val-47,1,0
+Full,knowledge-val-48,1,0
+Full,knowledge-val-49,1,0
+Full,knowledge-val-5,1,0
+Full,knowledge-val-50,1,0
+Full,knowledge-val-51,1,0
+Full,knowledge-val-52,1,0
+Full,knowledge-val-53,1,0
+Full,knowledge-val-54,1,0
+Full,knowledge-val-55,1,0
+Full,knowledge-val-56,1,0
+Full,knowledge-val-57,1,0
+Full,knowledge-val-58,1,0
+Full,knowledge-val-59,1,0
+Full,knowledge-val-6,1,0
+Full,knowledge-val-60,1,1
+Full,knowledge-val-61,1,0
+Full,knowledge-val-62,1,0
+Full,knowledge-val-63,1,0
+Full,knowledge-val-64,1,0
+Full,knowledge-val-65,1,0
+Full,knowledge-val-66,1,0
+Full,knowledge-val-67,1,0
+Full,knowledge-val-68,1,0
+Full,knowledge-val-69,1,0
+Full,knowledge-val-7,1,0
+Full,knowledge-val-70,1,0
+Full,knowledge-val-71,1,0
+Full,knowledge-val-72,1,0
+Full,knowledge-val-73,1,0
+Full,knowledge-val-74,1,0
+Full,knowledge-val-75,1,0
+Full,knowledge-val-76,1,0
+Full,knowledge-val-77,1,0
+Full,knowledge-val-78,1,0
+Full,knowledge-val-79,1,0
+Full,knowledge-val-8,1,0
+Full,knowledge-val-80,1,0
+Full,knowledge-val-81,1,0
+Full,knowledge-val-82,1,1
+Full,knowledge-val-83,1,0
+Full,knowledge-val-84,1,0
+Full,knowledge-val-85,1,0
+Full,knowledge-val-86,1,0
+Full,knowledge-val-87,1,0
+Full,knowledge-val-88,1,0
+Full,knowledge-val-89,1,0
+Full,knowledge-val-9,1,1
+Full,knowledge-val-90,1,0
+Full,knowledge-val-91,1,0
+Full,knowledge-val-92,1,0
+Full,knowledge-val-93,1,0
+Full,knowledge-val-94,1,0
+Full,knowledge-val-95,1,0
+Full,knowledge-val-96,1,0
+Full,knowledge-val-97,1,0
+Full,knowledge-val-98,1,0
+Full,knowledge-val-99,1,0
+Full,numeric-val-0,1,0
+Full,numeric-val-1,1,1
+Full,numeric-val-10,1,0
+Full,numeric-val-100,1,0
+Full,numeric-val-101,1,0
+Full,numeric-val-102,1,0
+Full,numeric-val-103,1,1
+Full,numeric-val-104,1,0
+Full,numeric-val-105,1,0
+Full,numeric-val-106,1,1
+Full,numeric-val-107,1,1
+Full,numeric-val-108,1,1
+Full,numeric-val-109,1,0
+Full,numeric-val-11,1,0
+Full,numeric-val-110,1,1
+Full,numeric-val-111,1,0
+Full,numeric-val-112,1,1
+Full,numeric-val-113,1,0
+Full,numeric-val-114,1,1
+Full,numeric-val-115,1,0
+Full,numeric-val-116,1,0
+Full,numeric-val-117,1,0
+Full,numeric-val-118,1,1
+Full,numeric-val-119,1,1
+Full,numeric-val-12,1,1
+Full,numeric-val-120,1,0
+Full,numeric-val-121,1,0
+Full,numeric-val-122,1,0
+Full,numeric-val-123,1,0
+Full,numeric-val-124,1,1
+Full,numeric-val-125,1,1
+Full,numeric-val-126,1,0
+Full,numeric-val-127,1,1
+Full,numeric-val-128,1,0
+Full,numeric-val-129,1,1
+Full,numeric-val-13,1,1
+Full,numeric-val-130,1,0
+Full,numeric-val-131,1,0
+Full,numeric-val-132,1,0
+Full,numeric-val-133,1,0
+Full,numeric-val-134,1,0
+Full,numeric-val-135,1,0
+Full,numeric-val-136,1,0
+Full,numeric-val-137,1,1
+Full,numeric-val-138,1,0
+Full,numeric-val-139,1,0
+Full,numeric-val-14,1,0
+Full,numeric-val-140,1,0
+Full,numeric-val-141,1,0
+Full,numeric-val-142,1,0
+Full,numeric-val-143,1,0
+Full,numeric-val-144,1,0
+Full,numeric-val-145,1,0
+Full,numeric-val-146,1,0
+Full,numeric-val-147,1,0
+Full,numeric-val-148,1,0
+Full,numeric-val-149,1,0
+Full,numeric-val-15,1,0
+Full,numeric-val-150,1,0
+Full,numeric-val-151,1,0
+Full,numeric-val-152,1,0
+Full,numeric-val-153,1,1
+Full,numeric-val-154,1,0
+Full,numeric-val-155,1,0
+Full,numeric-val-156,1,0
+Full,numeric-val-157,1,0
+Full,numeric-val-158,1,1
+Full,numeric-val-159,1,0
+Full,numeric-val-16,1,1
+Full,numeric-val-160,1,0
+Full,numeric-val-161,1,0
+Full,numeric-val-162,1,0
+Full,numeric-val-163,1,0
+Full,numeric-val-164,1,0
+Full,numeric-val-165,1,0
+Full,numeric-val-166,1,0
+Full,numeric-val-167,1,0
+Full,numeric-val-168,1,0
+Full,numeric-val-169,1,0
+Full,numeric-val-17,1,1
+Full,numeric-val-170,1,1
+Full,numeric-val-171,1,0
+Full,numeric-val-172,1,0
+Full,numeric-val-173,1,0
+Full,numeric-val-174,1,0
+Full,numeric-val-175,1,0
+Full,numeric-val-176,1,1
+Full,numeric-val-177,1,0
+Full,numeric-val-178,1,0
+Full,numeric-val-179,1,0
+Full,numeric-val-18,1,1
+Full,numeric-val-180,1,0
+Full,numeric-val-181,1,0
+Full,numeric-val-182,1,0
+Full,numeric-val-183,1,0
+Full,numeric-val-184,1,0
+Full,numeric-val-185,1,0
+Full,numeric-val-186,1,0
+Full,numeric-val-187,1,0
+Full,numeric-val-188,1,0
+Full,numeric-val-189,1,0
+Full,numeric-val-19,1,0
+Full,numeric-val-190,1,0
+Full,numeric-val-191,1,0
+Full,numeric-val-192,1,0
+Full,numeric-val-193,1,0
+Full,numeric-val-194,1,0
+Full,numeric-val-195,1,0
+Full,numeric-val-196,1,0
+Full,numeric-val-197,1,0
+Full,numeric-val-198,1,0
+Full,numeric-val-199,1,0
+Full,numeric-val-2,1,1
+Full,numeric-val-20,1,1
+Full,numeric-val-200,1,0
+Full,numeric-val-201,1,0
+Full,numeric-val-202,1,0
+Full,numeric-val-203,1,0
+Full,numeric-val-204,1,0
+Full,numeric-val-205,1,0
+Full,numeric-val-206,1,0
+Full,numeric-val-207,1,0
+Full,numeric-val-208,1,0
+Full,numeric-val-209,1,0
+Full,numeric-val-21,1,1
+Full,numeric-val-210,1,0
+Full,numeric-val-211,1,0
+Full,numeric-val-212,1,0
+Full,numeric-val-213,1,1
+Full,numeric-val-214,1,0
+Full,numeric-val-215,1,0
+Full,numeric-val-216,1,0
+Full,numeric-val-217,1,0
+Full,numeric-val-218,1,0
+Full,numeric-val-219,1,1
+Full,numeric-val-22,1,1
+Full,numeric-val-220,1,0
+Full,numeric-val-221,1,0
+Full,numeric-val-222,1,0
+Full,numeric-val-223,1,0
+Full,numeric-val-224,1,0
+Full,numeric-val-225,1,0
+Full,numeric-val-226,1,0
+Full,numeric-val-227,1,0
+Full,numeric-val-228,1,0
+Full,numeric-val-229,1,0
+Full,numeric-val-23,1,0
+Full,numeric-val-230,1,1
+Full,numeric-val-231,1,0
+Full,numeric-val-232,1,0
+Full,numeric-val-233,1,0
+Full,numeric-val-234,1,0
+Full,numeric-val-235,1,1
+Full,numeric-val-236,1,0
+Full,numeric-val-237,1,0
+Full,numeric-val-238,1,0
+Full,numeric-val-239,1,0
+Full,numeric-val-24,1,1
+Full,numeric-val-240,1,0
+Full,numeric-val-241,1,0
+Full,numeric-val-242,1,0
+Full,numeric-val-243,1,0
+Full,numeric-val-244,1,0
+Full,numeric-val-245,1,0
+Full,numeric-val-246,1,0
+Full,numeric-val-247,1,0
+Full,numeric-val-248,1,0
+Full,numeric-val-249,1,0
+Full,numeric-val-25,1,0
+Full,numeric-val-26,1,0
+Full,numeric-val-27,1,0
+Full,numeric-val-28,1,1
+Full,numeric-val-29,1,0
+Full,numeric-val-3,1,0
+Full,numeric-val-30,1,0
+Full,numeric-val-31,1,0
+Full,numeric-val-32,1,0
+Full,numeric-val-33,1,0
+Full,numeric-val-34,1,0
+Full,numeric-val-35,1,0
+Full,numeric-val-36,1,0
+Full,numeric-val-37,1,1
+Full,numeric-val-38,1,0
+Full,numeric-val-39,1,1
+Full,numeric-val-4,1,0
+Full,numeric-val-40,1,0
+Full,numeric-val-41,1,1
+Full,numeric-val-42,1,0
+Full,numeric-val-43,1,0
+Full,numeric-val-44,1,0
+Full,numeric-val-45,1,0
+Full,numeric-val-46,1,0
+Full,numeric-val-47,1,0
+Full,numeric-val-48,1,0
+Full,numeric-val-49,1,1
+Full,numeric-val-5,1,0
+Full,numeric-val-50,1,0
+Full,numeric-val-51,1,0
+Full,numeric-val-52,1,1
+Full,numeric-val-53,1,0
+Full,numeric-val-54,1,1
+Full,numeric-val-55,1,1
+Full,numeric-val-56,1,0
+Full,numeric-val-57,1,0
+Full,numeric-val-58,1,0
+Full,numeric-val-59,1,0
+Full,numeric-val-6,1,0
+Full,numeric-val-60,1,0
+Full,numeric-val-61,1,1
+Full,numeric-val-62,1,0
+Full,numeric-val-63,1,0
+Full,numeric-val-64,1,0
+Full,numeric-val-65,1,0
+Full,numeric-val-66,1,0
+Full,numeric-val-67,1,1
+Full,numeric-val-68,1,1
+Full,numeric-val-69,1,0
+Full,numeric-val-7,1,1
+Full,numeric-val-70,1,0
+Full,numeric-val-71,1,0
+Full,numeric-val-72,1,1
+Full,numeric-val-73,1,0
+Full,numeric-val-74,1,1
+Full,numeric-val-75,1,0
+Full,numeric-val-76,1,0
+Full,numeric-val-77,1,1
+Full,numeric-val-78,1,0
+Full,numeric-val-79,1,1
+Full,numeric-val-8,1,1
+Full,numeric-val-80,1,0
+Full,numeric-val-81,1,1
+Full,numeric-val-82,1,1
+Full,numeric-val-83,1,1
+Full,numeric-val-84,1,1
+Full,numeric-val-85,1,0
+Full,numeric-val-86,1,1
+Full,numeric-val-87,1,1
+Full,numeric-val-88,1,0
+Full,numeric-val-89,1,0
+Full,numeric-val-9,1,1
+Full,numeric-val-90,1,1
+Full,numeric-val-91,1,0
+Full,numeric-val-92,1,0
+Full,numeric-val-93,1,0
+Full,numeric-val-94,1,0
+Full,numeric-val-95,1,1
+Full,numeric-val-96,1,0
+Full,numeric-val-97,1,0
+Full,numeric-val-98,1,0
+Full,numeric-val-99,1,0
+w/o Verifier,ie-val-0,1,1
+w/o Verifier,ie-val-1,1,0
+w/o Verifier,ie-val-10,1,1
+w/o Verifier,ie-val-100,1,0
+w/o Verifier,ie-val-101,1,1
+w/o Verifier,ie-val-102,1,1
+w/o Verifier,ie-val-103,1,1
+w/o Verifier,ie-val-104,1,0
+w/o Verifier,ie-val-105,1,0
+w/o Verifier,ie-val-106,1,0
+w/o Verifier,ie-val-107,1,0
+w/o Verifier,ie-val-108,1,0
+w/o Verifier,ie-val-109,1,0
+w/o Verifier,ie-val-11,1,1
+w/o Verifier,ie-val-110,1,1
+w/o Verifier,ie-val-111,1,1
+w/o Verifier,ie-val-112,1,0
+w/o Verifier,ie-val-113,1,1
+w/o Verifier,ie-val-114,1,1
+w/o Verifier,ie-val-115,1,1
+w/o Verifier,ie-val-116,1,0
+w/o Verifier,ie-val-117,1,0
+w/o Verifier,ie-val-118,1,0
+w/o Verifier,ie-val-119,1,0
+w/o Verifier,ie-val-12,1,1
+w/o Verifier,ie-val-120,1,1
+w/o Verifier,ie-val-121,1,1
+w/o Verifier,ie-val-122,1,1
+w/o Verifier,ie-val-123,1,1
+w/o Verifier,ie-val-124,1,1
+w/o Verifier,ie-val-125,1,0
+w/o Verifier,ie-val-126,1,0
+w/o Verifier,ie-val-127,1,0
+w/o Verifier,ie-val-128,1,0
+w/o Verifier,ie-val-129,1,0
+w/o Verifier,ie-val-13,1,1
+w/o Verifier,ie-val-130,1,0
+w/o Verifier,ie-val-131,1,0
+w/o Verifier,ie-val-132,1,0
+w/o Verifier,ie-val-133,1,0
+w/o Verifier,ie-val-134,1,0
+w/o Verifier,ie-val-135,1,1
+w/o Verifier,ie-val-136,1,0
+w/o Verifier,ie-val-137,1,0
+w/o Verifier,ie-val-138,1,0
+w/o Verifier,ie-val-139,1,0
+w/o Verifier,ie-val-14,1,1
+w/o Verifier,ie-val-140,1,0
+w/o Verifier,ie-val-141,1,0
+w/o Verifier,ie-val-142,1,0
+w/o Verifier,ie-val-143,1,0
+w/o Verifier,ie-val-144,1,0
+w/o Verifier,ie-val-145,1,0
+w/o Verifier,ie-val-146,1,0
+w/o Verifier,ie-val-147,1,1
+w/o Verifier,ie-val-148,1,0
+w/o Verifier,ie-val-149,1,0
+w/o Verifier,ie-val-15,1,0
+w/o Verifier,ie-val-150,1,0
+w/o Verifier,ie-val-151,1,0
+w/o Verifier,ie-val-152,1,0
+w/o Verifier,ie-val-153,1,0
+w/o Verifier,ie-val-154,1,0
+w/o Verifier,ie-val-155,1,0
+w/o Verifier,ie-val-156,1,0
+w/o Verifier,ie-val-157,1,0
+w/o Verifier,ie-val-158,1,0
+w/o Verifier,ie-val-159,1,0
+w/o Verifier,ie-val-16,1,1
+w/o Verifier,ie-val-160,1,0
+w/o Verifier,ie-val-161,1,0
+w/o Verifier,ie-val-162,1,0
+w/o Verifier,ie-val-163,1,0
+w/o Verifier,ie-val-164,1,0
+w/o Verifier,ie-val-165,1,0
+w/o Verifier,ie-val-166,1,0
+w/o Verifier,ie-val-167,1,0
+w/o Verifier,ie-val-168,1,1
+w/o Verifier,ie-val-169,1,0
+w/o Verifier,ie-val-17,1,1
+w/o Verifier,ie-val-170,1,0
+w/o Verifier,ie-val-171,1,0
+w/o Verifier,ie-val-172,1,0
+w/o Verifier,ie-val-173,1,0
+w/o Verifier,ie-val-174,1,0
+w/o Verifier,ie-val-175,1,0
+w/o Verifier,ie-val-176,1,0
+w/o Verifier,ie-val-177,1,0
+w/o Verifier,ie-val-178,1,0
+w/o Verifier,ie-val-179,1,0
+w/o Verifier,ie-val-18,1,1
+w/o Verifier,ie-val-180,1,0
+w/o Verifier,ie-val-181,1,1
+w/o Verifier,ie-val-182,1,0
+w/o Verifier,ie-val-183,1,0
+w/o Verifier,ie-val-184,1,0
+w/o Verifier,ie-val-185,1,0
+w/o Verifier,ie-val-186,1,0
+w/o Verifier,ie-val-187,1,0
+w/o Verifier,ie-val-188,1,0
+w/o Verifier,ie-val-189,1,0
+w/o Verifier,ie-val-19,1,1
+w/o Verifier,ie-val-190,1,0
+w/o Verifier,ie-val-191,1,0
+w/o Verifier,ie-val-192,1,0
+w/o Verifier,ie-val-193,1,1
+w/o Verifier,ie-val-194,1,0
+w/o Verifier,ie-val-195,1,0
+w/o Verifier,ie-val-196,1,0
+w/o Verifier,ie-val-197,1,0
+w/o Verifier,ie-val-198,1,0
+w/o Verifier,ie-val-199,1,0
+w/o Verifier,ie-val-2,1,0
+w/o Verifier,ie-val-20,1,0
+w/o Verifier,ie-val-200,1,0
+w/o Verifier,ie-val-201,1,1
+w/o Verifier,ie-val-202,1,0
+w/o Verifier,ie-val-203,1,0
+w/o Verifier,ie-val-204,1,0
+w/o Verifier,ie-val-205,1,0
+w/o Verifier,ie-val-206,1,0
+w/o Verifier,ie-val-207,1,0
+w/o Verifier,ie-val-208,1,1
+w/o Verifier,ie-val-209,1,0
+w/o Verifier,ie-val-21,1,1
+w/o Verifier,ie-val-210,1,0
+w/o Verifier,ie-val-211,1,0
+w/o Verifier,ie-val-212,1,0
+w/o Verifier,ie-val-213,1,0
+w/o Verifier,ie-val-214,1,0
+w/o Verifier,ie-val-215,1,0
+w/o Verifier,ie-val-216,1,0
+w/o Verifier,ie-val-217,1,0
+w/o Verifier,ie-val-218,1,0
+w/o Verifier,ie-val-219,1,0
+w/o Verifier,ie-val-22,1,1
+w/o Verifier,ie-val-220,1,0
+w/o Verifier,ie-val-221,1,0
+w/o Verifier,ie-val-222,1,0
+w/o Verifier,ie-val-223,1,0
+w/o Verifier,ie-val-224,1,0
+w/o Verifier,ie-val-225,1,0
+w/o Verifier,ie-val-226,1,0
+w/o Verifier,ie-val-227,1,0
+w/o Verifier,ie-val-228,1,0
+w/o Verifier,ie-val-229,1,0
+w/o Verifier,ie-val-23,1,1
+w/o Verifier,ie-val-230,1,0
+w/o Verifier,ie-val-231,1,0
+w/o Verifier,ie-val-232,1,0
+w/o Verifier,ie-val-233,1,0
+w/o Verifier,ie-val-234,1,0
+w/o Verifier,ie-val-235,1,0
+w/o Verifier,ie-val-236,1,0
+w/o Verifier,ie-val-237,1,0
+w/o Verifier,ie-val-238,1,0
+w/o Verifier,ie-val-239,1,0
+w/o Verifier,ie-val-24,1,1
+w/o Verifier,ie-val-240,1,0
+w/o Verifier,ie-val-241,1,0
+w/o Verifier,ie-val-242,1,0
+w/o Verifier,ie-val-243,1,0
+w/o Verifier,ie-val-244,1,0
+w/o Verifier,ie-val-245,1,0
+w/o Verifier,ie-val-246,1,0
+w/o Verifier,ie-val-247,1,0
+w/o Verifier,ie-val-248,1,0
+w/o Verifier,ie-val-249,1,0
+w/o Verifier,ie-val-25,1,1
+w/o Verifier,ie-val-26,1,1
+w/o Verifier,ie-val-27,1,1
+w/o Verifier,ie-val-28,1,0
+w/o Verifier,ie-val-29,1,1
+w/o Verifier,ie-val-3,1,1
+w/o Verifier,ie-val-30,1,1
+w/o Verifier,ie-val-31,1,1
+w/o Verifier,ie-val-32,1,1
+w/o Verifier,ie-val-33,1,0
+w/o Verifier,ie-val-34,1,1
+w/o Verifier,ie-val-35,1,1
+w/o Verifier,ie-val-36,1,1
+w/o Verifier,ie-val-37,1,1
+w/o Verifier,ie-val-38,1,1
+w/o Verifier,ie-val-39,1,1
+w/o Verifier,ie-val-4,1,0
+w/o Verifier,ie-val-40,1,0
+w/o Verifier,ie-val-41,1,1
+w/o Verifier,ie-val-42,1,0
+w/o Verifier,ie-val-43,1,1
+w/o Verifier,ie-val-44,1,1
+w/o Verifier,ie-val-45,1,1
+w/o Verifier,ie-val-46,1,1
+w/o Verifier,ie-val-47,1,0
+w/o Verifier,ie-val-48,1,0
+w/o Verifier,ie-val-49,1,0
+w/o Verifier,ie-val-5,1,1
+w/o Verifier,ie-val-50,1,0
+w/o Verifier,ie-val-51,1,1
+w/o Verifier,ie-val-52,1,0
+w/o Verifier,ie-val-53,1,1
+w/o Verifier,ie-val-54,1,1
+w/o Verifier,ie-val-55,1,1
+w/o Verifier,ie-val-56,1,1
+w/o Verifier,ie-val-57,1,1
+w/o Verifier,ie-val-58,1,0
+w/o Verifier,ie-val-59,1,1
+w/o Verifier,ie-val-6,1,1
+w/o Verifier,ie-val-60,1,0
+w/o Verifier,ie-val-61,1,1
+w/o Verifier,ie-val-62,1,0
+w/o Verifier,ie-val-63,1,1
+w/o Verifier,ie-val-64,1,0
+w/o Verifier,ie-val-65,1,1
+w/o Verifier,ie-val-66,1,0
+w/o Verifier,ie-val-67,1,1
+w/o Verifier,ie-val-68,1,1
+w/o Verifier,ie-val-69,1,1
+w/o Verifier,ie-val-7,1,0
+w/o Verifier,ie-val-70,1,1
+w/o Verifier,ie-val-71,1,0
+w/o Verifier,ie-val-72,1,1
+w/o Verifier,ie-val-73,1,0
+w/o Verifier,ie-val-74,1,0
+w/o Verifier,ie-val-75,1,1
+w/o Verifier,ie-val-76,1,1
+w/o Verifier,ie-val-77,1,1
+w/o Verifier,ie-val-78,1,0
+w/o Verifier,ie-val-79,1,1
+w/o Verifier,ie-val-8,1,1
+w/o Verifier,ie-val-80,1,1
+w/o Verifier,ie-val-81,1,0
+w/o Verifier,ie-val-82,1,1
+w/o Verifier,ie-val-83,1,0
+w/o Verifier,ie-val-84,1,0
+w/o Verifier,ie-val-85,1,0
+w/o Verifier,ie-val-86,1,0
+w/o Verifier,ie-val-87,1,0
+w/o Verifier,ie-val-88,1,1
+w/o Verifier,ie-val-89,1,0
+w/o Verifier,ie-val-9,1,0
+w/o Verifier,ie-val-90,1,1
+w/o Verifier,ie-val-91,1,0
+w/o Verifier,ie-val-92,1,1
+w/o Verifier,ie-val-93,1,1
+w/o Verifier,ie-val-94,1,1
+w/o Verifier,ie-val-95,1,0
+w/o Verifier,ie-val-96,1,1
+w/o Verifier,ie-val-97,1,0
+w/o Verifier,ie-val-98,1,1
+w/o Verifier,ie-val-99,1,0
+w/o Verifier,knowledge-val-0,1,0
+w/o Verifier,knowledge-val-1,1,0
+w/o Verifier,knowledge-val-10,1,0
+w/o Verifier,knowledge-val-100,1,1
+w/o Verifier,knowledge-val-101,1,1
+w/o Verifier,knowledge-val-102,1,1
+w/o Verifier,knowledge-val-103,1,0
+w/o Verifier,knowledge-val-104,1,0
+w/o Verifier,knowledge-val-105,1,0
+w/o Verifier,knowledge-val-106,1,1
+w/o Verifier,knowledge-val-107,1,1
+w/o Verifier,knowledge-val-108,1,0
+w/o Verifier,knowledge-val-109,1,1
+w/o Verifier,knowledge-val-11,1,0
+w/o Verifier,knowledge-val-110,1,1
+w/o Verifier,knowledge-val-111,1,1
+w/o Verifier,knowledge-val-112,1,1
+w/o Verifier,knowledge-val-113,1,0
+w/o Verifier,knowledge-val-114,1,0
+w/o Verifier,knowledge-val-115,1,1
+w/o Verifier,knowledge-val-116,1,1
+w/o Verifier,knowledge-val-117,1,0
+w/o Verifier,knowledge-val-118,1,0
+w/o Verifier,knowledge-val-119,1,0
+w/o Verifier,knowledge-val-12,1,0
+w/o Verifier,knowledge-val-120,1,0
+w/o Verifier,knowledge-val-121,1,0
+w/o Verifier,knowledge-val-122,1,1
+w/o Verifier,knowledge-val-123,1,1
+w/o Verifier,knowledge-val-124,1,0
+w/o Verifier,knowledge-val-125,1,0
+w/o Verifier,knowledge-val-126,1,1
+w/o Verifier,knowledge-val-127,1,1
+w/o Verifier,knowledge-val-128,1,1
+w/o Verifier,knowledge-val-129,1,0
+w/o Verifier,knowledge-val-13,1,1
+w/o Verifier,knowledge-val-130,1,1
+w/o Verifier,knowledge-val-131,1,0
+w/o Verifier,knowledge-val-132,1,1
+w/o Verifier,knowledge-val-133,1,0
+w/o Verifier,knowledge-val-134,1,0
+w/o Verifier,knowledge-val-135,1,0
+w/o Verifier,knowledge-val-136,1,1
+w/o Verifier,knowledge-val-137,1,1
+w/o Verifier,knowledge-val-138,1,1
+w/o Verifier,knowledge-val-139,1,1
+w/o Verifier,knowledge-val-14,1,0
+w/o Verifier,knowledge-val-140,1,0
+w/o Verifier,knowledge-val-141,1,1
+w/o Verifier,knowledge-val-142,1,1
+w/o Verifier,knowledge-val-143,1,0
+w/o Verifier,knowledge-val-144,1,0
+w/o Verifier,knowledge-val-145,1,1
+w/o Verifier,knowledge-val-146,1,0
+w/o Verifier,knowledge-val-147,1,0
+w/o Verifier,knowledge-val-148,1,1
+w/o Verifier,knowledge-val-149,1,1
+w/o Verifier,knowledge-val-15,1,0
+w/o Verifier,knowledge-val-150,1,0
+w/o Verifier,knowledge-val-151,1,0
+w/o Verifier,knowledge-val-152,1,1
+w/o Verifier,knowledge-val-153,1,0
+w/o Verifier,knowledge-val-154,1,0
+w/o Verifier,knowledge-val-155,1,1
+w/o Verifier,knowledge-val-156,1,1
+w/o Verifier,knowledge-val-157,1,0
+w/o Verifier,knowledge-val-158,1,0
+w/o Verifier,knowledge-val-159,1,1
+w/o Verifier,knowledge-val-16,1,0
+w/o Verifier,knowledge-val-160,1,1
+w/o Verifier,knowledge-val-161,1,0
+w/o Verifier,knowledge-val-162,1,1
+w/o Verifier,knowledge-val-163,1,0
+w/o Verifier,knowledge-val-164,1,0
+w/o Verifier,knowledge-val-165,1,0
+w/o Verifier,knowledge-val-166,1,0
+w/o Verifier,knowledge-val-167,1,1
+w/o Verifier,knowledge-val-168,1,0
+w/o Verifier,knowledge-val-169,1,0
+w/o Verifier,knowledge-val-17,1,0
+w/o Verifier,knowledge-val-170,1,0
+w/o Verifier,knowledge-val-171,1,0
+w/o Verifier,knowledge-val-172,1,1
+w/o Verifier,knowledge-val-173,1,1
+w/o Verifier,knowledge-val-174,1,0
+w/o Verifier,knowledge-val-175,1,1
+w/o Verifier,knowledge-val-176,1,1
+w/o Verifier,knowledge-val-177,1,1
+w/o Verifier,knowledge-val-178,1,1
+w/o Verifier,knowledge-val-179,1,0
+w/o Verifier,knowledge-val-18,1,0
+w/o Verifier,knowledge-val-180,1,0
+w/o Verifier,knowledge-val-181,1,0
+w/o Verifier,knowledge-val-182,1,0
+w/o Verifier,knowledge-val-183,1,1
+w/o Verifier,knowledge-val-184,1,0
+w/o Verifier,knowledge-val-185,1,0
+w/o Verifier,knowledge-val-186,1,1
+w/o Verifier,knowledge-val-187,1,0
+w/o Verifier,knowledge-val-188,1,1
+w/o Verifier,knowledge-val-189,1,1
+w/o Verifier,knowledge-val-19,1,0
+w/o Verifier,knowledge-val-190,1,1
+w/o Verifier,knowledge-val-191,1,0
+w/o Verifier,knowledge-val-192,1,0
+w/o Verifier,knowledge-val-193,1,1
+w/o Verifier,knowledge-val-194,1,1
+w/o Verifier,knowledge-val-195,1,1
+w/o Verifier,knowledge-val-196,1,1
+w/o Verifier,knowledge-val-197,1,0
+w/o Verifier,knowledge-val-198,1,0
+w/o Verifier,knowledge-val-199,1,1
+w/o Verifier,knowledge-val-2,1,0
+w/o Verifier,knowledge-val-20,1,0
+w/o Verifier,knowledge-val-21,1,0
+w/o Verifier,knowledge-val-22,1,0
+w/o Verifier,knowledge-val-23,1,1
+w/o Verifier,knowledge-val-24,1,0
+w/o Verifier,knowledge-val-25,1,0
+w/o Verifier,knowledge-val-26,1,0
+w/o Verifier,knowledge-val-27,1,0
+w/o Verifier,knowledge-val-28,1,0
+w/o Verifier,knowledge-val-29,1,0
+w/o Verifier,knowledge-val-3,1,0
+w/o Verifier,knowledge-val-30,1,0
+w/o Verifier,knowledge-val-31,1,0
+w/o Verifier,knowledge-val-32,1,0
+w/o Verifier,knowledge-val-33,1,0
+w/o Verifier,knowledge-val-34,1,0
+w/o Verifier,knowledge-val-35,1,0
+w/o Verifier,knowledge-val-36,1,0
+w/o Verifier,knowledge-val-37,1,0
+w/o Verifier,knowledge-val-38,1,0
+w/o Verifier,knowledge-val-39,1,0
+w/o Verifier,knowledge-val-4,1,0
+w/o Verifier,knowledge-val-40,1,0
+w/o Verifier,knowledge-val-41,1,0
+w/o Verifier,knowledge-val-42,1,0
+w/o Verifier,knowledge-val-43,1,0
+w/o Verifier,knowledge-val-44,1,0
+w/o Verifier,knowledge-val-45,1,0
+w/o Verifier,knowledge-val-46,1,0
+w/o Verifier,knowledge-val-47,1,0
+w/o Verifier,knowledge-val-48,1,0
+w/o Verifier,knowledge-val-49,1,0
+w/o Verifier,knowledge-val-5,1,1
+w/o Verifier,knowledge-val-50,1,0
+w/o Verifier,knowledge-val-51,1,0
+w/o Verifier,knowledge-val-52,1,0
+w/o Verifier,knowledge-val-53,1,0
+w/o Verifier,knowledge-val-54,1,0
+w/o Verifier,knowledge-val-55,1,0
+w/o Verifier,knowledge-val-56,1,0
+w/o Verifier,knowledge-val-57,1,0
+w/o Verifier,knowledge-val-58,1,0
+w/o Verifier,knowledge-val-59,1,0
+w/o Verifier,knowledge-val-6,1,0
+w/o Verifier,knowledge-val-60,1,1
+w/o Verifier,knowledge-val-61,1,0
+w/o Verifier,knowledge-val-62,1,0
+w/o Verifier,knowledge-val-63,1,0
+w/o Verifier,knowledge-val-64,1,0
+w/o Verifier,knowledge-val-65,1,0
+w/o Verifier,knowledge-val-66,1,0
+w/o Verifier,knowledge-val-67,1,0
+w/o Verifier,knowledge-val-68,1,0
+w/o Verifier,knowledge-val-69,1,0
+w/o Verifier,knowledge-val-7,1,0
+w/o Verifier,knowledge-val-70,1,0
+w/o Verifier,knowledge-val-71,1,0
+w/o Verifier,knowledge-val-72,1,0
+w/o Verifier,knowledge-val-73,1,0
+w/o Verifier,knowledge-val-74,1,0
+w/o Verifier,knowledge-val-75,1,0
+w/o Verifier,knowledge-val-76,1,0
+w/o Verifier,knowledge-val-77,1,0
+w/o Verifier,knowledge-val-78,1,0
+w/o Verifier,knowledge-val-79,1,0
+w/o Verifier,knowledge-val-8,1,0
+w/o Verifier,knowledge-val-80,1,0
+w/o Verifier,knowledge-val-81,1,0
+w/o Verifier,knowledge-val-82,1,1
+w/o Verifier,knowledge-val-83,1,0
+w/o Verifier,knowledge-val-84,1,0
+w/o Verifier,knowledge-val-85,1,0
+w/o Verifier,knowledge-val-86,1,1
+w/o Verifier,knowledge-val-87,1,0
+w/o Verifier,knowledge-val-88,1,0
+w/o Verifier,knowledge-val-89,1,0
+w/o Verifier,knowledge-val-9,1,1
+w/o Verifier,knowledge-val-90,1,0
+w/o Verifier,knowledge-val-91,1,0
+w/o Verifier,knowledge-val-92,1,0
+w/o Verifier,knowledge-val-93,1,0
+w/o Verifier,knowledge-val-94,1,0
+w/o Verifier,knowledge-val-95,1,0
+w/o Verifier,knowledge-val-96,1,0
+w/o Verifier,knowledge-val-97,1,0
+w/o Verifier,knowledge-val-98,1,0
+w/o Verifier,knowledge-val-99,1,0
+w/o Verifier,numeric-val-0,1,0
+w/o Verifier,numeric-val-1,1,0
+w/o Verifier,numeric-val-10,1,0
+w/o Verifier,numeric-val-100,1,0
+w/o Verifier,numeric-val-101,1,0
+w/o Verifier,numeric-val-102,1,0
+w/o Verifier,numeric-val-103,1,0
+w/o Verifier,numeric-val-104,1,0
+w/o Verifier,numeric-val-105,1,0
+w/o Verifier,numeric-val-106,1,0
+w/o Verifier,numeric-val-107,1,0
+w/o Verifier,numeric-val-108,1,0
+w/o Verifier,numeric-val-109,1,0
+w/o Verifier,numeric-val-11,1,1
+w/o Verifier,numeric-val-110,1,1
+w/o Verifier,numeric-val-111,1,0
+w/o Verifier,numeric-val-112,1,1
+w/o Verifier,numeric-val-113,1,1
+w/o Verifier,numeric-val-114,1,0
+w/o Verifier,numeric-val-115,1,0
+w/o Verifier,numeric-val-116,1,0
+w/o Verifier,numeric-val-117,1,0
+w/o Verifier,numeric-val-118,1,0
+w/o Verifier,numeric-val-119,1,0
+w/o Verifier,numeric-val-12,1,0
+w/o Verifier,numeric-val-120,1,0
+w/o Verifier,numeric-val-121,1,0
+w/o Verifier,numeric-val-122,1,0
+w/o Verifier,numeric-val-123,1,0
+w/o Verifier,numeric-val-124,1,0
+w/o Verifier,numeric-val-125,1,0
+w/o Verifier,numeric-val-126,1,0
+w/o Verifier,numeric-val-127,1,1
+w/o Verifier,numeric-val-128,1,0
+w/o Verifier,numeric-val-129,1,0
+w/o Verifier,numeric-val-13,1,0
+w/o Verifier,numeric-val-130,1,0
+w/o Verifier,numeric-val-131,1,0
+w/o Verifier,numeric-val-132,1,0
+w/o Verifier,numeric-val-133,1,0
+w/o Verifier,numeric-val-134,1,0
+w/o Verifier,numeric-val-135,1,0
+w/o Verifier,numeric-val-136,1,0
+w/o Verifier,numeric-val-137,1,1
+w/o Verifier,numeric-val-138,1,0
+w/o Verifier,numeric-val-139,1,0
+w/o Verifier,numeric-val-14,1,0
+w/o Verifier,numeric-val-140,1,0
+w/o Verifier,numeric-val-141,1,0
+w/o Verifier,numeric-val-142,1,0
+w/o Verifier,numeric-val-143,1,1
+w/o Verifier,numeric-val-144,1,0
+w/o Verifier,numeric-val-145,1,0
+w/o Verifier,numeric-val-146,1,0
+w/o Verifier,numeric-val-147,1,0
+w/o Verifier,numeric-val-148,1,0
+w/o Verifier,numeric-val-149,1,0
+w/o Verifier,numeric-val-15,1,0
+w/o Verifier,numeric-val-150,1,0
+w/o Verifier,numeric-val-151,1,0
+w/o Verifier,numeric-val-152,1,0
+w/o Verifier,numeric-val-153,1,1
+w/o Verifier,numeric-val-154,1,0
+w/o Verifier,numeric-val-155,1,0
+w/o Verifier,numeric-val-156,1,0
+w/o Verifier,numeric-val-157,1,0
+w/o Verifier,numeric-val-158,1,1
+w/o Verifier,numeric-val-159,1,0
+w/o Verifier,numeric-val-16,1,0
+w/o Verifier,numeric-val-160,1,0
+w/o Verifier,numeric-val-161,1,0
+w/o Verifier,numeric-val-162,1,0
+w/o Verifier,numeric-val-163,1,0
+w/o Verifier,numeric-val-164,1,0
+w/o Verifier,numeric-val-165,1,0
+w/o Verifier,numeric-val-166,1,0
+w/o Verifier,numeric-val-167,1,0
+w/o Verifier,numeric-val-168,1,0
+w/o Verifier,numeric-val-169,1,0
+w/o Verifier,numeric-val-17,1,0
+w/o Verifier,numeric-val-170,1,1
+w/o Verifier,numeric-val-171,1,0
+w/o Verifier,numeric-val-172,1,0
+w/o Verifier,numeric-val-173,1,0
+w/o Verifier,numeric-val-174,1,0
+w/o Verifier,numeric-val-175,1,0
+w/o Verifier,numeric-val-176,1,1
+w/o Verifier,numeric-val-177,1,0
+w/o Verifier,numeric-val-178,1,0
+w/o Verifier,numeric-val-179,1,0
+w/o Verifier,numeric-val-18,1,0
+w/o Verifier,numeric-val-180,1,0
+w/o Verifier,numeric-val-181,1,0
+w/o Verifier,numeric-val-182,1,0
+w/o Verifier,numeric-val-183,1,1
+w/o Verifier,numeric-val-184,1,0
+w/o Verifier,numeric-val-185,1,0
+w/o Verifier,numeric-val-186,1,0
+w/o Verifier,numeric-val-187,1,0
+w/o Verifier,numeric-val-188,1,0
+w/o Verifier,numeric-val-189,1,0
+w/o Verifier,numeric-val-19,1,0
+w/o Verifier,numeric-val-190,1,0
+w/o Verifier,numeric-val-191,1,0
+w/o Verifier,numeric-val-192,1,0
+w/o Verifier,numeric-val-193,1,0
+w/o Verifier,numeric-val-194,1,0
+w/o Verifier,numeric-val-195,1,0
+w/o Verifier,numeric-val-196,1,0
+w/o Verifier,numeric-val-197,1,0
+w/o Verifier,numeric-val-198,1,0
+w/o Verifier,numeric-val-199,1,0
+w/o Verifier,numeric-val-2,1,0
+w/o Verifier,numeric-val-20,1,1
+w/o Verifier,numeric-val-200,1,0
+w/o Verifier,numeric-val-201,1,0
+w/o Verifier,numeric-val-202,1,0
+w/o Verifier,numeric-val-203,1,0
+w/o Verifier,numeric-val-204,1,0
+w/o Verifier,numeric-val-205,1,0
+w/o Verifier,numeric-val-206,1,0
+w/o Verifier,numeric-val-207,1,0
+w/o Verifier,numeric-val-208,1,0
+w/o Verifier,numeric-val-209,1,0
+w/o Verifier,numeric-val-21,1,1
+w/o Verifier,numeric-val-210,1,0
+w/o Verifier,numeric-val-211,1,0
+w/o Verifier,numeric-val-212,1,0
+w/o Verifier,numeric-val-213,1,0
+w/o Verifier,numeric-val-214,1,0
+w/o Verifier,numeric-val-215,1,0
+w/o Verifier,numeric-val-216,1,0
+w/o Verifier,numeric-val-217,1,0
+w/o Verifier,numeric-val-218,1,0
+w/o Verifier,numeric-val-219,1,0
+w/o Verifier,numeric-val-22,1,1
+w/o Verifier,numeric-val-220,1,0
+w/o Verifier,numeric-val-221,1,0
+w/o Verifier,numeric-val-222,1,0
+w/o Verifier,numeric-val-223,1,0
+w/o Verifier,numeric-val-224,1,0
+w/o Verifier,numeric-val-225,1,0
+w/o Verifier,numeric-val-226,1,0
+w/o Verifier,numeric-val-227,1,0
+w/o Verifier,numeric-val-228,1,0
+w/o Verifier,numeric-val-229,1,0
+w/o Verifier,numeric-val-23,1,0
+w/o Verifier,numeric-val-230,1,1
+w/o Verifier,numeric-val-231,1,0
+w/o Verifier,numeric-val-232,1,0
+w/o Verifier,numeric-val-233,1,0
+w/o Verifier,numeric-val-234,1,0
+w/o Verifier,numeric-val-235,1,1
+w/o Verifier,numeric-val-236,1,1
+w/o Verifier,numeric-val-237,1,0
+w/o Verifier,numeric-val-238,1,0
+w/o Verifier,numeric-val-239,1,0
+w/o Verifier,numeric-val-24,1,0
+w/o Verifier,numeric-val-240,1,0
+w/o Verifier,numeric-val-241,1,0
+w/o Verifier,numeric-val-242,1,0
+w/o Verifier,numeric-val-243,1,0
+w/o Verifier,numeric-val-244,1,0
+w/o Verifier,numeric-val-245,1,0
+w/o Verifier,numeric-val-246,1,0
+w/o Verifier,numeric-val-247,1,0
+w/o Verifier,numeric-val-248,1,1
+w/o Verifier,numeric-val-249,1,0
+w/o Verifier,numeric-val-25,1,0
+w/o Verifier,numeric-val-26,1,0
+w/o Verifier,numeric-val-27,1,0
+w/o Verifier,numeric-val-28,1,0
+w/o Verifier,numeric-val-29,1,0
+w/o Verifier,numeric-val-3,1,0
+w/o Verifier,numeric-val-30,1,0
+w/o Verifier,numeric-val-31,1,0
+w/o Verifier,numeric-val-32,1,0
+w/o Verifier,numeric-val-33,1,0
+w/o Verifier,numeric-val-34,1,0
+w/o Verifier,numeric-val-35,1,1
+w/o Verifier,numeric-val-36,1,0
+w/o Verifier,numeric-val-37,1,1
+w/o Verifier,numeric-val-38,1,0
+w/o Verifier,numeric-val-39,1,0
+w/o Verifier,numeric-val-4,1,0
+w/o Verifier,numeric-val-40,1,0
+w/o Verifier,numeric-val-41,1,0
+w/o Verifier,numeric-val-42,1,0
+w/o Verifier,numeric-val-43,1,0
+w/o Verifier,numeric-val-44,1,0
+w/o Verifier,numeric-val-45,1,0
+w/o Verifier,numeric-val-46,1,0
+w/o Verifier,numeric-val-47,1,0
+w/o Verifier,numeric-val-48,1,0
+w/o Verifier,numeric-val-49,1,0
+w/o Verifier,numeric-val-5,1,0
+w/o Verifier,numeric-val-50,1,0
+w/o Verifier,numeric-val-51,1,0
+w/o Verifier,numeric-val-52,1,0
+w/o Verifier,numeric-val-53,1,0
+w/o Verifier,numeric-val-54,1,0
+w/o Verifier,numeric-val-55,1,0
+w/o Verifier,numeric-val-56,1,0
+w/o Verifier,numeric-val-57,1,0
+w/o Verifier,numeric-val-58,1,0
+w/o Verifier,numeric-val-59,1,0
+w/o Verifier,numeric-val-6,1,0
+w/o Verifier,numeric-val-60,1,0
+w/o Verifier,numeric-val-61,1,1
+w/o Verifier,numeric-val-62,1,0
+w/o Verifier,numeric-val-63,1,0
+w/o Verifier,numeric-val-64,1,0
+w/o Verifier,numeric-val-65,1,0
+w/o Verifier,numeric-val-66,1,0
+w/o Verifier,numeric-val-67,1,0
+w/o Verifier,numeric-val-68,1,0
+w/o Verifier,numeric-val-69,1,0
+w/o Verifier,numeric-val-7,1,0
+w/o Verifier,numeric-val-70,1,0
+w/o Verifier,numeric-val-71,1,0
+w/o Verifier,numeric-val-72,1,0
+w/o Verifier,numeric-val-73,1,0
+w/o Verifier,numeric-val-74,1,1
+w/o Verifier,numeric-val-75,1,0
+w/o Verifier,numeric-val-76,1,1
+w/o Verifier,numeric-val-77,1,0
+w/o Verifier,numeric-val-78,1,0
+w/o Verifier,numeric-val-79,1,0
+w/o Verifier,numeric-val-8,1,0
+w/o Verifier,numeric-val-80,1,0
+w/o Verifier,numeric-val-81,1,0
+w/o Verifier,numeric-val-82,1,0
+w/o Verifier,numeric-val-83,1,0
+w/o Verifier,numeric-val-84,1,0
+w/o Verifier,numeric-val-85,1,0
+w/o Verifier,numeric-val-86,1,0
+w/o Verifier,numeric-val-87,1,0
+w/o Verifier,numeric-val-88,1,1
+w/o Verifier,numeric-val-89,1,0
+w/o Verifier,numeric-val-9,1,0
+w/o Verifier,numeric-val-90,1,1
+w/o Verifier,numeric-val-91,1,0
+w/o Verifier,numeric-val-92,1,1
+w/o Verifier,numeric-val-93,1,0
+w/o Verifier,numeric-val-94,1,0
+w/o Verifier,numeric-val-95,1,0
+w/o Verifier,numeric-val-96,1,1
+w/o Verifier,numeric-val-97,1,0
+w/o Verifier,numeric-val-98,1,0
+w/o Verifier,numeric-val-99,1,0

@@ -1,0 +1,98 @@
+"""Recompute the Section 6.1 Full-system retrieval audit with the Python standard library.
+
+router_audit.jsonl contains one record per acquisition step. Qwen3.8-Flash records
+come from the settled Full executions; DeepSeek Flash records follow the raw_file
+in the Full prediction export. Step, report and claim identify the log entry.
+sources_before and sources_after map source IDs to filing block IDs. pinned_sources
+are the protected source IDs recorded by the Router. reranked_top10 is the joint
+reranker's score order before protection. Each search's ranks rows contain the block
+ID and its one-based block BM25, dense and row BM25 ranks. Null means absent in a
+view. fused_top60 is the logged prefix of the three-view fusion.
+"""
+import csv
+import json
+from collections import Counter, defaultdict
+from pathlib import Path
+
+
+HERE = Path(__file__).resolve().parent
+
+
+def fused_ranking(ranks, nviews):
+    scores = {}
+    for block, *positions in ranks:
+        available = [rank for rank in positions[:nviews] if rank is not None]
+        if available:
+            scores[block] = sum(1 / (60 + rank) for rank in available)
+    return sorted(scores, key=lambda block: (-scores[block], int(block)))
+
+
+def audit_search(search, admitted):
+    ranks = search["ranks"]
+    three = fused_ranking(ranks, 3)
+    if three[:60] != search["fused_top60"]:
+        raise ValueError("Recomputed three-view RRF differs from the logged fusion")
+    two = fused_ranking(ranks, 2)
+    row_hits = {block for block, _, _, row_rank in ranks if row_rank is not None}
+    admitted_row_hits = admitted & row_hits
+    # A row-only block can enter the final evidence after joint reranking even
+    # if it was below rank 10 in the fused candidate list.
+    unique = bool(admitted_row_hits.difference(two))
+    promoted = bool(admitted_row_hits.intersection(two, three[:10]).difference(two[:10]))
+    return Counter(searches=1, unique=unique, promoted=promoted,
+                   both=unique and promoted, either=unique or promoted)
+
+
+def full_trace_counts():
+    counts = {}
+    models = {"Qwen3.8-Flash", "DeepSeek Flash"}
+    with (HERE / "claim_predictions.csv").open(newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            if row["configuration"] != "Full" or row["backbone"] not in models:
+                continue
+            searches, reads = int(row["searches"]), int(row["reads"])
+            if searches or reads:
+                counts[row["backbone"], row["example_id"]] = searches, reads, int(row["evidence_changed"])
+    return counts
+
+
+def main():
+    totals = defaultdict(Counter)
+    per_claim = defaultdict(Counter)
+    seen = set()
+    with (HERE / "router_audit.jsonl").open(encoding="utf-8") as stream:
+        for line in stream:
+            row = json.loads(line)
+            model, claim, step = row["backbone"], row["example_id"], row["step"]
+            if (model, claim, step) in seen:
+                raise ValueError(f"Duplicate acquisition step for {model}, {claim}, {step}")
+            seen.add((model, claim, step))
+            old, new = row["sources_before"], row["sources_after"]
+            admitted = set(new.values()) - set(old.values())
+            for search in row["searches"]:
+                totals[model].update(audit_search(search, admitted))
+            changed = old.keys() != new.keys()
+            retained_pins = {old[source] for source in row["pinned_sources"] if source in new}
+            rescued = bool(retained_pins.difference(row["reranked_top10"]))
+            if changed and not row["reranked_top10"]:
+                raise ValueError(f"Missing reranker order for {model}, {claim}, {step}")
+            totals[model].update(changed=changed, rescued=changed and rescued)
+            per_claim[model, claim].update(searches=len(row["searches"]), reads=row["read_count"],
+                                         changed=changed)
+
+    observed = {key: (v["searches"], v["reads"], v["changed"]) for key, v in per_claim.items()}
+    if observed != full_trace_counts():
+        raise ValueError("Search, read or evidence-change counts disagree with the Full execution traces")
+    fields = ("searches", "unique", "promoted", "both", "either", "changed", "rescued")
+    expected = {"Qwen3.8-Flash": (136, 9, 49, 4, 54, 147, 31),
+                "DeepSeek Flash": (13, 0, 7, 0, 7, 15, 4)}
+    observed = {model: tuple(counts[k] for k in fields) for model, counts in totals.items()}
+    if observed != expected:
+        raise ValueError(f"Section 6.1 counts disagree: {observed}")
+    print("Backbone | searches | row-only | promoted | both | either | changed rounds | anchor rescues")
+    for model in expected:
+        print(model, *observed[model], sep=" | ")
+
+
+if __name__ == "__main__":
+    main()

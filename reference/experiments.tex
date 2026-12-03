@@ -1,0 +1,337 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Experimental Setup}
+\label{sec:settings}
+
+We compare verification methods on the same claims and filings using FinDVer's public, annotated \texttt{testmini} split~\cite{zhao-etal-2024-findver,saha-etal-2026-multi}. The 700 claims span 255 filings and comprise 250 information-extraction (IE), 250 numerical (NUM) and 200 knowledge-intensive (KNOW) claims, with equal numbers of entailed and refuted claims in each subset. We report accuracy and binary macro-F1, averaging $\mathrm{F1}_c=2\mathrm{TP}_c/(2\mathrm{TP}_c+\mathrm{FP}_c+\mathrm{FN}_c)$ over the two labels, where $\mathrm{TP}_c$, $\mathrm{FP}_c$ and $\mathrm{FN}_c$ are the true-positive, false-positive and false-negative counts for label $c$. Scoring retains every claim, accepting any recoverable binary verdict and counting an unrecoverable one as an error by assigning the opposite of the gold label for metric computation.
+
+We hold the initial evidence fixed to compare how each configuration acquires additional evidence and verifies a verdict. All nine configurations begin with the same ordered Dense Top-10 blocks for each claim. Direct returns a JSON verdict, passage identifiers and a short explanation from one system and one user message. The Base Agent can reason over the fixed blocks, use the decimal calculator and review its verdict, while the Skill Agent adds finance-specific instructions. All multi-step configurations share the analysis, submission, independent-check and conditional-review stages and the calculator's 17 operators (Section~\ref{sec:alignment}).
+
+The three ReAct controls vary how a free-text search updates visible evidence. Standard Search~\cite{yao2023react} queries the filing's block-level BM25 and Qwen3-Embedding-8B indices, while Shared Reranker applies the Router's Qwen3-Reranker-8B to up to 60 candidates from these two views and replaces the active evidence with the top 10. Merged Reranker adds the currently visible blocks to the candidate pool and retains the 10 highest-scoring blocks from the union. Standard and Shared use the same prompt and evidence budget, and the Merged prompt changes only the search instruction to describe which blocks remain eligible.
+
+We evaluate all nine configurations on Qwen3.5-27B, Qwen3.8-Flash and DeepSeek Flash using zero-shot prompts and fixed weights. Alongside Direct, Base, Skill and the three ReAct controls, we evaluate Full with both modules enabled and the two ablations that remove either the Router or the Verifier (Section~\ref{sec:method}).
+
+All configurations use zero temperature with explicit thinking disabled, and each configuration has the same interaction budget on all three backbones. Direct has a 1,024-token output budget, while the multi-step agents allow up to three analysis calls and one independent check at 2,048 tokens per call, with a 1,024-token window for submission and conditional review.
+
+Full returns a valid label in all 2,100 cases. File S1 reports the paired correctness counts and exact two-sided McNemar tests.
+
+\subsection{Main Results}
+\label{sec:main_results}
+
+Table~\ref{tab:main_results} compares the fixed-evidence agents, the three ReAct controls and Full within each backbone on the 700 claims. Published GPT-4o, Qwen2.5-72B and MACE scores provide historical context for these within-backbone comparisons.
+
+\begin{table}[t!]
+\caption{Main verification accuracy and binary macro-F1 (\%) on FinDVer \texttt{testmini}. Bold marks column maxima within each backbone, subscripts denote overall accuracy gains over the backbone's fixed-evidence Base Agent (percentage points, computed from exact verdict counts before rounding), and dashes indicate metrics not reported in the original publications. Scores marked $\dagger$ follow preprint Table~3 ($n=700$). The EMNLP paper~\cite{zhao-etal-2024-findver} reports GPT-4o at 73.7\% ($n=600$) and human scores ($n=60$). MACE uses a Planner--Executor pipeline~\cite{saha-etal-2026-multi}.}
+\label{tab:main_results}
+\begin{adjustwidth}{-\extralength}{0pt}
+\centering
+\small
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{lcccccccc}
+\toprule
+\multirow{2}{*}{\textbf{Method}} & \multicolumn{2}{c}{\textbf{IE ($n=250$)}} & \multicolumn{2}{c}{\textbf{NUM ($n=250$)}} & \multicolumn{2}{c}{\textbf{KNOW ($n=200$)}} & \multicolumn{2}{c}{\textbf{Overall ($n=700$)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+ & Acc. & F1 & Acc. & F1 & Acc. & F1 & Acc. & F1 \\
+\midrule
+\multicolumn{9}{l}{\textit{Published model and human references}} \\
+GPT-4o (Dense Top-10 CoT)$^\dagger$ & 78.0 & -- & 74.0 & -- & 73.5 & -- & 75.3 & -- \\
+Qwen2.5-72B (Dense Top-10 CoT)$^\dagger$ & 80.8 & -- & 72.8 & -- & 73.0 & -- & 75.7 & -- \\
+MACE (Qwen-235B, two agents)~\cite{saha-etal-2026-multi} & -- & -- & -- & -- & -- & -- & 76.0 & -- \\
+Human non-expert & 90.0 & -- & 85.0 & -- & 85.0 & -- & 86.7 & -- \\
+Human expert & 95.0 & -- & 90.0 & -- & 95.0 & -- & 93.3 & -- \\
+\midrule
+\multicolumn{9}{l}{\textit{Qwen3.5-27B}} \\
+Dense Top-10 Direct & 70.00 & 68.70 & 63.60 & 63.29 & 71.50 & 69.98 & 68.14 & 67.79 \\
+Base Agent & 75.60 & 74.54 & 72.40 & 72.27 & 74.00 & 72.68 & 74.00 & 73.32 \\
+Skill Agent & 76.80 & 75.83 & 72.00 & 71.69 & 76.00 & 75.10 & 74.86 & 74.17 \\
+ReAct + Standard Search & 77.20 & 76.29 & 76.00 & 75.85 & \textbf{77.50} & \textbf{76.79} & 76.86 & 76.33 \\
+ReAct + Shared Reranker & 77.20 & 76.29 & 75.60 & 75.46 & 76.50 & 75.67 & 76.43 & 75.89 \\
+ReAct + Merged Reranker & 77.20 & 76.29 & 76.00 & 75.78 & 76.00 & 75.20 & 76.43 & 75.84 \\
+FinVouch (Full) & \textbf{78.40} & \textbf{77.57} & \textbf{77.20} & \textbf{77.07} & 76.00 & 74.78 & \textbf{77.29}$_{(+3.29)}$ & \textbf{76.70} \\
+\midrule
+\multicolumn{9}{l}{\textit{Qwen3.8-Flash}} \\
+Dense Top-10 Direct & 80.00 & 79.58 & 62.40 & 61.77 & 79.50 & 78.69 & 73.57 & 73.47 \\
+Base Agent & 76.40 & 75.54 & 81.20 & 80.98 & 73.50 & 72.09 & 77.29 & 76.61 \\
+Skill Agent & 80.80 & 80.35 & 81.20 & 81.07 & 76.00 & 75.00 & 79.57 & 79.15 \\
+ReAct + Standard Search & 82.00 & 81.60 & \textbf{82.80} & \textbf{82.68} & 79.00 & 78.45 & 81.43 & 81.12 \\
+ReAct + Shared Reranker & 79.20 & 78.54 & 80.80 & 80.65 & 79.00 & 78.30 & 79.71 & 79.27 \\
+ReAct + Merged Reranker & 81.20 & 80.78 & 80.00 & 79.92 & 77.00 & 76.04 & 79.57 & 79.20 \\
+FinVouch (Full) & \textbf{87.20} & \textbf{87.08} & 79.20 & 79.07 & \textbf{81.50} & \textbf{80.98} & \textbf{82.71}$_{(+5.43)}$ & \textbf{82.50} \\
+\midrule
+\multicolumn{9}{l}{\textit{DeepSeek Flash}} \\
+Dense Top-10 Direct & 84.80 & 84.74 & 60.80 & 59.97 & 82.00 & 81.64 & 75.43 & 75.43 \\
+Base Agent & 82.80 & 82.53 & 73.60 & 73.59 & 79.50 & 79.00 & 78.57 & 78.38 \\
+Skill Agent & 82.00 & 81.72 & 79.60 & 79.54 & 77.50 & 76.61 & 79.86 & 79.57 \\
+ReAct + Standard Search & \textbf{85.60} & \textbf{85.49} & 77.60 & 77.56 & 80.50 & 80.08 & 81.29 & 81.14 \\
+ReAct + Shared Reranker & 84.00 & 83.85 & 77.20 & 77.16 & \textbf{83.00} & \textbf{82.66} & 81.29 & 81.13 \\
+ReAct + Merged Reranker & \textbf{85.60} & 85.44 & 78.00 & 77.97 & 78.00 & 77.62 & 80.71 & 80.57 \\
+FinVouch (Full) & 84.80 & 84.70 & \textbf{82.00} & \textbf{81.92} & 81.50 & 81.25 & \textbf{82.86}$_{(+4.29)}$ & \textbf{82.73} \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
+Combining qualifier-driven retrieval with source-bound verification improves overall accuracy over fixed-evidence reasoning on all three backbones. Relative to the Base Agent, Full gains 3.29 percentage points on Qwen3.5-27B (74.00\% to 77.29\%, exact McNemar $p=0.0067$), 5.43 on Qwen3.8-Flash (77.29\% to 82.71\%, $p=3.23\times10^{-5}$) and 4.29 on DeepSeek Flash (78.57\% to 82.86\%, $p=0.0003$). On Qwen3.5-27B the gain over the finance-prompted Skill Agent is 2.43 points ($p=0.0464$).
+
+The advantage over free-text ReAct search is greatest on the two Flash backbones (Table~\ref{tab:react_comparison}). Across the three retrieval controls, Full gains 1.29--3.14 percentage points on Qwen3.8-Flash and 1.57--2.14 on DeepSeek Flash, including 4.00--4.80 points on DeepSeek numerical claims, with smaller gains of 0.43--0.86 points on Qwen3.5-27B. The two largest overall margins are against Shared and Merged Reranker on Qwen3.8-Flash (exact McNemar $p=0.031$ and $0.021$, respectively).
+
+\begin{table}[htbp]
+\caption{FinVouch (FV) and the ReAct retrieval controls on 700 claims per backbone. Online requests count individual searches and local reads after initial retrieval. Request shift gives the change from ReAct to FV. On Qwen3.5-27B, 29 FV requests equal 4.14 requests per 100 claims. They occurred on 27 distinct claims (3.86\%). Overall gains are percentage-point differences computed before rounding.}
+\label{tab:react_comparison}
+\begin{adjustwidth}{-\extralength}{0pt}
+\centering
+\small
+\setlength{\tabcolsep}{4.8pt}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{ReAct Baseline} & \textbf{Online Req. (ReAct $\rightarrow$ FV)} & \textbf{Req. Shift} & \textbf{Overall Acc. (\%)} & \textbf{NUM Acc. (\%)} & \textbf{Overall Gain (pp)} \\
+\midrule
+\multicolumn{6}{l}{\textit{Qwen3.5-27B}} \\
+Standard Search & $18 \rightarrow 29$ & $+11$ ($+61.1\%$) & $76.86 \rightarrow 77.29$ & $76.00 \rightarrow 77.20$ & $+0.43$ \\
+Shared Reranker & $19 \rightarrow 29$ & $+10$ ($+52.6\%$) & $76.43 \rightarrow 77.29$ & $75.60 \rightarrow 77.20$ & $+0.86$ \\
+Merged Reranker & $22 \rightarrow 29$ & $+7$ ($+31.8\%$) & $76.43 \rightarrow 77.29$ & $76.00 \rightarrow 77.20$ & $+0.86$ \\
+\midrule
+\multicolumn{6}{l}{\textit{Qwen3.8-Flash}} \\
+Standard Search & $306 \rightarrow 151$ & $-155$ ($-50.7\%$) & $81.43 \rightarrow 82.71$ & $82.80 \rightarrow 79.20$ & $+1.29$ \\
+Shared Reranker & $330 \rightarrow 151$ & $-179$ ($-54.2\%$) & $79.71 \rightarrow 82.71$ & $80.80 \rightarrow 79.20$ & $+3.00$ \\
+Merged Reranker & $341 \rightarrow 151$ & $-190$ ($-55.7\%$) & $79.57 \rightarrow 82.71$ & $80.00 \rightarrow 79.20$ & $+3.14$ \\
+\midrule
+\multicolumn{6}{l}{\textit{DeepSeek Flash}} \\
+Standard Search & $178 \rightarrow 15$ & $-163$ ($-91.6\%$) & $81.29 \rightarrow 82.86$ & $77.60 \rightarrow 82.00$ & $+1.57$ \\
+Shared Reranker & $203 \rightarrow 15$ & $-188$ ($-92.6\%$) & $81.29 \rightarrow 82.86$ & $77.20 \rightarrow 82.00$ & $+1.57$ \\
+Merged Reranker & $254 \rightarrow 15$ & $-239$ ($-94.1\%$) & $80.71 \rightarrow 82.86$ & $78.00 \rightarrow 82.00$ & $+2.14$ \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
+Adding a reranker to free-text search without dimension tracking or anchor protection yields no overall accuracy advantage over Standard Search on these backbones. Shared or Merged Reranker scores 0.43--1.86 points lower in five comparisons and ties Standard Search at 81.29\% in the sixth.
+
+Qualifier-driven routing calibrates retrieval in both directions across backbones. Where ReAct searches frequently, FinVouch cuts requests from 306--341 to 151 on Qwen3.8-Flash and from 178--254 to 15 on DeepSeek Flash. On Qwen3.5-27B, the three ReAct controls search just once on each of 18, 19 and 22 claims, respectively, while FinVouch issues 25 searches and four local reads across 27 claims. This selectively expands evidence coverage on the conservative backbone, with a 3.86\% claim-level trigger rate.
+
+\subsection{Module Ablation}
+\label{sec:ablation}
+
+Routing and source-bound verification together yield the highest overall accuracy and binary macro-F1 on each of the three backbones (Table~\ref{tab:ablation}). The two ablations measure the change from removing one module at a time, while Figure~\ref{fig:ablation_delta} shows how the subset scores vary relative to the fixed-evidence Base Agent.
+
+\begin{table}[H]
+\caption{Module ablations on 700 claims per backbone. In the upper panel, checkmarks denote active modules, bold marks column maxima, and $\Delta$ compares overall accuracy with Base Agent (percentage points). The lower panel compares w/o Router with Full on the same claims, grouped by whether Full changed the visible evidence. A win is a wrong verdict corrected by Full, and a loss is a correct verdict reversed by Full.}
+\label{tab:ablation}
+\begin{adjustwidth}{-\extralength}{0pt}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.3pt}
+\begin{tabular}{lccccccccccr}
+\toprule
+\multirow{2}{*}{\textbf{Configuration}} & \multicolumn{2}{c}{\textbf{Modules}} & \multicolumn{2}{c}{\textbf{IE}} & \multicolumn{2}{c}{\textbf{NUM}} & \multicolumn{2}{c}{\textbf{KNOW}} & \multicolumn{2}{c}{\textbf{Overall}} & \multirow{2}{*}{\textbf{$\Delta$ (pp)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+ & Router & Verifier & Acc. & F1 & Acc. & F1 & Acc. & F1 & Acc. & F1 & \\
+\midrule
+\multicolumn{12}{l}{\textit{Qwen3.5-27B}} \\
+Base Agent & -- & -- & 75.60 & 74.54 & 72.40 & 72.27 & 74.00 & 72.68 & 74.00 & 73.32 & 0.00 \\
+FinVouch (w/o Router) & -- & \(\checkmark\) & 75.60 & 74.36 & 76.00 & 75.78 & 73.50 & 72.09 & 75.14 & 74.34 & $+1.14$ \\
+FinVouch (w/o Verifier) & \(\checkmark\) & -- & 77.60 & 76.74 & 75.20 & 75.10 & \textbf{77.00} & \textbf{76.32} & 76.57 & 76.10 & $+2.57$ \\
+FinVouch (Full) & \(\checkmark\) & \(\checkmark\) & \textbf{78.40} & \textbf{77.57} & \textbf{77.20} & \textbf{77.07} & 76.00 & 74.78 & \textbf{77.29} & \textbf{76.70} & \textbf{+3.29} \\
+\midrule
+\multicolumn{12}{l}{\textit{Qwen3.8-Flash}} \\
+Base Agent & -- & -- & 76.40 & 75.54 & \textbf{81.20} & \textbf{80.98} & 73.50 & 72.09 & 77.29 & 76.61 & 0.00 \\
+FinVouch (w/o Router) & -- & \(\checkmark\) & 78.00 & 77.33 & 80.00 & 79.84 & 72.50 & 71.03 & 77.14 & 76.56 & $-0.14$ \\
+FinVouch (w/o Verifier) & \(\checkmark\) & -- & 86.40 & 86.25 & 79.60 & 79.36 & 77.50 & 76.61 & 81.43 & 81.10 & $+4.14$ \\
+FinVouch (Full) & \(\checkmark\) & \(\checkmark\) & \textbf{87.20} & \textbf{87.08} & 79.20 & 79.07 & \textbf{81.50} & \textbf{80.98} & \textbf{82.71} & \textbf{82.50} & \textbf{+5.43} \\
+\midrule
+\multicolumn{12}{l}{\textit{DeepSeek Flash}} \\
+Base Agent & -- & -- & 82.80 & 82.53 & 73.60 & 73.59 & 79.50 & 79.00 & 78.57 & 78.38 & 0.00 \\
+FinVouch (w/o Router) & -- & \(\checkmark\) & 82.40 & 82.14 & 80.40 & 80.35 & 79.00 & 78.58 & 80.71 & 80.51 & $+2.14$ \\
+FinVouch (w/o Verifier) & \(\checkmark\) & -- & \textbf{85.60} & \textbf{85.47} & 77.60 & 77.59 & \textbf{82.00} & \textbf{81.69} & 81.71 & 81.60 & $+3.14$ \\
+FinVouch (Full) & \(\checkmark\) & \(\checkmark\) & 84.80 & 84.70 & \textbf{82.00} & \textbf{81.92} & 81.50 & 81.25 & \textbf{82.86} & \textbf{82.73} & \textbf{+4.29} \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Evidence changed in Full}} &
+   \multicolumn{3}{c}{\textbf{Evidence unchanged in Full}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Backbone} & $n$ & Correct (w/o $\to$ Full) & Wins/losses &
+$n$ & Correct (w/o $\to$ Full) & Wins/losses \\
+\midrule
+Qwen3.5-27B & 27 & $12\to21$ & 9/0 & 673 & $514\to520$ & 17/11 \\
+Qwen3.8-Flash & 123 & $66\to95$ & 33/4 & 577 & $474\to484$ & 26/16 \\
+DeepSeek Flash & 15 & $7\to14$ & 7/0 & 685 & $558\to566$ & 24/16 \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
+\begin{figure}[htbp]
+  \begin{adjustwidth}{-\extralength}{0pt}
+    \centering
+    \begin{minipage}{0.98\textwidth}
+      \centering
+      \includegraphics[width=0.98\linewidth]{figures/fig2_ablation_delta.pdf}
+    \end{minipage}
+  \end{adjustwidth}
+  \caption{Subset-level accuracy change relative to each backbone's fixed-evidence Base Agent (percentage points) on (a) Qwen3.5-27B, (b) Qwen3.8-Flash, and (c) DeepSeek Flash across information extraction (IE), numerical reasoning (NUM), and knowledge-intensive (KNOW) claims.}
+  \label{fig:ablation_delta}
+\end{figure}
+
+Enabling the Router improves overall accuracy when the Verifier is already active. Across the 700 paired verdicts, Full gains 15 correct answers over \texttt{w/o Router} on Qwen3.5-27B (26 wins, 11 losses, exact McNemar $p=0.0201$), 39 on Qwen3.8-Flash (59 wins, 20 losses, $p=1.30\times10^{-5}$) and 15 on DeepSeek Flash (31 wins, 16 losses, $p=0.0400$). These gains of 2.14, 5.57 and 2.14 percentage points include both claims that received new evidence and claims that retained the initial blocks.
+
+The clearest evidence of targeted acquisition comes from claims on which the Router changed the visible blocks (Table~\ref{tab:ablation}, lower panel). On those claims, moving from \texttt{w/o Router} to Full yields nine wins and no losses on Qwen3.5-27B (12/27 to 21/27 correct), 33 wins and four losses on Qwen3.8-Flash (66/123 to 95/123), and seven wins and no losses on DeepSeek Flash (7/15 to 14/15). Claims with unchanged evidence account for the remaining net gains of 6, 10 and 8 correct verdicts, respectively, and for all regressions on Qwen3.5-27B and DeepSeek Flash. This pattern is consistent with the routing prompt directing attention to unresolved qualifiers even on fixed evidence.
+
+Source-bound verification has its largest numerical benefit on the two backbones whose Base Agents are weakest on numerical claims. Even with evidence fixed, \texttt{w/o Router} improves NUM accuracy over Base by 3.60 points on Qwen3.5-27B and 6.80 on DeepSeek Flash, rising to 4.80 and 8.40 points with both modules active. Adding the Verifier to the Router also raises overall accuracy on all three backbones (0.71, 1.29 and 1.14 points on Qwen3.5-27B, Qwen3.8-Flash and DeepSeek Flash, respectively) and reduces DeepSeek Flash retrieval from 33 requests to 15. On Qwen3.8-Flash, where Base already scores 81.20\% on NUM, Full answers five fewer numerical claims correctly but gains 27 correct IE and 16 correct KNOW verdicts, for a net improvement of 38 over Base.
+
+\subsection{Downstream Reliability Under Shared Conditional Review}
+\label{sec:conditional_review}
+
+Source-bound operands and calculation traces make self-correction most effective on DeepSeek Flash under the shared conditional review protocol (Section~\ref{sec:review-protocol}): the precision of label changes rises from 42.9\% without the Verifier (9 corrections in 21 label changes across 370 review invocations) to 73.9\% with Full (17 corrections in 23 changes across 380 review invocations), for a net gain of 11 correct verdicts and 1.57 percentage points over Full's pre-review accuracy. Self-correction is backbone-dependent, with small net effects on Qwen3.8-Flash and Qwen3.5-27B; File S1 provides the review counts and outcomes.
+
+\subsection{Case Analysis}
+\label{sec:case-studies}
+
+The two DeepSeek Flash cases illustrate distinct ways a claim can fail verification. Table~\ref{tab:case-collateral} follows a compound claim whose collateral disclosure is missing from the initial evidence, while Table~\ref{tab:case-redemptions} follows a claim for which all three withdrawals are visible but the verdict depends on selecting the correct reporting window. The reference row in each table identifies the benchmark verdict and its filing evidence.
+
+\begin{table}[H]
+  \caption{Verdicts and filing evidence for the term-loan claim (\texttt{ie-val-184}, DeepSeek Flash). Search counts cover the complete execution. Blocks 135 and 323 were in the initial evidence.}
+  \label{tab:case-collateral}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.06}
+  \setlength{\tabcolsep}{3.0pt}
+  \noindent\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}m{.23\linewidth}cL}
+    \toprule
+    \rowcolor{FVHeadTint}
+    \multicolumn{3}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth-2\tabcolsep\relax}}{\textbf{Claim:}\enspace\textit{``On December 31, 2023, the term loan had a net balance of \$216.1 million and was secured by assets with a book value of approximately \$780 million.''}} \\
+    \midrule
+    \textbf{Configuration} & \textbf{Verdict} & \textbf{Key evidence or calculation} \\
+    \midrule
+    Gold reference & \entbadge & Block 323 reports \$219.4M gross, \$3.3M in discounts and fees, and \$216.1M net. Block 321 reports approximately \$780M in collateral. \\
+    \midrule
+    Dense Top-10 Direct & \refutbadge & Confirmed the loan figures and found no support for the collateral amount in the supplied evidence. \\
+    Base Agent & \refutbadge & Confirmed the loan figures and flagged the collateral amount as unverified. \\
+    Skill Agent & \refutbadge & Confirmed the loan figures and rejected the compound claim because the supplied evidence lacked the collateral amount. \\
+    ReAct + Standard Search & \entbadge & Searched twice. The final answer cited Block 133 for the collateral and Blocks 135 and 323 for the loan balance. \\
+    ReAct + Shared Reranker & \refutbadge & Requested no search and reported that the supplied evidence did not establish the collateral value. \\
+    ReAct + Merged Reranker & \entbadge & One search added Block 321. The final answer cited it for the collateral and Block 323 for the net loan balance. \\
+    \method{} (\FVwithout~Router) & \refutbadge & Matched the loan figures and marked the collateral clause unsupported on the fixed evidence. \\
+    \method{} (\FVwithout~Verifier) & \entbadge & Retrieved the \$780M collateral disclosure and verified both amounts. \\
+    \rowcolor{FVRowTint}
+    \textbf{\method{} (Full)} & \entbadge & Retrieved the \$780M collateral disclosure and cited it alongside the balance table. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+Verifying the compound term-loan claim requires evidence for both the balance and the collateral that secures it. The initial blocks establish the \$216.1 million net balance, while two other passages in the filing report approximately \$780 million in collateral. Standard Search located the alternative collateral disclosure in Block~133 over two queries and cited it alongside Blocks~135 and~323, while Merged Reranker and both Router configurations recovered Block~321. The four correct executions thus support the same \ent{} verdict through two distinct passages.
+
+\begin{table}[H]
+  \caption{Verdicts and filing evidence for the trust-account redemptions claim (\texttt{numeric-val-128}, DeepSeek Flash). Blocks 5 and 67 were in the initial evidence.}
+  \label{tab:case-redemptions}
+  \footnotesize
+  \renewcommand{\arraystretch}{1.06}
+  \setlength{\tabcolsep}{3.0pt}
+  \noindent\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}m{.23\linewidth}cL}
+    \toprule
+    \rowcolor{FVHeadTint}
+    \multicolumn{3}{>{\raggedright\arraybackslash}p{\dimexpr\linewidth-2\tabcolsep\relax}}{\textbf{Claim:}\enspace\textit{``The net cash balance in the trust account decreased by \$224,454,409 due to stockholder redemptions from February 2023 to February 2024.''}} \\
+    \midrule
+    \textbf{Configuration} & \textbf{Verdict} & \textbf{Key evidence or calculation} \\
+    \midrule
+    Gold reference & \entbadge & The three in-period redemption withdrawals total \$224,454,409 (filing blocks 5 and 67). \\
+    \midrule
+    Dense Top-10 Direct & \refutbadge & Used the \$164,805,734 decline in year-end trust investments and noted that the February 2024 redemption follows that window. \\
+    Base Agent & \refutbadge & Identified the \$224,454,409 redemption total and based its verdict on the year-end investment change. \\
+    Skill Agent & \refutbadge & Summed the three withdrawals and judged the claim by comparing the year-end balances. \\
+    ReAct + Standard Search & \refutbadge & Searched once. It computed the three-withdrawal total but judged the claim against year-end trust balances. \\
+    ReAct + Shared Reranker & \entbadge & Requested no search. It summed the three redemption amounts from the initial evidence for the stated period. \\
+    ReAct + Merged Reranker & \refutbadge & Used the initial evidence. It identified \$224,454,409 in redemptions but judged the claim against the \$164,805,734 year-end balance decline. \\
+    \method{} (\FVwithout~Router) & \entbadge & Summed the three in-period withdrawals and excluded a separate tax-related transfer. \\
+    \method{} (\FVwithout~Verifier) & \refutbadge & Computed the redemption total and judged the claim by the December 2022 to December 2023 change in trust investments, from \$237,537,270 to \$72,731,536. \\
+    \rowcolor{FVRowTint}
+    \textbf{\method{} (Full)} & \entbadge & Bound three withdrawals to the filing for the stated period. The three withdrawals totaled \mbox{\$224,454,409}. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+For the trust-account claim, choosing the reporting window determines which cash flows enter the comparison. Year-end investments declined by \$164,805,734 between December 2022 and December 2023, but the claim covers redemptions from February 2023 through February 2024. Six configurations return \refut{} using the year-end comparison, including five that identify the correct redemption total (Table~\ref{tab:case-redemptions}).
+
+Binding each withdrawal to the stated period supports the \ent{} verdict returned by both \method{} (\FVwithout~Router) and Full. Full links three withdrawals in Blocks~5 and~67 to the relevant dates, excludes a separate tax transfer, and obtains \$224,454,409. Because both blocks were already visible, this case turns on selecting the appropriate transactions and dates.
+
+\FloatBarrier
+
+\section{Resource Overhead and Retrieval Offloading}
+\label{sec:overhead}
+
+\subsection{Backbone Token Use}
+\label{sec:token_use}
+
+We measure the cost of carrying verification state separately from the cost of retrieving additional filing evidence. Table~\ref{tab:resource_usage} reports mean backbone calls, backbone tokens, searches and local reads across the 700 claims for each configuration. Backbone totals include repeated prompt context and generated output, while Section~\ref{sec:offloading} accounts for the external embedding and reranking calls.
+
+\begin{table}[H]
+\caption{Mean per-claim resource usage across all nine configurations on each of the three backbones (700 claims per configuration). Search and read counts exclude the shared initial Dense Top-10 retrieval, and backbone tokens exclude external embedding and reranking calls. Bold marks the highest overall accuracy per backbone. File S1 defines the backbone-specific dispatch and token accounting.}
+\label{tab:resource_usage}
+\begin{adjustwidth}{-\extralength}{0pt}
+\centering
+\small
+\setlength{\tabcolsep}{6.5pt}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Method} & \textbf{LLM Calls} & \textbf{Search} & \textbf{Read} & \textbf{Backbone Tokens (k)} & \textbf{Acc. (\%)} \\
+\midrule
+\multicolumn{6}{l}{\textit{Qwen3.5-27B}} \\
+Dense Top-10 Direct & 1.00 & 0 & 0 & 3.6 & 68.14 \\
+Base Agent & 3.21 & 0 & 0 & 30.0 & 74.00 \\
+Skill Agent & 3.29 & 0 & 0 & 31.9 & 74.86 \\
+ReAct + Standard Search & 3.31 & 0.026 & 0 & 31.2 & 76.86 \\
+ReAct + Shared Reranker & 3.29 & 0.027 & 0 & 31.5 & 76.43 \\
+ReAct + Merged Reranker & 3.30 & 0.031 & 0 & 31.3 & 76.43 \\
+FinVouch (w/o Router) & 3.80 & 0 & 0 & 42.1 & 75.14 \\
+FinVouch (w/o Verifier) & 3.49 & 0.027 & 0.004 & 34.5 & 76.57 \\
+FinVouch (Full) & 4.04 & 0.036 & 0.006 & 47.1 & \textbf{77.29} \\
+\midrule
+\multicolumn{6}{l}{\textit{Qwen3.8-Flash}} \\
+Dense Top-10 Direct & 1.00 & 0 & 0 & 3.7 & 73.57 \\
+Base Agent & 3.58 & 0 & 0 & 37.6 & 77.29 \\
+Skill Agent & 3.72 & 0 & 0 & 41.1 & 79.57 \\
+ReAct + Standard Search & 4.12 & 0.437 & 0 & 47.9 & 81.43 \\
+ReAct + Shared Reranker & 4.16 & 0.471 & 0 & 49.8 & 79.71 \\
+ReAct + Merged Reranker & 4.18 & 0.487 & 0 & 50.0 & 79.57 \\
+FinVouch (w/o Router) & 3.84 & 0 & 0 & 47.9 & 77.14 \\
+FinVouch (w/o Verifier) & 3.82 & 0.173 & 0.063 & 47.5 & 81.43 \\
+FinVouch (Full) & 4.05 & 0.194 & 0.021 & 56.2 & \textbf{82.71} \\
+\midrule
+\multicolumn{6}{l}{\textit{DeepSeek Flash}} \\
+Dense Top-10 Direct & 1.01 & 0 & 0 & 3.2 & 75.43 \\
+Base Agent & 3.60 & 0 & 0 & 29.1 & 78.57 \\
+Skill Agent & 3.79 & 0 & 0 & 32.1 & 79.86 \\
+ReAct + Standard Search & 4.20 & 0.254 & 0 & 37.6 & 81.29 \\
+ReAct + Shared Reranker & 4.23 & 0.290 & 0 & 38.7 & 81.29 \\
+ReAct + Merged Reranker & 4.29 & 0.363 & 0 & 39.7 & 80.71 \\
+FinVouch (w/o Router) & 3.80 & 0 & 0 & 36.0 & 80.71 \\
+FinVouch (w/o Verifier) & 3.86 & 0.033 & 0.014 & 34.4 & 81.71 \\
+FinVouch (Full) & 3.93 & 0.019 & 0.003 & 39.1 & \textbf{82.86} \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\end{table}
+
+Maintaining an alignment state increases the context carried into each call, while selective retrieval reduces the number of sequential calls on both Flash backbones. On DeepSeek Flash, Full reaches 82.86\% accuracy using 3.93 calls and 39.1k tokens per claim (27.39M overall), within the ReAct range of 37.6k--39.7k tokens and below its 4.20--4.29 calls (Figure~\ref{fig:accuracy-tokens}). On Qwen3.8-Flash, Full also averages fewer calls (4.05 versus 4.12--4.18), but its longer prompts bring the total to 56.2k tokens per claim versus 47.9k--50.0k for ReAct. The trade-off is most apparent in tokens per call on that backbone, which rise from 11.6k--12.0k for ReAct to 13.9k for Full.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{figures/accuracy-token-use.pdf}
+  \caption{Overall accuracy versus mean backbone tokens per claim across all nine configurations on DeepSeek Flash (700 claims; cf. Table~\ref{tab:resource_usage}).}
+  \label{fig:accuracy-tokens}
+\end{figure}
+
+On Qwen3.5-27B, maintaining the verification state accounts for a larger share of the token budget when online searches are infrequent. The three ReAct controls average 3.29--3.31 calls and 31.2k--31.5k tokens per claim, close to the 3.21--3.29 calls and 30.0k--31.9k tokens of the fixed-evidence Base and Skill agents. With \texttt{w/o Verifier}, \texttt{w/o Router} and Full, mean usage is 34.5k, 42.1k and 47.1k tokens per claim, respectively. Full reaches the highest overall accuracy on this backbone with 4.04 calls per claim, including independent checks and any conditional reviews.
+
+\subsection{Retrieval and Reranking Offloading}
+\label{sec:offloading}
+
+\begingroup
+\setlength{\emergencystretch}{1em}
+Selective routing concentrates online embedding and reranking on claims with unresolved qualifiers, using filing embeddings and initial Dense Top-10 evidence precomputed offline. Each online search invokes \texttt{Qwen3-\allowbreak Embedding-8B}, and the Router dispatches candidates to \texttt{Qwen3-\allowbreak Reranker-\allowbreak 8B} in batches of up to 30 claim--block pairs and 24,000 reference tokens. One search or local read can therefore generate multiple physical reranker calls, each counted separately.
+
+FinVouch reduces reranking traffic most on the two Flash backbones, where the ReAct controls search most frequently. On DeepSeek Flash, Full uses 13 online embedding calls against 178 for Standard Search and 41 reranker calls against 432 for Shared and 709 for Merged, a 90.5--94.2\% reduction in reranking traffic. On Qwen3.8-Flash, its 412 reranker calls compare with 700 and 934 (41.1--55.9\% fewer). On Qwen3.5-27B, where Full requests evidence more often than ReAct, it uses 79 reranker calls against 43 and 63 for Shared and Merged, or 0.11 calls per claim across the complete benchmark.\par
+\endgroup

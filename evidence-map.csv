@@ -1,0 +1,24 @@
+Manuscript location,Supported statement,Evidence path,Source lines
+3.1,Frozen Dense Top-10 initial evidence,method/engines/qwen/src/finverify_rs/fixed_top10.py,15-43
+3.1,"Three-view retrieval, depth 60 and reciprocal rank fusion",method/engines/qwen/src/finverify_rs/pipeline/retrieval.py,133-176
+3.1,Request validation and local reads,method/engines/qwen/src/finverify_rs/_engine/acquisition.py,368-409
+3.1,Protection of calculation and alignment source dependencies,method/engines/qwen/src/finverify_rs/pipeline/evidence_runtime.py,112-166
+3.1,Ten-block limit and packet selection,method/engines/qwen/src/finverify_rs/pipeline/snapshots.py,73-88;154-198
+3.2,"Five-dimensional state, four statuses and stale entries",method/engines/qwen/src/finverify_rs/pipeline/alignment_base.py,16-17;90
+3.2,Operand grounding and dependency deferral,method/engines/qwen/src/finverify_rs/pipeline/alignment_physical.py,209-291;442-485
+3.2,28-digit decimal arithmetic and 17 operators,method/engines/qwen/src/finverify_rs/core/calculator.py,96-116;354-408
+3.3,Candidate-blind independent checking and quotation validation,method/engines/qwen/src/finverify_rs/pipeline/references.py,259-340
+3.3,Conditional review and label-change validation,method/engines/qwen/src/finverify_rs/pipeline/_review_helpers.py,76-135
+Algorithm 1,Retargeting after unsuccessful acquisition and final submission,method/engines/qwen/src/finverify_rs/pipeline/solver.py,131-171;778-804
+3;4.1,Stage prompts and 17-operator contracts,scoring/supplement/prompt-templates.json,
+4.1,Registered Qwen3.5-27B Full configuration,method/full/run.py,31-40;48-76
+Table 1;Figure 2,"Accuracy, macro-F1 and complete scoring denominators",scoring/supplement/claim_predictions.csv,
+4.2;4.3,Sixteen exact two-sided McNemar comparisons,scoring/supplement/paired_comparisons.csv,
+Table 2;Table 3,"Searches, reads and evidence-update strata",scoring/supplement/claim_predictions.csv,
+4.4,Independent-check and conditional-review transitions,scoring/supplement/claim_predictions.csv;scoring/supplement/qwen35-review-stages.csv,
+Figure 1;Table 4;Table 5,"Case-study sources, locations and nine predictions",scoring/supplement/case_evidence.json;benchmark/reports/,
+Table 6;Figure 3,"Mean calls, tokens, searches and reads",scoring/supplement/claim_predictions.csv;scoring/supplement/results.csv,
+5.2,Reranker dispatches and batch totals,scoring/supplement/merged_reranker_batches.csv;scoring/supplement/claim_predictions.csv,
+6.1,Three-view retrieval and anchor-protection logs,scoring/supplement/router_audit.jsonl;scoring/supplement/verify_router.py,
+6.1,Numerical errors and regression cases,scoring/supplement/numerical_cases.csv,
+Data Availability,Scored verdicts and available source responses,scoring/supplement/final-outputs.jsonl,

@@ -1,0 +1,578 @@
+{
+  "baseline_paper": {
+    "revision": "2026-12-01",
+    "results_source": "reference/experiments.tex"
+  },
+  "assembled_on": "2026-12-03 Asia/Shanghai",
+  "source_archives": {
+    "/Users/xin/Desktop/codex-project/finverify/FinVouch-rev/投稿佐证材料/FinVouch-Supplement.zip": "737dbd0cf44e5507c4bea998acc1526c2ac337b47fd2ee18c2329f2f77360ecf",
+    "/Users/xin/Desktop/codex-project/finverify/FinVouch-rev/投稿佐证材料/数据仓储/FinVouch-Replication-Inputs.zip": "ac6699f6a9a9451cf31b197a32eef334b300c53bf7d0915829db48efb1f4be72"
+  },
+  "files": {
+    ".gitignore": {
+      "source": "FinVouch release documentation",
+      "sha256": "734daccbb56d4770ee23d9db4e978a8e5d52c0e74281baf903f25f5c73ab6a50",
+      "bytes": 72
+    },
+    "CITATION.cff": {
+      "source": "FinVouch release documentation",
+      "sha256": "3171c78af3acd83c9f900868e76af86938bfc034ec253797aa854b5711aaed7e",
+      "bytes": 647
+    },
+    "LICENSE": {
+      "source": "FinVouch release documentation",
+      "sha256": "4b775c6b1cf1d6dcfe73c6f1947720c6f8bf4aa7558f0ae6ba0c669b05f68260",
+      "bytes": 1067
+    },
+    "README.md": {
+      "source": "FinVouch release documentation",
+      "sha256": "fd19268f92e694e7b68103640f355f404e8f9e9fd54a7b6ebf3106b02815cdf4",
+      "bytes": 2624
+    },
+    "benchmark/reports/HY-2024-02-27_10-K.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/data/reports/HY-2024-02-27_10-K.json",
+      "sha256": "fb3ada2006113bb3a09369f6c6468e474ac9d37b521d9f16601a93f0c0d6ae91",
+      "bytes": 2226528
+    },
+    "benchmark/reports/IRRX-2024-04-17_10-K.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/data/reports/IRRX-2024-04-17_10-K.json",
+      "sha256": "497146490fb50128c7b5033b5ff1604e68aa5b359b97247ac6f7b9c25b403eee",
+      "bytes": 838308
+    },
+    "benchmark/testmini.json": {
+      "source": "testmini.json",
+      "sha256": "09ffb848fec6cc38c7df153500f63388fa5fb7d9bc78300690ddbb83fa4e403a",
+      "bytes": 971086
+    },
+    "data-fields.txt": {
+      "source": "Documentation for the 1 December manuscript evidence",
+      "sha256": "041efe084e6dc64ca5968c8c26d662f38922e95b53663b6ef80b59e9f5e75f4f",
+      "bytes": 1217
+    },
+    "evidence-map.csv": {
+      "source": "Documentation for the 1 December manuscript evidence",
+      "sha256": "60d63954d1dca2235c7f6962fec8c518c7b294a085c33dba68260dd6f7075878",
+      "bytes": 2801
+    },
+    "method/configs/baseline_top10/findver.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/configs/baseline_top10/findver.json",
+      "sha256": "45fda5e7cd703594f0e211177fa3e5ff1bc0ac0a7d36ae29a000f0b7d2c7b9fd",
+      "bytes": 388150
+    },
+    "method/engines/qwen/src/finverify_rs/__init__.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/__init__.py",
+      "sha256": "91447944015cec709e8aa7655f7e9d64e1e4508e7023a57fe3746911c0fc6fed",
+      "bytes": 22
+    },
+    "method/engines/qwen/src/finverify_rs/__main__.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/__main__.py",
+      "sha256": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+      "bytes": 61
+    },
+    "method/engines/qwen/src/finverify_rs/_base/__init__.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_base/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "method/engines/qwen/src/finverify_rs/_base/protocol.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_base/protocol.py",
+      "sha256": "a97b97dc83b34445d400c13bf25eef8b2fb669a2a0aba7ae271ba3d7fda453e8",
+      "bytes": 11425
+    },
+    "method/engines/qwen/src/finverify_rs/_base/runtime.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_base/runtime.py",
+      "sha256": "6beeea9017b49019949b20e4875e8578778147253690b8afc0886498eebedd23",
+      "bytes": 7975
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/__init__.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/acquisition.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/acquisition.py",
+      "sha256": "e072effdb9762c7474bbacf997b3a6476d8adc422fce4a62d0890745820e0638",
+      "bytes": 31307
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/connections.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/connections.py",
+      "sha256": "0c5b1677815a66cfe132567eb369dfaffdc87057494ec60ea13cd0d1634b28dd",
+      "bytes": 5799
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/controller.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/controller.py",
+      "sha256": "750caa413ee9ca9bb55fe6a0b8027af73c210345e7bcfd84dbec82705c8db9a4",
+      "bytes": 28232
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/index_store.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/index_store.py",
+      "sha256": "b575699468475e1347b37719396a7c999ac40946ee525972bbc22528f8e5f95e",
+      "bytes": 4269
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/interface.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/interface.py",
+      "sha256": "f04944b4ce537ed8c591a6bd7d36a9dc8df302ba7c10a8022db2a572eae66035",
+      "bytes": 67406
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/preparation.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/preparation.py",
+      "sha256": "d920bbe34d94c51c337f9ed31de409f44d0fd6d6a0923ed14148d66373cb20c3",
+      "bytes": 31311
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/retrieval.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/retrieval.py",
+      "sha256": "c787f6769562004093227abae4efceb8152583dea1d7863caf2ea5186cce9bd2",
+      "bytes": 18159
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/semantics.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/semantics.py",
+      "sha256": "38b25c545921684725f77ef546a3de009bf3130af58b17b7c771307bd9a4942f",
+      "bytes": 31076
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/tokens.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/tokens.py",
+      "sha256": "645fa0b3d3fc623db5e18da2d89deb924fd42be0e36faaa8177e2b750054b77a",
+      "bytes": 5750
+    },
+    "method/engines/qwen/src/finverify_rs/_engine/transport.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/_engine/transport.py",
+      "sha256": "fc59f832293b19bc0e5e315359e5171b4d3e05f7486e46d76469275fef783d66",
+      "bytes": 30522
+    },
+    "method/engines/qwen/src/finverify_rs/baseline.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/baseline.py",
+      "sha256": "259598b286a71888a25a09fc707fd3540f6da62479d39398341835e16d5bc19e",
+      "bytes": 14147
+    },
+    "method/engines/qwen/src/finverify_rs/baseline_protocol.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/baseline_protocol.py",
+      "sha256": "b5b0775b5b303eea6b8373589152e47d3d6a318c1f6c08be078e6162bdcf803c",
+      "bytes": 2487
+    },
+    "method/engines/qwen/src/finverify_rs/billing.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/billing.py",
+      "sha256": "a4dd463ef54fa814536bc0ec3b81244e227bbcd848066eaf46f0da274e01693a",
+      "bytes": 2879
+    },
+    "method/engines/qwen/src/finverify_rs/chat_response.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/chat_response.py",
+      "sha256": "2c39120920420a1ff469a6c32b66e2ee1606f835a1d07a7fa67710c6417b2e6e",
+      "bytes": 3756
+    },
+    "method/engines/qwen/src/finverify_rs/cli.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/cli.py",
+      "sha256": "590f3b840fa530ba25192593a26a31f75f7dee9f9983fd9e45fe55ba9ddc9ed7",
+      "bytes": 8846
+    },
+    "method/engines/qwen/src/finverify_rs/core/__init__.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/__init__.py",
+      "sha256": "31ec92580dee5f25d2f4106ad00bc2598416db69c37fb2f479da27d1b192402f",
+      "bytes": 204
+    },
+    "method/engines/qwen/src/finverify_rs/core/calculator.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/calculator.py",
+      "sha256": "021d3184894b2756c85d1b0164c4593dc4d0248fa8f4555d265b63158c8bc4f0",
+      "bytes": 24973
+    },
+    "method/engines/qwen/src/finverify_rs/core/data.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/data.py",
+      "sha256": "658a6954a8eeb885ae9ebf5f9206dc09924249c8a6656cdf128b2dc9f960c778",
+      "bytes": 12621
+    },
+    "method/engines/qwen/src/finverify_rs/core/reasoning.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/reasoning.py",
+      "sha256": "887abfb1752275635168f71c80935102bf6e16be155c1da10729149158ef705e",
+      "bytes": 14321
+    },
+    "method/engines/qwen/src/finverify_rs/core/retrieval.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/retrieval.py",
+      "sha256": "eea7f53ee4a744b1e14f341c47630f92dbc88a48708cdb97428f572372bf16a5",
+      "bytes": 16873
+    },
+    "method/engines/qwen/src/finverify_rs/core/run.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/run.py",
+      "sha256": "969202af1e2e54981e047c8a0860e4b559b6fc8a95dcfafb3b4335709a6079bf",
+      "bytes": 23864
+    },
+    "method/engines/qwen/src/finverify_rs/core/services.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/core/services.py",
+      "sha256": "8afe2b33346a0bfc49f8544da583eb769662ee7fe9f636efe0ee843865f823cf",
+      "bytes": 21231
+    },
+    "method/engines/qwen/src/finverify_rs/evaluation.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/evaluation.py",
+      "sha256": "21e405159c2511707f5e28d541f00b0d95c96c64e97507a9faae1a3a86ab79e5",
+      "bytes": 11988
+    },
+    "method/engines/qwen/src/finverify_rs/final_output.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/final_output.py",
+      "sha256": "7b4de3121a0c0e4f7e8f2e9d2245eef8bc40d9c19015cf3b6cfaa6e4bbadc1d1",
+      "bytes": 4693
+    },
+    "method/engines/qwen/src/finverify_rs/fixed_top10.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/fixed_top10.py",
+      "sha256": "bb17d7ebc0fbc37d0e5228f4b56693c23b44636aa33703b286bf32ce5583894a",
+      "bytes": 2691
+    },
+    "method/engines/qwen/src/finverify_rs/independent_panel.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/independent_panel.py",
+      "sha256": "d0fda750b7f9441220da588590f1ee77b789f3374d3516e71c10f080c58b21a7",
+      "bytes": 11769
+    },
+    "method/engines/qwen/src/finverify_rs/initial_evidence.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/initial_evidence.py",
+      "sha256": "49af85f33cf7ba5a2e1d6a245a7ac0145fbe86a69a6ca431a7cc9f4897aae9ac",
+      "bytes": 3196
+    },
+    "method/engines/qwen/src/finverify_rs/live.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/live.py",
+      "sha256": "5082ce257ab365972570f0a41260481cce7caefdba872f087a8c2a235088d73c",
+      "bytes": 41272
+    },
+    "method/engines/qwen/src/finverify_rs/models.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/models.py",
+      "sha256": "5b724c04224864f1e8e07369c3f8d4d5456352f8dac5505b6ad2f2206e59edb0",
+      "bytes": 6345
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/__init__.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/_review_helpers.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/_review_helpers.py",
+      "sha256": "86318698b61da7d0dba77dba85f0b75c0bfbacdc1df221fe5c9bcf01fd6558e4",
+      "bytes": 7370
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/alignment.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/alignment.py",
+      "sha256": "60ff74e6a1c2b3765c72e027a51b6d105e1e7d268caba2e78c457455f4a9a8af",
+      "bytes": 14901
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/alignment_base.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/alignment_base.py",
+      "sha256": "e0cfcf538e2544fa5a26d2552e22a4472b7a3eb0587228ca929565c2bf889c96",
+      "bytes": 18710
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/alignment_physical.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/alignment_physical.py",
+      "sha256": "db58401b5231e592894458ae6a1c61590000fbbf480c49343da46334da4d9d87",
+      "bytes": 31967
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/alignment_requests.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/alignment_requests.py",
+      "sha256": "15fb1783fbd0c0845d3d44d67fea6c20c18a4c17f6cb222f1105d2f5ae9db478",
+      "bytes": 8008
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/alignment_state.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/alignment_state.py",
+      "sha256": "c4cba30e9d5edc7d48d1add103443c9d2685c80c95c3101fa812c4cc08aabd43",
+      "bytes": 19509
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/budget.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/budget.py",
+      "sha256": "2ee221e136968342092817670f4d5857d77ec838055deb9b72aebcc9b63a7d06",
+      "bytes": 2135
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/evidence.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/evidence.py",
+      "sha256": "bbbaf68b06e1f54b0d6409e94ac8c9b01a36ef9777a050b5e5cf18448cf36fe2",
+      "bytes": 19158
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/evidence_runtime.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/evidence_runtime.py",
+      "sha256": "ae968e0d05800640ddbd0c6fe64d35d4f02971d248dd6e9ed9e33fb8327d2d22",
+      "bytes": 21913
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/grounding.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/grounding.py",
+      "sha256": "0d04e80fb1ee0b91e34e06dcb99bfe9e8ca623dfec3d984a19b179e4f22ca62c",
+      "bytes": 5089
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/joint_retrieval.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/joint_retrieval.py",
+      "sha256": "82353d32d7910bcc79b8e97e1ffd694b1bdace83eeada361c303b86d55f73aab",
+      "bytes": 8614
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/protocol.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/protocol.py",
+      "sha256": "1611929493b5f16913e8551dc2a7413f00136eaa6a98e168265525cbb2f78485",
+      "bytes": 4394
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/protocol_common.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/protocol_common.py",
+      "sha256": "394a95ef6f732081875a13e22ce898b983e1afb72c97d6a0e931058589571625",
+      "bytes": 14400
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/protocol_envelope.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/protocol_envelope.py",
+      "sha256": "2db183d160c58cf22fff0a9b08c1e086532e6fa39107d97d1609d8a1a08c97fe",
+      "bytes": 9322
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/protocol_grounding.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/protocol_grounding.py",
+      "sha256": "b28fa2c71a4fede4cc24ba628593d25c9bb3aae05efa929d10b765f5ca39b704",
+      "bytes": 3196
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/references.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/references.py",
+      "sha256": "1d414ee7ff26221b9bbcd3e6aaadcaef382227539aa06201d0f611a37e1cff89",
+      "bytes": 22867
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/request_flow.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/request_flow.py",
+      "sha256": "9fdcc67bf97ecf172c5dfba446d8eee5f45acae46113576de0d6a1eca5d7e459",
+      "bytes": 21295
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/request_legacy.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/request_legacy.py",
+      "sha256": "7e8ccc2ba3b2f9c69e6a0fb9e3f9c3416fcdd693e6e1041f03d8797d18f5a943",
+      "bytes": 15272
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/request_transport.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/request_transport.py",
+      "sha256": "05464054d6b8c6afc493ad44abca325dabc2b7b2394bdb29e6e3fbbc9c673de4",
+      "bytes": 16071
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/retrieval.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/retrieval.py",
+      "sha256": "9db1330f7c1a0f4d07ec5ef8f6eb0673a5d57c54a31631c746de32d14b5011db",
+      "bytes": 17789
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/selectors.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/selectors.py",
+      "sha256": "3b435eeb7dc2a69bd37c6e9951f77adb96e0f368b10e135680ae46ded9a43578",
+      "bytes": 2625
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/semantic_completion.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/semantic_completion.py",
+      "sha256": "2856ff5a96355f7c9bb44f6a1aefd4839cf7afcb16c1230a5946edae988639ea",
+      "bytes": 10966
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/semantic_tables.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/semantic_tables.py",
+      "sha256": "cfe58f38708cc392ff186c5b8b478db1ac0a572b141bfc96eba427d3c3ca44c8",
+      "bytes": 8383
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/snapshots.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/snapshots.py",
+      "sha256": "7fe91d4135ea9037d6313cfc1dc96067abee8b8d8f8d3fbe22d70b2aca9e4572",
+      "bytes": 12578
+    },
+    "method/engines/qwen/src/finverify_rs/pipeline/solver.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/pipeline/solver.py",
+      "sha256": "81c96ae8368378e5106b70f2b3f069cccb801f74b42b3f19ca4366674b5abb44",
+      "bytes": 65799
+    },
+    "method/engines/qwen/src/finverify_rs/prepare.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/prepare.py",
+      "sha256": "8e71a90936ab2408868887916491679e90aa3ccb03ced1421eaecc5666e2bc30",
+      "bytes": 5140
+    },
+    "method/engines/qwen/src/finverify_rs/protocol.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/protocol.py",
+      "sha256": "630bd24ef5ff8e4369f343a9fbfd9d00edfb90b4fe7a94302b2ba2cb6f04cf87",
+      "bytes": 20147
+    },
+    "method/engines/qwen/src/finverify_rs/rate_limit.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/rate_limit.py",
+      "sha256": "eea7dcad07f8e19b3ef6c08bb73445611b08f65f06da9ecc555596c604f0dc68",
+      "bytes": 11553
+    },
+    "method/engines/qwen/src/finverify_rs/resources/contracts/CALCULATOR_CONTRACT.md": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/resources/contracts/CALCULATOR_CONTRACT.md",
+      "sha256": "7901c99cb145df8aa326ea8b4fd70935ec5aae2d889a05d70d76a3419a0aa297",
+      "bytes": 167
+    },
+    "method/engines/qwen/src/finverify_rs/resources/contracts/PROMPT_CONTRACTS.md": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/resources/contracts/PROMPT_CONTRACTS.md",
+      "sha256": "c4c6f9cad7638f5bb9fbbc1bdb5f72925ec34824fddce33ab218e690d9e3f532",
+      "bytes": 10028
+    },
+    "method/engines/qwen/src/finverify_rs/resources/method.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/resources/method.json",
+      "sha256": "b212be4126f41a0a12d8ea13d01e2e673e98eeb0ad14e1033ef6af0d86e93977",
+      "bytes": 4750
+    },
+    "method/engines/qwen/src/finverify_rs/resources/reference_tokenizer/LICENSE": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/resources/reference_tokenizer/LICENSE",
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "bytes": 11343
+    },
+    "method/engines/qwen/src/finverify_rs/resources/reference_tokenizer/tokenizer.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/resources/reference_tokenizer/tokenizer.json",
+      "sha256": "83cdf8c3a34f68862319cb1810ee7b1e2c0a44e0864ae930194ddb76bb7feb8d",
+      "bytes": 11422947
+    },
+    "method/engines/qwen/src/finverify_rs/runner.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/runner.py",
+      "sha256": "16565b15b1f467fe3b7596416d87dd4576feba53e5555e9fe03b3e9afea5ff4f",
+      "bytes": 10063
+    },
+    "method/engines/qwen/src/finverify_rs/runtime.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/runtime.py",
+      "sha256": "97835a3cf15f6f2863371f66cb3c50e7b475ce62a6d183b3eaaf318cdd5ebc9f",
+      "bytes": 2257
+    },
+    "method/engines/qwen/src/finverify_rs/services.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/services.py",
+      "sha256": "59080600bdab9e5e5123fe05e1586c0c64201b34c6343efac9bf404cf6de1daf",
+      "bytes": 43924
+    },
+    "method/engines/qwen/src/finverify_rs/transport.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/transport.py",
+      "sha256": "5f98a8ab0e2a80e9f3cd53d15bed725edf056948a1f9b17f64de47da536e7f97",
+      "bytes": 11479
+    },
+    "method/engines/qwen/src/finverify_rs/variants.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/engines/qwen/src/finverify_rs/variants.py",
+      "sha256": "8f90ce935a4058d5c4323be74fae99c25a67d746e4e363ca9ee418a6ccb078bb",
+      "bytes": 4330
+    },
+    "method/experiments/dense-r1s1-20261112/panels/testmini.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/experiments/dense-r1s1-20261112/panels/testmini.json",
+      "sha256": "d8c188dc132537ccb8f05832d4823c63db7ecccfb67c2c6f1330a396870f4a47",
+      "bytes": 244150
+    },
+    "method/full/campaign-source/cli.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/full/campaign-source/cli.py",
+      "sha256": "11655e5105928f73889bdbfc899a47f492f41cc062474a4e68c79c0fb9849c9d",
+      "bytes": 9079
+    },
+    "method/full/campaign-source/evaluation.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/full/campaign-source/evaluation.py",
+      "sha256": "ff4867492a224ac5fc1ca499085e6e4603902d64c5683985a85edc784e24095f",
+      "bytes": 12446
+    },
+    "method/full/recorded-python-sha256.json": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/full/recorded-python-sha256.json",
+      "sha256": "d568ddd3d98196c6a7fb7df183223fbb5b7ee64a85de49d03595967dc3b33c47",
+      "bytes": 6401
+    },
+    "method/full/run.py": {
+      "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/full/run.py",
+      "sha256": "e62c05d292fe33adcd5a9c048b0c9ab9dc6d426a12c78e51f913c5447d8c8c7c",
+      "bytes": 4102
+    },
+    "reference/experiments.tex": {
+      "source": "experiments.tex",
+      "sha256": "0ba2ab282bdfb8ca35ad88685073f6ec7ca0c4cc604bf0ba5dd6cfb0a870f7c3",
+      "bytes": 30904
+    },
+    "scoring/LICENSE": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/LICENSE",
+      "sha256": "4b775c6b1cf1d6dcfe73c6f1947720c6f8bf4aa7558f0ae6ba0c669b05f68260",
+      "bytes": 1067
+    },
+    "scoring/supplement/FinDVer-LICENSE.txt": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/FinDVer-LICENSE.txt",
+      "sha256": "4b775c6b1cf1d6dcfe73c6f1947720c6f8bf4aa7558f0ae6ba0c669b05f68260",
+      "bytes": 1067
+    },
+    "scoring/supplement/case_evidence.json": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/case_evidence.json",
+      "sha256": "efa68b23d63237dbbd4e7b83097a53cba9cb5928a46530687471f638e1b15950",
+      "bytes": 12758
+    },
+    "scoring/supplement/claim_predictions.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/claim_predictions.csv",
+      "sha256": "61ea131bde40a2b76e7a83c1f2c57193c8507fee7dc987fc50f55bbec10ec480",
+      "bytes": 1642557
+    },
+    "scoring/supplement/deepseek-output-windows.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/deepseek-output-windows.csv",
+      "sha256": "14f16eefacaf810a1084b5e028faec1d0a8cf9b4eddc8f8f776f5b5cfccf6cb7",
+      "bytes": 521
+    },
+    "scoring/supplement/final-outputs.jsonl": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/final-outputs.jsonl",
+      "sha256": "24951047fc6e1b9232720ceac06ec7a21f2229e09479403d28d577b547b868e5",
+      "bytes": 12854670
+    },
+    "scoring/supplement/merged_reranker_batches.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/merged_reranker_batches.csv",
+      "sha256": "931e67159b37255539709cab4caf664772fe4e258dc286752f89686494316011",
+      "bytes": 578
+    },
+    "scoring/supplement/numerical_cases.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/numerical_cases.csv",
+      "sha256": "dfb5f09e194348bd7df7f38468956d5ffebba0ebe36bdb1eb7d37cd05aeabf09",
+      "bytes": 25422
+    },
+    "scoring/supplement/paired_comparisons.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/paired_comparisons.csv",
+      "sha256": "efff7e2203472c9a3d785d17d853a635080e2bafbb9f6cfabf489ca36d8cfa96",
+      "bytes": 1148
+    },
+    "scoring/supplement/prompt-templates.json": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/prompt-templates.json",
+      "sha256": "ccb6abd80addfcb96e6ebce55b00ad2a0e0df4d6a74943df0cab986d7418442e",
+      "bytes": 91725
+    },
+    "scoring/supplement/qwen35-review-stages.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/qwen35-review-stages.csv",
+      "sha256": "856e8d1a261027017731c2a2478f4f10c6dff539812c59ceedabdc057e0729eb",
+      "bytes": 39711
+    },
+    "scoring/supplement/react-pairs.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/react-pairs.csv",
+      "sha256": "41f7e1f86441124327632f85fe14521063d7d7fd644877110ec225c884ad6ecb",
+      "bytes": 136441
+    },
+    "scoring/supplement/results.csv": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/results.csv",
+      "sha256": "a090b4c7397fa56ff61664d62129482b2ade6849cde9fa5f9e5242faf03b5ce9",
+      "bytes": 10233
+    },
+    "scoring/supplement/router_audit.jsonl": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/router_audit.jsonl",
+      "sha256": "401a6db7f4f5fe6d60747ebc3d2e72eea8393bee9e07e29a25e2cd56f3aebf8d",
+      "bytes": 485057
+    },
+    "scoring/supplement/verify_router.py": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/verify_router.py",
+      "sha256": "6bdc13f7730f755ab7a2e83aa33826a2849737ed160cbea46c5adfe34b224404",
+      "bytes": 4773
+    },
+    "scoring/verify_current_paper.py": {
+      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/verify_current_paper.py",
+      "sha256": "5e0bed0a7adafb456b011dfdcf5b217c11e68fb1e9de530d37f2579ecb969e8f",
+      "bytes": 19486
+    },
+    "verification/latest-manuscript-predictions.csv": {
+      "source": "claim_predictions.csv",
+      "sha256": "1f06de96ae9f5800dc4b1f175ab870c0ecd5f0930178608798299ec8f0d09e8d",
+      "bytes": 1207114
+    },
+    "verification/manuscript-audit.json": {
+      "source": "/tmp/finvouch-manuscript-verification.json",
+      "sha256": "1d26f635e56db15780f771388e99640c22afef841338d76b30e2ac8f249eee4d",
+      "bytes": 374
+    },
+    "verification/method-source-audit.json": {
+      "source": "Documentation for the 1 December manuscript evidence",
+      "sha256": "d4dad6ce2b8ee7ebc429fcbd1a2a8e723be82e149780a455e876264ad6f60d1c",
+      "bytes": 25294
+    },
+    "verification/source-crosscheck.json": {
+      "source": "Generated by exact key and field comparison; no predictions changed",
+      "sha256": "76a0d743640e1bc80d420257ef2a4abbdec61e0333536e797b3f703b968836e0",
+      "bytes": 574
+    },
+    "verify_all.py": {
+      "source": "New offline orchestrator for the curated sources",
+      "sha256": "8e4be8de5bcca2b09742974bf1a777fe875c64c015cb633d865f8191e818e56b",
+      "bytes": 4531
+    },
+    "verify_manuscript.py": {
+      "source": "/tmp/verify_manuscript.py",
+      "sha256": "1f769028a01bc7ca20a8d01f296ce352bdaeee8fc8ec6837a3e793c083c0dece",
+      "bytes": 13889
+    }
+  },
+  "public_release": {
+    "repository": "https://github.com/tao617/FinVouch",
+    "tag": "v1.0.0",
+    "url": "https://github.com/tao617/FinVouch/releases/tag/v1.0.0"
+  }
+}
