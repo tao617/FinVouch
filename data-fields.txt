@@ -12,8 +12,8 @@ no_final_submission: no final submitted response, response is null.
 
 paired_comparisons.csv contains exact two-sided McNemar probabilities on claim-level correctness, recorded as raw p-values.
 
-Table 6 means use 700 claims per configuration. Token fields sum recorded usage receipts; blank fields identify absent receipts.
-Qwen3.8-Flash Full token and reranker fields use scored attempts. Standard Search call counts include recorded retries, while its token fields use scored attempts.
+Table 6 means use 700 claims per configuration. Backbone calls and tokens count completed responses in the scored attempt, excluding failed transport and rate-limit retries and superseded recovery runs. Token fields sum recorded usage receipts. Blank fields identify absent receipts.
+Section 5.2 uses reranker dispatches from the scored attempt.
 Qwen3.8-Flash Merged reranker counts are recorded by batch.
-DeepSeek Flash resource counts include recorded retries. Shared Reranker submission and conditional review use a 1,024-token scoring window.
+DeepSeek Flash Shared Reranker submission and conditional review use a 1,024-token scoring window.
 searches and reads count online actions after the initial Dense Top-10 selection.

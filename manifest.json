@@ -1,12 +1,12 @@
 {
   "baseline_paper": {
-    "revision": "2026-12-01",
+    "revision": "2026-12-09",
     "results_source": "reference/experiments.tex"
   },
-  "assembled_on": "2026-12-03 Asia/Shanghai",
+  "assembled_on": "2026-12-09 Asia/Shanghai",
   "source_archives": {
-    "/Users/xin/Desktop/codex-project/finverify/FinVouch-rev/投稿佐证材料/FinVouch-Supplement.zip": "737dbd0cf44e5507c4bea998acc1526c2ac337b47fd2ee18c2329f2f77360ecf",
-    "/Users/xin/Desktop/codex-project/finverify/FinVouch-rev/投稿佐证材料/数据仓储/FinVouch-Replication-Inputs.zip": "ac6699f6a9a9451cf31b197a32eef334b300c53bf7d0915829db48efb1f4be72"
+    "FinVouch-Supplement.zip (v1.0.1 release asset)": "13ef6d370828545df1ec0a5127c6c8ccf07ffcbad4b56d7e5a86285229ad9147",
+    "FinVouch-Replication-Inputs.zip (Zenodo 24990897)": "3de5cbb6cdf3f7f5d3f6e8d04c76e46831ebaa209214a8d7bce3d8449c6cffcc"
   },
   "files": {
     ".gitignore": {
@@ -15,8 +15,8 @@
       "bytes": 72
     },
     "CITATION.cff": {
-      "source": "FinVouch release documentation",
-      "sha256": "3171c78af3acd83c9f900868e76af86938bfc034ec253797aa854b5711aaed7e",
+      "source": "FinVouch v1.0.1 release documentation",
+      "sha256": "0fff114ba98b09ab4d96dca77930cda56f05b4a195577df26322f46d2247deda",
       "bytes": 647
     },
     "LICENSE": {
@@ -25,9 +25,9 @@
       "bytes": 1067
     },
     "README.md": {
-      "source": "FinVouch release documentation",
-      "sha256": "fd19268f92e694e7b68103640f355f404e8f9e9fd54a7b6ebf3106b02815cdf4",
-      "bytes": 2624
+      "source": "FinVouch v1.0.1 release documentation",
+      "sha256": "e7f3522b1a93c848df2a7b60a2f2fa2947040957af1f71eb610e62a71d04225c",
+      "bytes": 3287
     },
     "benchmark/reports/HY-2024-02-27_10-K.json": {
       "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/data/reports/HY-2024-02-27_10-K.json",
@@ -45,14 +45,14 @@
       "bytes": 971086
     },
     "data-fields.txt": {
-      "source": "Documentation for the 1 December manuscript evidence",
-      "sha256": "041efe084e6dc64ca5968c8c26d662f38922e95b53663b6ef80b59e9f5e75f4f",
-      "bytes": 1217
+      "source": "Documentation for the 9 December manuscript evidence",
+      "sha256": "24e977b29574b0be18e424328f0e68b0b51b74a6a855e689057b121cd50f3ac1",
+      "bytes": 1228
     },
     "evidence-map.csv": {
-      "source": "Documentation for the 1 December manuscript evidence",
-      "sha256": "60d63954d1dca2235c7f6962fec8c518c7b294a085c33dba68260dd6f7075878",
-      "bytes": 2801
+      "source": "Documentation for the 9 December manuscript evidence",
+      "sha256": "581a74e7bd250640f83293c7e39d1e710af3b540d3800e1f5f52eb6cc84931f1",
+      "bytes": 2963
     },
     "method/configs/baseline_top10/findver.json": {
       "source": "FinVouch-Replication-Inputs.zip::FinVouch-Replication-Inputs/configs/baseline_top10/findver.json",
@@ -455,9 +455,9 @@
       "bytes": 4102
     },
     "reference/experiments.tex": {
-      "source": "experiments.tex",
-      "sha256": "0ba2ab282bdfb8ca35ad88685073f6ec7ca0c4cc604bf0ba5dd6cfb0a870f7c3",
-      "bytes": 30904
+      "source": "FinVouch-Electronics-source.zip::experiments.tex (9 December revision)",
+      "sha256": "753427b028a1ed2a47d2fbc57898275641fc28c4066d76a71ee406f9bede4ca1",
+      "bytes": 32823
     },
     "scoring/LICENSE": {
       "source": "FinVouch-Supplement.zip::FinVouch-Supplement/LICENSE",
@@ -475,9 +475,9 @@
       "bytes": 12758
     },
     "scoring/supplement/claim_predictions.csv": {
-      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/claim_predictions.csv",
-      "sha256": "61ea131bde40a2b76e7a83c1f2c57193c8507fee7dc987fc50f55bbec10ec480",
-      "bytes": 1642557
+      "source": "FinVouch v1.0.1 S1::supplement/claim_predictions.csv",
+      "sha256": "fb50efc008b715686ed73de58d3e2b0083750b9f4c08460a3c9149b2f2ad1185",
+      "bytes": 1642551
     },
     "scoring/supplement/deepseek-output-windows.csv": {
       "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/deepseek-output-windows.csv",
@@ -520,8 +520,8 @@
       "bytes": 136441
     },
     "scoring/supplement/results.csv": {
-      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/supplement/results.csv",
-      "sha256": "a090b4c7397fa56ff61664d62129482b2ade6849cde9fa5f9e5242faf03b5ce9",
+      "source": "FinVouch v1.0.1 S1::supplement/results.csv",
+      "sha256": "1f9df65b85b20b4bb231b37d203325d036eaa0de868b2c532263900d26193470",
       "bytes": 10233
     },
     "scoring/supplement/router_audit.jsonl": {
@@ -535,9 +535,9 @@
       "bytes": 4773
     },
     "scoring/verify_current_paper.py": {
-      "source": "FinVouch-Supplement.zip::FinVouch-Supplement/verify_current_paper.py",
-      "sha256": "5e0bed0a7adafb456b011dfdcf5b217c11e68fb1e9de530d37f2579ecb969e8f",
-      "bytes": 19486
+      "source": "FinVouch v1.0.1 S1::verify_current_paper.py",
+      "sha256": "8b6bb8135313170b6c08693105f55c3c11e96cad33033f5883a90be026a6fac1",
+      "bytes": 19480
     },
     "verification/latest-manuscript-predictions.csv": {
       "source": "claim_predictions.csv",
@@ -545,9 +545,9 @@
       "bytes": 1207114
     },
     "verification/manuscript-audit.json": {
-      "source": "/tmp/finvouch-manuscript-verification.json",
-      "sha256": "1d26f635e56db15780f771388e99640c22afef841338d76b30e2ac8f249eee4d",
-      "bytes": 374
+      "source": "Generated by verify_manuscript.py for the 9 December manuscript",
+      "sha256": "0af2b50fc1aa75c8eb45726bc70dff13b7c665c4486d4c2c18bab3b87bcc2af9",
+      "bytes": 385
     },
     "verification/method-source-audit.json": {
       "source": "Documentation for the 1 December manuscript evidence",
@@ -555,8 +555,8 @@
       "bytes": 25294
     },
     "verification/source-crosscheck.json": {
-      "source": "Generated by exact key and field comparison; no predictions changed",
-      "sha256": "76a0d743640e1bc80d420257ef2a4abbdec61e0333536e797b3f703b968836e0",
+      "source": "Generated by exact key and verdict comparison for the v1.0.1 S1",
+      "sha256": "098d0c2b5c444e3d01cde78c7d23378b69ed9b2b296c617a948f546cd50205e3",
       "bytes": 574
     },
     "verify_all.py": {
@@ -565,14 +565,18 @@
       "bytes": 4531
     },
     "verify_manuscript.py": {
-      "source": "/tmp/verify_manuscript.py",
-      "sha256": "1f769028a01bc7ca20a8d01f296ce352bdaeee8fc8ec6837a3e793c083c0dece",
-      "bytes": 13889
+      "source": "Offline comparison of released scoring records and manuscript tables",
+      "sha256": "d64d849f1446d067c619c1111f0a603913d9a3cd5a4b3c343b316f0e5096a95e",
+      "bytes": 13938
     }
   },
   "public_release": {
     "repository": "https://github.com/tao617/FinVouch",
-    "tag": "v1.0.0",
-    "url": "https://github.com/tao617/FinVouch/releases/tag/v1.0.0"
+    "tag": "v1.0.1",
+    "url": "https://github.com/tao617/FinVouch/releases/tag/v1.0.1"
+  },
+  "historical_source_archives": {
+    "FinVouch-Supplement.zip": "737dbd0cf44e5507c4bea998acc1526c2ac337b47fd2ee18c2329f2f77360ecf",
+    "FinVouch-Replication-Inputs.zip": "ac6699f6a9a9451cf31b197a32eef334b300c53bf7d0915829db48efb1f4be72"
   }
 }

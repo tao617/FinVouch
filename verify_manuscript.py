@@ -206,7 +206,9 @@ def check_paired(records, groups, tex):
         probabilities[key] = p
     paragraph_keys = {
         "Combining qualifier-driven retrieval": [(MODELS[0], "Base"), (MODELS[1], "Base"), (MODELS[2], "Base"), (MODELS[0], "Skill")],
-        "The advantage over free-text ReAct search": [(MODELS[1], CONTROLS[1]), (MODELS[1], CONTROLS[2])],
+        "The advantage over free-text ReAct search": [
+            (MODELS[1], CONTROLS[1]), (MODELS[1], CONTROLS[2]), (MODELS[0], CONTROLS[0]),
+        ],
         "Enabling the Router improves overall accuracy": [(MODELS[0], "w/o Router"), (MODELS[1], "w/o Router"), (MODELS[2], "w/o Router")],
     }
     linked = 0

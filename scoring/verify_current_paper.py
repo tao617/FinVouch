@@ -78,8 +78,8 @@ def check_results(groups):
             total = sum(int(v) for v in values if v)
             divisor = 700000 if src == "backbone_tokens" else 700
             check(round(total/divisor, precision) == float(overall[dst]), f"Table 6: {model}, {config}, {src}")
-    # Table 6 counts recorded calls. Section 5.1 reports tokens from the scored attempts.
-    for config, expected_calls, expected_tokens in (("ReAct", 2881, 33510066), ("Full", 2833, 39361534)):
+    # Table 6 and Section 5.1 both count completed backbone responses in the scored attempt.
+    for config, expected_calls, expected_tokens in (("ReAct", 2879, 33510066), ("Full", 2833, 39361534)):
         group = groups["Qwen3.8-Flash", config]
         check(all(r["llm_calls"] == r["llm_calls_with_token_usage"] for r in group.values()),
               f"Qwen3.8-Flash receipt coverage: {config}")
@@ -89,8 +89,8 @@ def check_results(groups):
         print(f"Qwen3.8-Flash | {config} | {calls/len(group):.2f} calls per claim | "
               f"{tokens/1e6:.2f}M scored-attempt backbone tokens")
     recovered = groups["Qwen3.8-Flash", "ReAct"]["numeric-val-90"]
-    check((int(recovered["llm_calls"]), int(recovered["backbone_tokens"])) == (5, 52293),
-          "Qwen3.8-Flash Standard Search numeric-val-90 recorded calls and scored-attempt tokens")
+    check((int(recovered["llm_calls"]), int(recovered["backbone_tokens"])) == (3, 52293),
+          "Qwen3.8-Flash Standard Search numeric-val-90 scored-attempt calls and tokens")
     return reported
 
 
@@ -158,7 +158,7 @@ def check_retrieval(groups):
 
     # Physical reranker dispatches in Standard, Shared, Merged and Full order.
     # Qwen3.8 Merged has batch-level counts in merged_reranker_batches.csv.
-    rerank_reference = ((0, 43, 63, 79), (0, 700, None, 412), (0, 432, 709, 41))
+    rerank_reference = ((0, 43, 63, 76), (0, 700, None, 412), (0, 432, 709, 41))
     for model, expected_totals in zip(MODELS, rerank_reference):
         for config, expected in zip((*CONTROLS, "Full"), expected_totals):
             counts = [int(r["rerank_calls"]) for r in groups[model, config].values() if r["rerank_calls"] != ""]

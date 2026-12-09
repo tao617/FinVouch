@@ -2,7 +2,7 @@
   "latest_file": "claim_predictions.csv",
   "latest_sha256": "1f06de96ae9f5800dc4b1f175ab870c0ecd5f0930178608798299ec8f0d09e8d",
   "compact_file": "scoring/supplement/claim_predictions.csv",
-  "compact_sha256": "61ea131bde40a2b76e7a83c1f2c57193c8507fee7dc987fc50f55bbec10ec480",
+  "compact_sha256": "fb50efc008b715686ed73de58d3e2b0083750b9f4c08460a3c9149b2f2ad1185",
   "unique_keys": 18900,
   "compared_fields": [
     "backbone",
