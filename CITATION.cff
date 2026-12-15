@@ -24,7 +24,7 @@ authors: &authors
   - family-names: "Zhao"
     given-names: "Kang"
     orcid: "https://orcid.org/0009-0006-0984-1473"
-repository-code: "https://github.com/tao617/FinVouch-Entropy"
+repository-code: "https://github.com/tao617/FinVouch"
 license: MIT
 abstract: >-
   FinVouch provides the verification engine and offline evaluation for the

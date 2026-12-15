@@ -88,7 +88,7 @@ Accuracy, macro-F1 and subset accuracies are percentages. IE covers 250 informat
 
 The [inference entry point](reproduce.py) combines the two frozen engines, the merged-evidence control and the supplementary prompt templates. The unified runner supports the nine configurations below. The frozen records above are the reference for the paper. New API responses can vary.
 
-1. Extract `FinVouch-Replication-Data.zip` into its own directory alongside the repository. The dataset DOI is [10.5281/zenodo.25219844](https://doi.org/10.5281/zenodo.25219844). The SHA-256 of this release ZIP is `d92f3d80e040ad74472f14e6d2e2a9744f4ccd9b2c58fae4b6b4050b32e570d9`.
+1. Extract `FinVouch-Replication-Data.zip` into its own directory alongside the repository. The dataset DOI is [10.5281/zenodo.25219844](https://doi.org/10.5281/zenodo.25219844). The SHA-256 of this release ZIP is `1b3529cc9680659495eab9a7adf9a7dcb7845b90f500da39d2d4259aef1a7dc4`.
 2. Verify the extracted directory and link its `data/` into this repository. Pass the directory that contains `SHA256SUMS.txt`. Omit `--mount` to check files without creating the link.
 
    ```sh
