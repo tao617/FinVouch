@@ -1,0 +1,23 @@
+# Local access settings
+.env
+.env.*
+*.env
+!configs/.env.example
+
+# Mounted archive and inference outputs
+/data
+/work/
+/output/
+/FinVouch-Replication-Data*/
+*.zip
+
+# Python and local tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.DS_Store

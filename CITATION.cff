@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the FinVouch software and the accompanying study when using these results."
+type: software
+title: "Conditional Uncertainty Reduction for Long-Filing Financial Claim Verification via Structure-Aware Routing and Source-Bound Reasoning"
+authors: &authors
+  - family-names: "Bi"
+    given-names: "Zhen"
+    orcid: "https://orcid.org/0000-0002-3287-5683"
+  - family-names: "Tao"
+    given-names: "Xin"
+    orcid: "https://orcid.org/0009-0008-0409-4741"
+  - family-names: "Chen"
+    given-names: "Benyao"
+    orcid: "https://orcid.org/0009-0002-3048-554X"
+  - family-names: "Chen"
+    given-names: "XueShu"
+    orcid: "https://orcid.org/0009-0008-2750-6390"
+  - family-names: "Shen"
+    given-names: "Qing"
+    orcid: "https://orcid.org/0000-0002-0702-6583"
+  - family-names: "Lou"
+    given-names: "Jungang"
+    orcid: "https://orcid.org/0000-0002-5325-0404"
+  - family-names: "Zhao"
+    given-names: "Kang"
+    orcid: "https://orcid.org/0009-0006-0984-1473"
+repository-code: "https://github.com/tao617/FinVouch-Entropy"
+license: MIT
+abstract: >-
+  FinVouch provides the verification engine and offline evaluation for the
+  Entropy submission. The replication data are distributed separately.
+references:
+  - type: data
+    title: "FinVouch replication data"
+    authors: *authors
+    doi: "10.5281/zenodo.25219844"

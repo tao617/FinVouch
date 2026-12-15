@@ -1,0 +1,6 @@
+backbone,configuration,example_id,prompt_tokens,completion_tokens,llm_calls,embed_calls,rerank_calls
+DeepSeek Flash,Direct,ie-val-239,3027,102,1,0,0
+DeepSeek Flash,Direct,knowledge-val-54,1642,121,1,0,0
+DeepSeek Flash,Direct,knowledge-val-55,3664,146,2,0,0
+DeepSeek Flash,ReAct,knowledge-val-152,21942,143,1,0,0
+DeepSeek Flash,ReAct,numeric-val-116,19432,1658,2,0,0

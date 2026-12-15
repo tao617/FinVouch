@@ -1,0 +1,5 @@
+backbone,rounds_included,rounds,identifier_changes,block_changes,mean_retention,mean_jaccard_turnover,rounds_with_pins,pinned_sources,retained_pins,evictions,rescue_rounds,rescued_blocks
+Qwen3.8-Flash,all,150,147,145,0.509333333333,0.622060902634,114,204,204,0,31,36
+Qwen3.8-Flash,changed,147,147,145,0.499319727891,0.634756023096,111,198,198,0,31,36
+DeepSeek Flash,all,15,15,15,0.386666666667,0.737091723779,11,13,13,0,4,4
+DeepSeek Flash,changed,15,15,15,0.386666666667,0.737091723779,11,13,13,0,4,4

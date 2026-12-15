@@ -1,0 +1,1401 @@
+backbone,example_id,subset,gold,prediction,reviewed,searches,seconds,llm_calls,tokens
+Qwen3.8-Flash,ie-val-162,ie,entailed,entailed,0,0,21.482296332978876,3,51709
+Qwen3.8-Flash,ie-val-236,ie,entailed,entailed,0,0,15.972900749999098,3,31302
+Qwen3.8-Flash,ie-val-69,ie,refuted,refuted,1,0,32.22517808401608,5,121917
+Qwen3.8-Flash,ie-val-106,ie,refuted,refuted,0,2,60.81795220801723,5,66614
+Qwen3.8-Flash,ie-val-37,ie,refuted,refuted,1,0,22.33337695899536,4,56551
+Qwen3.8-Flash,ie-val-220,ie,entailed,entailed,0,2,62.93394979200093,5,60748
+Qwen3.8-Flash,ie-val-102,ie,refuted,refuted,1,0,17.968145958002424,4,29358
+Qwen3.8-Flash,numeric-val-79,numeric,refuted,refuted,0,1,79.29860016700695,5,436496
+Qwen3.8-Flash,numeric-val-49,numeric,refuted,refuted,0,0,33.40288508401136,3,34797
+Qwen3.8-Flash,numeric-val-57,numeric,refuted,refuted,0,0,31.479222624999238,3,32714
+Qwen3.8-Flash,numeric-val-205,numeric,entailed,entailed,0,0,16.397544625011506,4,47644
+Qwen3.8-Flash,numeric-val-35,numeric,refuted,refuted,0,0,35.355997792008566,4,109963
+Qwen3.8-Flash,numeric-val-101,numeric,refuted,refuted,0,2,49.74465262499871,5,58742
+Qwen3.8-Flash,numeric-val-191,numeric,entailed,entailed,0,0,19.049935334012844,4,40133
+Qwen3.8-Flash,knowledge-val-155,knowledge,refuted,refuted,1,1,36.224808208993636,5,76718
+Qwen3.8-Flash,knowledge-val-86,knowledge,entailed,refuted,0,0,41.22352312502335,3,33323
+Qwen3.8-Flash,knowledge-val-149,knowledge,refuted,refuted,1,0,21.31669974999386,5,78195
+Qwen3.8-Flash,knowledge-val-84,knowledge,entailed,entailed,0,1,32.07525141700171,4,37378
+Qwen3.8-Flash,knowledge-val-172,knowledge,refuted,refuted,1,0,28.295639542018762,5,32988
+Qwen3.8-Flash,knowledge-val-20,knowledge,entailed,refuted,0,1,47.46735424999497,5,49369
+Qwen3.8-Flash,ie-val-0,ie,refuted,invalid,0,2,73.59343549999176,4,58746
+Qwen3.8-Flash,ie-val-1,ie,refuted,refuted,1,0,25.004721291013993,4,21094
+Qwen3.8-Flash,ie-val-2,ie,refuted,refuted,0,2,68.54057258399553,5,49938
+Qwen3.8-Flash,ie-val-3,ie,refuted,refuted,1,0,16.235029791976558,4,20479
+Qwen3.8-Flash,ie-val-4,ie,refuted,refuted,1,0,23.653891334019136,5,57163
+Qwen3.8-Flash,ie-val-5,ie,refuted,refuted,1,1,30.916388249985175,5,29333
+Qwen3.8-Flash,ie-val-6,ie,refuted,refuted,1,0,32.41099045900046,5,82291
+Qwen3.8-Flash,ie-val-7,ie,refuted,refuted,1,1,33.45430095901247,5,30813
+Qwen3.8-Flash,ie-val-8,ie,refuted,refuted,1,0,20.264588165999157,4,24105
+Qwen3.8-Flash,ie-val-9,ie,refuted,refuted,0,2,75.5093462500081,5,124718
+Qwen3.8-Flash,ie-val-10,ie,refuted,refuted,1,0,28.419655957986834,5,71554
+Qwen3.8-Flash,ie-val-11,ie,refuted,refuted,0,1,46.35438570799306,4,70789
+Qwen3.8-Flash,ie-val-12,ie,refuted,refuted,1,0,34.23231070800102,4,55095
+Qwen3.8-Flash,ie-val-13,ie,refuted,refuted,1,0,28.661167749989545,4,21588
+Qwen3.8-Flash,ie-val-14,ie,refuted,refuted,1,0,22.15574258301058,4,27658
+Qwen3.8-Flash,ie-val-15,ie,refuted,refuted,1,0,21.314644166006474,4,43294
+Qwen3.8-Flash,ie-val-16,ie,refuted,refuted,1,0,19.3152644590009,4,27814
+Qwen3.8-Flash,ie-val-17,ie,refuted,refuted,1,0,46.3234924999997,6,59584
+Qwen3.8-Flash,ie-val-18,ie,refuted,refuted,0,0,18.44910225001513,3,17178
+Qwen3.8-Flash,ie-val-19,ie,refuted,refuted,1,0,19.2952500829997,4,41320
+Qwen3.8-Flash,ie-val-20,ie,refuted,refuted,0,2,58.40117237501545,5,63913
+Qwen3.8-Flash,ie-val-21,ie,refuted,refuted,0,0,17.075943499978166,3,16868
+Qwen3.8-Flash,ie-val-22,ie,refuted,refuted,1,0,22.186362959007965,4,21211
+Qwen3.8-Flash,ie-val-23,ie,refuted,refuted,1,1,54.093838667002274,6,103727
+Qwen3.8-Flash,ie-val-24,ie,refuted,refuted,1,0,27.006867832998978,5,89915
+Qwen3.8-Flash,ie-val-25,ie,refuted,refuted,1,0,20.30829770801938,4,27039
+Qwen3.8-Flash,ie-val-26,ie,refuted,refuted,1,0,18.910167291993275,4,28012
+Qwen3.8-Flash,ie-val-27,ie,refuted,refuted,1,1,28.7766133339901,5,51174
+Qwen3.8-Flash,ie-val-28,ie,refuted,refuted,1,0,31.186559916997794,4,57361
+Qwen3.8-Flash,ie-val-29,ie,refuted,refuted,1,0,24.001829540997278,5,44359
+Qwen3.8-Flash,ie-val-30,ie,refuted,refuted,0,2,64.2209387079929,5,71728
+Qwen3.8-Flash,ie-val-31,ie,refuted,refuted,1,0,21.44700579199707,4,26628
+Qwen3.8-Flash,ie-val-32,ie,refuted,refuted,1,1,37.71311304101255,5,56611
+Qwen3.8-Flash,ie-val-33,ie,refuted,refuted,0,2,57.62757637500181,5,55745
+Qwen3.8-Flash,ie-val-34,ie,refuted,refuted,1,0,14.783185500011314,4,35722
+Qwen3.8-Flash,ie-val-35,ie,refuted,refuted,1,2,70.79667108302237,6,65817
+Qwen3.8-Flash,ie-val-36,ie,refuted,refuted,1,0,26.973970749997534,5,65626
+Qwen3.8-Flash,ie-val-38,ie,refuted,refuted,1,0,25.918957458023215,5,32214
+Qwen3.8-Flash,ie-val-39,ie,refuted,refuted,1,0,23.133482875011396,5,55170
+Qwen3.8-Flash,ie-val-40,ie,refuted,refuted,1,1,38.457458208024036,5,46198
+Qwen3.8-Flash,ie-val-41,ie,refuted,refuted,1,0,28.519539500004612,6,57059
+Qwen3.8-Flash,ie-val-42,ie,refuted,refuted,0,0,18.02536041699932,3,18277
+Qwen3.8-Flash,ie-val-43,ie,refuted,refuted,0,0,18.550768999994034,3,14285
+Qwen3.8-Flash,ie-val-44,ie,refuted,refuted,1,2,83.84909216701635,6,42719
+Qwen3.8-Flash,ie-val-45,ie,refuted,refuted,1,0,36.825699582987,6,87704
+Qwen3.8-Flash,ie-val-46,ie,refuted,refuted,1,1,48.73218983298284,6,53026
+Qwen3.8-Flash,ie-val-47,ie,refuted,refuted,0,0,16.62641724999412,3,22814
+Qwen3.8-Flash,ie-val-48,ie,refuted,refuted,0,2,92.65024162500049,5,52043
+Qwen3.8-Flash,ie-val-49,ie,refuted,refuted,0,2,81.79785070900107,5,52640
+Qwen3.8-Flash,ie-val-50,ie,refuted,entailed,0,0,10.761896999989403,3,14099
+Qwen3.8-Flash,ie-val-51,ie,refuted,refuted,1,2,76.05811312500737,6,81178
+Qwen3.8-Flash,ie-val-52,ie,refuted,refuted,1,2,88.24913162499433,6,65521
+Qwen3.8-Flash,ie-val-53,ie,refuted,refuted,1,0,21.453059333987767,4,19721
+Qwen3.8-Flash,ie-val-54,ie,refuted,refuted,0,0,19.43628254099167,3,23716
+Qwen3.8-Flash,ie-val-55,ie,refuted,refuted,1,0,27.100796749989968,5,57046
+Qwen3.8-Flash,ie-val-56,ie,refuted,refuted,0,0,18.8626251250098,3,30232
+Qwen3.8-Flash,ie-val-57,ie,refuted,refuted,1,1,50.70628516600118,5,60760
+Qwen3.8-Flash,ie-val-58,ie,refuted,refuted,1,0,22.629925042012474,4,22124
+Qwen3.8-Flash,ie-val-59,ie,refuted,refuted,1,0,16.672883499995805,4,19666
+Qwen3.8-Flash,ie-val-60,ie,refuted,refuted,1,1,40.90039541598526,5,45911
+Qwen3.8-Flash,ie-val-61,ie,refuted,refuted,1,0,22.620592542021768,4,23123
+Qwen3.8-Flash,ie-val-62,ie,refuted,refuted,1,0,19.078729500004556,4,19871
+Qwen3.8-Flash,ie-val-63,ie,refuted,refuted,1,1,36.690659165993566,5,41010
+Qwen3.8-Flash,ie-val-64,ie,refuted,refuted,1,0,31.529712040995946,5,34483
+Qwen3.8-Flash,ie-val-65,ie,refuted,refuted,1,2,80.34054316702532,6,113133
+Qwen3.8-Flash,ie-val-66,ie,refuted,refuted,0,1,41.4589014579833,4,42958
+Qwen3.8-Flash,ie-val-67,ie,refuted,refuted,0,0,25.366031541023403,4,32755
+Qwen3.8-Flash,ie-val-68,ie,refuted,refuted,1,0,32.71259112498956,5,82563
+Qwen3.8-Flash,ie-val-70,ie,refuted,refuted,1,1,44.29959599999711,5,29601
+Qwen3.8-Flash,ie-val-71,ie,refuted,refuted,0,2,50.719235875003505,5,53957
+Qwen3.8-Flash,ie-val-72,ie,refuted,refuted,0,0,17.726450874994043,3,23016
+Qwen3.8-Flash,ie-val-73,ie,refuted,refuted,0,2,59.34957883300376,5,66359
+Qwen3.8-Flash,ie-val-74,ie,refuted,refuted,0,0,19.528266417008126,4,27727
+Qwen3.8-Flash,ie-val-75,ie,refuted,refuted,1,0,24.427942708018236,4,19510
+Qwen3.8-Flash,ie-val-76,ie,refuted,refuted,1,1,44.793013290996896,5,64084
+Qwen3.8-Flash,ie-val-77,ie,refuted,refuted,0,0,20.704578292003134,3,46578
+Qwen3.8-Flash,ie-val-78,ie,refuted,refuted,0,2,65.85240295800031,5,81967
+Qwen3.8-Flash,ie-val-79,ie,refuted,refuted,0,0,22.686772374989232,3,26409
+Qwen3.8-Flash,ie-val-80,ie,refuted,refuted,1,0,16.874945957999444,4,17777
+Qwen3.8-Flash,ie-val-81,ie,refuted,refuted,1,0,22.486123459006194,4,28777
+Qwen3.8-Flash,ie-val-82,ie,refuted,refuted,1,0,45.75581520900596,4,58521
+Qwen3.8-Flash,ie-val-83,ie,refuted,refuted,0,0,16.962301124993246,3,39467
+Qwen3.8-Flash,ie-val-84,ie,refuted,refuted,0,1,38.637546250014566,4,62003
+Qwen3.8-Flash,ie-val-85,ie,refuted,refuted,1,0,19.406539290997898,4,22704
+Qwen3.8-Flash,ie-val-86,ie,refuted,refuted,0,0,24.322015250014374,3,46749
+Qwen3.8-Flash,ie-val-87,ie,refuted,refuted,1,1,32.71907129199826,5,61908
+Qwen3.8-Flash,ie-val-88,ie,refuted,refuted,1,0,20.30385662498884,4,25308
+Qwen3.8-Flash,ie-val-89,ie,refuted,entailed,0,0,18.511062042001868,3,16086
+Qwen3.8-Flash,ie-val-90,ie,refuted,refuted,0,0,25.977656917006243,3,37864
+Qwen3.8-Flash,ie-val-91,ie,refuted,refuted,1,0,27.03264049999416,4,32470
+Qwen3.8-Flash,ie-val-92,ie,refuted,refuted,1,0,21.03964449997875,4,25975
+Qwen3.8-Flash,ie-val-93,ie,refuted,refuted,0,2,56.45520933298394,5,66539
+Qwen3.8-Flash,ie-val-94,ie,refuted,refuted,0,2,52.92413195798872,5,47149
+Qwen3.8-Flash,ie-val-95,ie,refuted,refuted,1,0,16.24132133301464,4,17809
+Qwen3.8-Flash,ie-val-96,ie,refuted,refuted,0,1,34.438350042008096,4,41243
+Qwen3.8-Flash,ie-val-97,ie,refuted,refuted,0,2,49.486216165998485,5,82661
+Qwen3.8-Flash,ie-val-98,ie,refuted,refuted,1,0,29.019847958988976,5,37009
+Qwen3.8-Flash,ie-val-99,ie,refuted,refuted,1,1,28.772111750004115,5,38658
+Qwen3.8-Flash,ie-val-100,ie,refuted,refuted,0,0,19.512990957999136,3,19515
+Qwen3.8-Flash,ie-val-101,ie,refuted,refuted,1,2,44.51355866601807,6,44742
+Qwen3.8-Flash,ie-val-103,ie,refuted,refuted,0,2,38.076917875005165,5,48880
+Qwen3.8-Flash,ie-val-104,ie,refuted,refuted,0,2,45.280341208999744,5,85359
+Qwen3.8-Flash,ie-val-105,ie,refuted,refuted,0,0,18.853214541013585,3,17944
+Qwen3.8-Flash,ie-val-107,ie,refuted,entailed,0,0,15.292638124985388,3,14276
+Qwen3.8-Flash,ie-val-108,ie,refuted,refuted,1,0,18.42597083299188,4,34226
+Qwen3.8-Flash,ie-val-109,ie,refuted,refuted,1,0,23.563870499987388,4,31152
+Qwen3.8-Flash,ie-val-110,ie,refuted,refuted,1,0,32.88184958300553,5,54855
+Qwen3.8-Flash,ie-val-111,ie,refuted,refuted,1,0,21.132197124999948,4,16216
+Qwen3.8-Flash,ie-val-112,ie,refuted,refuted,0,2,47.876078915986,5,64517
+Qwen3.8-Flash,ie-val-113,ie,refuted,refuted,1,0,18.049594999989495,4,33183
+Qwen3.8-Flash,ie-val-114,ie,refuted,refuted,0,2,39.4406182920211,5,62565
+Qwen3.8-Flash,ie-val-115,ie,refuted,refuted,0,1,43.89918916701572,4,32060
+Qwen3.8-Flash,ie-val-116,ie,refuted,refuted,0,0,18.605775375006488,3,30005
+Qwen3.8-Flash,ie-val-117,ie,refuted,entailed,0,0,19.671604458009824,3,15836
+Qwen3.8-Flash,ie-val-118,ie,refuted,refuted,1,1,25.042357958009234,5,33657
+Qwen3.8-Flash,ie-val-119,ie,refuted,refuted,0,0,18.482513834023848,3,26505
+Qwen3.8-Flash,ie-val-120,ie,refuted,refuted,1,1,44.911663915991085,6,51634
+Qwen3.8-Flash,ie-val-121,ie,refuted,refuted,1,2,47.497188665991416,6,69451
+Qwen3.8-Flash,ie-val-122,ie,refuted,refuted,1,0,26.493405792018166,4,20043
+Qwen3.8-Flash,ie-val-123,ie,refuted,refuted,1,0,30.361344999982975,5,53354
+Qwen3.8-Flash,ie-val-124,ie,refuted,refuted,1,0,32.374911958002485,4,69170
+Qwen3.8-Flash,ie-val-125,ie,entailed,refuted,0,0,24.271836999978404,4,35053
+Qwen3.8-Flash,ie-val-126,ie,entailed,refuted,0,1,34.14771608301089,4,33591
+Qwen3.8-Flash,ie-val-127,ie,entailed,entailed,0,0,14.799336875003064,3,49263
+Qwen3.8-Flash,ie-val-128,ie,entailed,entailed,0,0,17.693477208988043,3,15385
+Qwen3.8-Flash,ie-val-129,ie,entailed,entailed,0,0,21.639705208013766,3,14943
+Qwen3.8-Flash,ie-val-130,ie,entailed,entailed,0,0,34.583067458996084,4,41991
+Qwen3.8-Flash,ie-val-131,ie,entailed,entailed,0,0,17.068712415988557,3,28490
+Qwen3.8-Flash,ie-val-132,ie,entailed,entailed,0,0,16.625328792026266,3,18931
+Qwen3.8-Flash,ie-val-133,ie,entailed,entailed,0,0,14.952565999992657,3,37616
+Qwen3.8-Flash,ie-val-134,ie,entailed,refuted,0,2,34.34847233298933,5,34944
+Qwen3.8-Flash,ie-val-135,ie,entailed,refuted,0,2,39.65567624999676,5,69053
+Qwen3.8-Flash,ie-val-136,ie,entailed,refuted,1,2,56.92622108300566,6,105907
+Qwen3.8-Flash,ie-val-137,ie,entailed,entailed,0,0,20.46383412499563,3,68585
+Qwen3.8-Flash,ie-val-138,ie,entailed,entailed,0,0,24.22593245797907,3,46476
+Qwen3.8-Flash,ie-val-139,ie,entailed,entailed,0,0,15.710061749996385,3,23468
+Qwen3.8-Flash,ie-val-140,ie,entailed,entailed,0,2,71.22724016601569,5,66942
+Qwen3.8-Flash,ie-val-141,ie,entailed,entailed,0,0,15.985944749991177,3,29815
+Qwen3.8-Flash,ie-val-142,ie,entailed,entailed,0,1,28.153368708997732,4,49961
+Qwen3.8-Flash,ie-val-143,ie,entailed,entailed,0,0,13.042350790987257,3,17131
+Qwen3.8-Flash,ie-val-144,ie,entailed,entailed,0,0,26.767228542012163,3,48993
+Qwen3.8-Flash,ie-val-145,ie,entailed,entailed,0,0,18.052924207993783,3,30990
+Qwen3.8-Flash,ie-val-146,ie,entailed,refuted,0,2,39.2136043329956,5,37853
+Qwen3.8-Flash,ie-val-147,ie,entailed,refuted,0,2,43.944243125006324,5,60958
+Qwen3.8-Flash,ie-val-148,ie,entailed,refuted,0,2,39.632856458978495,5,53116
+Qwen3.8-Flash,ie-val-149,ie,entailed,entailed,0,0,28.36263383401092,4,38376
+Qwen3.8-Flash,ie-val-150,ie,entailed,refuted,0,2,35.32399800000712,5,56293
+Qwen3.8-Flash,ie-val-151,ie,entailed,entailed,0,0,19.879615458019543,3,78033
+Qwen3.8-Flash,ie-val-152,ie,entailed,refuted,0,2,41.64419391701813,5,51369
+Qwen3.8-Flash,ie-val-153,ie,entailed,entailed,0,2,34.07321179198334,5,70053
+Qwen3.8-Flash,ie-val-154,ie,entailed,entailed,0,0,18.145535124989692,3,14553
+Qwen3.8-Flash,ie-val-155,ie,entailed,entailed,0,0,13.398035416990751,3,54506
+Qwen3.8-Flash,ie-val-156,ie,entailed,entailed,0,0,13.077195291989483,3,14021
+Qwen3.8-Flash,ie-val-157,ie,entailed,refuted,0,2,36.48909079199075,5,90764
+Qwen3.8-Flash,ie-val-158,ie,entailed,refuted,0,2,48.769326957990415,5,61204
+Qwen3.8-Flash,ie-val-159,ie,entailed,entailed,0,0,15.410759708000114,3,20099
+Qwen3.8-Flash,ie-val-160,ie,entailed,refuted,0,2,48.28984549999586,5,64099
+Qwen3.8-Flash,ie-val-161,ie,entailed,entailed,0,0,37.169871416990645,3,67172
+Qwen3.8-Flash,ie-val-163,ie,entailed,entailed,0,2,41.45825141700334,5,40712
+Qwen3.8-Flash,ie-val-164,ie,entailed,entailed,0,0,22.984345625009155,4,35386
+Qwen3.8-Flash,ie-val-165,ie,entailed,refuted,0,2,51.33235895799589,5,53201
+Qwen3.8-Flash,ie-val-166,ie,entailed,entailed,0,0,23.840402375004487,4,34210
+Qwen3.8-Flash,ie-val-167,ie,entailed,refuted,0,2,42.512159375008196,5,114310
+Qwen3.8-Flash,ie-val-168,ie,entailed,refuted,0,2,40.22795916700852,5,39926
+Qwen3.8-Flash,ie-val-169,ie,entailed,entailed,0,0,36.60212704198784,3,42356
+Qwen3.8-Flash,ie-val-170,ie,entailed,entailed,0,1,29.468408249987988,4,24057
+Qwen3.8-Flash,ie-val-171,ie,entailed,entailed,0,0,12.605134040990379,3,14531
+Qwen3.8-Flash,ie-val-172,ie,entailed,entailed,0,1,39.96527149999747,4,51344
+Qwen3.8-Flash,ie-val-173,ie,entailed,entailed,0,0,21.509754707978573,4,71056
+Qwen3.8-Flash,ie-val-174,ie,entailed,refuted,0,2,69.43453133301227,5,59889
+Qwen3.8-Flash,ie-val-175,ie,entailed,entailed,1,0,32.66150849999394,5,74822
+Qwen3.8-Flash,ie-val-176,ie,entailed,entailed,0,1,27.439264084008755,4,25721
+Qwen3.8-Flash,ie-val-177,ie,entailed,refuted,0,2,38.902236291003646,5,45859
+Qwen3.8-Flash,ie-val-178,ie,entailed,refuted,0,1,44.161722582997754,5,79222
+Qwen3.8-Flash,ie-val-179,ie,entailed,entailed,0,0,15.43171304097632,3,33091
+Qwen3.8-Flash,ie-val-180,ie,entailed,refuted,0,1,23.431776959012495,4,45392
+Qwen3.8-Flash,ie-val-181,ie,entailed,refuted,1,2,33.18409237501328,6,67984
+Qwen3.8-Flash,ie-val-182,ie,entailed,entailed,0,0,17.319497958000284,3,51661
+Qwen3.8-Flash,ie-val-183,ie,entailed,refuted,1,0,24.417025667004054,4,34852
+Qwen3.8-Flash,ie-val-184,ie,entailed,entailed,0,1,21.067224541999167,4,31720
+Qwen3.8-Flash,ie-val-185,ie,entailed,entailed,0,0,34.5790942919848,4,101939
+Qwen3.8-Flash,ie-val-186,ie,entailed,entailed,0,0,17.269397083990043,3,17238
+Qwen3.8-Flash,ie-val-187,ie,entailed,entailed,0,0,16.215467833011644,3,21983
+Qwen3.8-Flash,ie-val-188,ie,entailed,entailed,0,2,48.9489594999759,5,119495
+Qwen3.8-Flash,ie-val-189,ie,entailed,entailed,0,0,13.371120791998692,3,17759
+Qwen3.8-Flash,ie-val-190,ie,entailed,refuted,0,1,55.702579125005286,5,124557
+Qwen3.8-Flash,ie-val-191,ie,entailed,refuted,1,0,24.888623999984702,4,35812
+Qwen3.8-Flash,ie-val-192,ie,entailed,entailed,0,0,20.91594520799117,3,43100
+Qwen3.8-Flash,ie-val-193,ie,entailed,entailed,0,0,16.900616708007874,3,23043
+Qwen3.8-Flash,ie-val-194,ie,entailed,entailed,0,1,23.75456708300044,4,29055
+Qwen3.8-Flash,ie-val-195,ie,entailed,entailed,0,2,43.14174816699233,5,82169
+Qwen3.8-Flash,ie-val-196,ie,entailed,entailed,0,0,20.02668924999307,3,29504
+Qwen3.8-Flash,ie-val-197,ie,entailed,refuted,0,1,29.781715916993562,4,79263
+Qwen3.8-Flash,ie-val-198,ie,entailed,entailed,0,0,15.138755207997747,3,23741
+Qwen3.8-Flash,ie-val-199,ie,entailed,entailed,0,0,23.216247458010912,3,17459
+Qwen3.8-Flash,ie-val-200,ie,entailed,refuted,0,1,68.23416183399968,4,50637
+Qwen3.8-Flash,ie-val-201,ie,entailed,refuted,0,2,53.58748354201089,5,63229
+Qwen3.8-Flash,ie-val-202,ie,entailed,refuted,1,0,36.95132479199674,5,43113
+Qwen3.8-Flash,ie-val-203,ie,entailed,refuted,0,1,28.78144433302805,4,41968
+Qwen3.8-Flash,ie-val-204,ie,entailed,refuted,0,2,39.20035337499576,5,51751
+Qwen3.8-Flash,ie-val-205,ie,entailed,entailed,0,0,24.274962166004116,3,25047
+Qwen3.8-Flash,ie-val-206,ie,entailed,entailed,0,2,32.254692292015534,5,39280
+Qwen3.8-Flash,ie-val-207,ie,entailed,entailed,0,0,18.661977749987273,3,19645
+Qwen3.8-Flash,ie-val-208,ie,entailed,refuted,1,0,31.64967958300258,4,35781
+Qwen3.8-Flash,ie-val-209,ie,entailed,entailed,0,0,35.73847508299514,3,37108
+Qwen3.8-Flash,ie-val-210,ie,entailed,refuted,1,0,21.97735666699009,4,18196
+Qwen3.8-Flash,ie-val-211,ie,entailed,refuted,0,2,60.655620040983194,5,102060
+Qwen3.8-Flash,ie-val-212,ie,entailed,refuted,1,0,40.3595972500043,4,61756
+Qwen3.8-Flash,ie-val-213,ie,entailed,entailed,0,0,20.876538207987323,3,17456
+Qwen3.8-Flash,ie-val-214,ie,entailed,entailed,0,0,41.34059941599844,4,55615
+Qwen3.8-Flash,ie-val-215,ie,entailed,refuted,1,0,39.00207762501668,5,54056
+Qwen3.8-Flash,ie-val-216,ie,entailed,refuted,0,0,29.04540912498487,3,47867
+Qwen3.8-Flash,ie-val-217,ie,entailed,refuted,1,2,47.05241245799698,6,88812
+Qwen3.8-Flash,ie-val-218,ie,entailed,entailed,0,2,40.82667512501939,5,72655
+Qwen3.8-Flash,ie-val-219,ie,entailed,entailed,0,0,48.408776833006414,3,46494
+Qwen3.8-Flash,ie-val-221,ie,entailed,entailed,0,0,18.676441249990603,3,17871
+Qwen3.8-Flash,ie-val-222,ie,entailed,entailed,0,0,27.766281166987028,3,37047
+Qwen3.8-Flash,ie-val-223,ie,entailed,entailed,0,2,30.145484584005317,5,50686
+Qwen3.8-Flash,ie-val-224,ie,entailed,entailed,0,0,26.030624125007307,3,19440
+Qwen3.8-Flash,ie-val-225,ie,entailed,refuted,0,2,48.809080875013024,5,90687
+Qwen3.8-Flash,ie-val-226,ie,entailed,refuted,1,1,35.358513041981496,5,81741
+Qwen3.8-Flash,ie-val-227,ie,entailed,entailed,0,0,17.90845433299546,3,14407
+Qwen3.8-Flash,ie-val-228,ie,entailed,entailed,0,2,33.3103649590048,5,54842
+Qwen3.8-Flash,ie-val-229,ie,entailed,entailed,0,0,13.326055790996179,3,25114
+Qwen3.8-Flash,ie-val-230,ie,entailed,entailed,0,0,23.3424285420042,4,28482
+Qwen3.8-Flash,ie-val-231,ie,entailed,entailed,0,0,14.83152704098029,3,17438
+Qwen3.8-Flash,ie-val-232,ie,entailed,entailed,0,0,17.258264832984423,3,15086
+Qwen3.8-Flash,ie-val-233,ie,entailed,entailed,0,0,16.11658129101852,3,21044
+Qwen3.8-Flash,ie-val-234,ie,entailed,entailed,0,0,20.589706375001697,4,33505
+Qwen3.8-Flash,ie-val-235,ie,entailed,entailed,0,2,38.99091816699365,5,56015
+Qwen3.8-Flash,ie-val-237,ie,entailed,entailed,0,2,43.09722999998485,5,63267
+Qwen3.8-Flash,ie-val-238,ie,entailed,refuted,0,2,55.17883995801094,5,83118
+Qwen3.8-Flash,ie-val-239,ie,entailed,entailed,0,0,26.119794541999,4,53722
+Qwen3.8-Flash,ie-val-240,ie,entailed,entailed,0,0,17.73450450002565,3,39827
+Qwen3.8-Flash,ie-val-241,ie,entailed,entailed,0,2,42.71178024998517,5,90077
+Qwen3.8-Flash,ie-val-242,ie,entailed,entailed,0,0,14.962153417000081,3,17994
+Qwen3.8-Flash,ie-val-243,ie,entailed,entailed,0,0,12.981030958006158,3,17032
+Qwen3.8-Flash,ie-val-244,ie,entailed,entailed,0,0,45.60521345800953,4,31935
+Qwen3.8-Flash,ie-val-245,ie,entailed,entailed,0,1,22.419927374983672,4,25111
+Qwen3.8-Flash,ie-val-246,ie,entailed,entailed,0,2,60.11595695797587,5,112210
+Qwen3.8-Flash,ie-val-247,ie,entailed,refuted,0,2,42.281391249998705,5,74454
+Qwen3.8-Flash,ie-val-248,ie,entailed,refuted,1,2,38.56392112499452,6,66684
+Qwen3.8-Flash,ie-val-249,ie,entailed,entailed,0,0,18.42645287499181,3,21247
+Qwen3.8-Flash,numeric-val-0,numeric,refuted,refuted,0,0,34.37614037498133,4,94375
+Qwen3.8-Flash,numeric-val-1,numeric,refuted,entailed,0,0,33.939080457988894,4,57782
+Qwen3.8-Flash,numeric-val-2,numeric,refuted,refuted,1,0,24.650014709011884,5,44879
+Qwen3.8-Flash,numeric-val-3,numeric,refuted,refuted,0,0,32.064986165991286,4,34862
+Qwen3.8-Flash,numeric-val-4,numeric,refuted,refuted,0,2,40.400391209026566,5,43303
+Qwen3.8-Flash,numeric-val-5,numeric,refuted,refuted,1,0,22.91717266701744,5,44879
+Qwen3.8-Flash,numeric-val-6,numeric,refuted,entailed,0,0,25.51341075001983,4,55236
+Qwen3.8-Flash,numeric-val-7,numeric,refuted,refuted,1,0,35.14442825000151,5,46566
+Qwen3.8-Flash,numeric-val-8,numeric,refuted,refuted,1,0,32.166614249988925,5,80794
+Qwen3.8-Flash,numeric-val-9,numeric,refuted,refuted,0,0,21.357646874996135,3,45253
+Qwen3.8-Flash,numeric-val-10,numeric,refuted,refuted,0,2,54.75686095902347,5,79323
+Qwen3.8-Flash,numeric-val-11,numeric,refuted,refuted,0,0,45.693708832986886,3,26532
+Qwen3.8-Flash,numeric-val-12,numeric,refuted,refuted,0,0,21.18127974998788,4,35168
+Qwen3.8-Flash,numeric-val-13,numeric,refuted,refuted,1,0,21.324667833017884,5,37563
+Qwen3.8-Flash,numeric-val-14,numeric,refuted,refuted,0,0,18.544907500006957,3,63904
+Qwen3.8-Flash,numeric-val-15,numeric,refuted,refuted,1,0,29.835591832990758,5,85399
+Qwen3.8-Flash,numeric-val-16,numeric,refuted,refuted,1,0,44.26668812500429,6,79528
+Qwen3.8-Flash,numeric-val-17,numeric,refuted,refuted,1,0,29.5350953330053,5,97933
+Qwen3.8-Flash,numeric-val-18,numeric,refuted,refuted,1,0,24.630493958014995,5,53096
+Qwen3.8-Flash,numeric-val-19,numeric,refuted,refuted,0,0,29.99494170799153,3,26700
+Qwen3.8-Flash,numeric-val-20,numeric,refuted,refuted,0,0,29.464488666999387,4,69540
+Qwen3.8-Flash,numeric-val-21,numeric,refuted,entailed,0,0,23.743960583000444,4,44481
+Qwen3.8-Flash,numeric-val-22,numeric,refuted,refuted,0,1,41.09330554201733,5,60918
+Qwen3.8-Flash,numeric-val-23,numeric,refuted,refuted,0,0,31.362093958014157,4,41250
+Qwen3.8-Flash,numeric-val-24,numeric,refuted,entailed,0,0,16.342848583008163,4,45368
+Qwen3.8-Flash,numeric-val-25,numeric,refuted,refuted,0,2,38.44771345797926,5,49347
+Qwen3.8-Flash,numeric-val-26,numeric,refuted,entailed,0,0,21.86093895797967,4,98766
+Qwen3.8-Flash,numeric-val-27,numeric,refuted,refuted,1,0,28.88881770800799,5,58965
+Qwen3.8-Flash,numeric-val-28,numeric,refuted,refuted,1,0,37.51491699999315,5,88147
+Qwen3.8-Flash,numeric-val-29,numeric,refuted,refuted,1,0,19.658838415984064,5,38336
+Qwen3.8-Flash,numeric-val-30,numeric,refuted,refuted,0,0,28.177936625026632,4,141590
+Qwen3.8-Flash,numeric-val-31,numeric,refuted,refuted,1,0,47.722119417012436,5,63358
+Qwen3.8-Flash,numeric-val-32,numeric,refuted,entailed,0,0,14.358496542001376,4,29148
+Qwen3.8-Flash,numeric-val-33,numeric,refuted,refuted,0,0,43.91433900000993,4,79441
+Qwen3.8-Flash,numeric-val-34,numeric,refuted,entailed,0,0,21.483622375002597,4,45957
+Qwen3.8-Flash,numeric-val-36,numeric,refuted,refuted,0,0,27.45402366601047,4,39437
+Qwen3.8-Flash,numeric-val-37,numeric,refuted,refuted,0,2,46.37957804100006,5,56677
+Qwen3.8-Flash,numeric-val-38,numeric,refuted,entailed,0,0,32.657824291003635,4,51055
+Qwen3.8-Flash,numeric-val-39,numeric,refuted,refuted,1,0,28.22926533300779,5,107013
+Qwen3.8-Flash,numeric-val-40,numeric,refuted,refuted,0,0,22.484499875019537,4,49758
+Qwen3.8-Flash,numeric-val-41,numeric,refuted,refuted,1,0,26.61549695802387,5,53968
+Qwen3.8-Flash,numeric-val-42,numeric,refuted,refuted,0,0,34.52546445801272,5,98243
+Qwen3.8-Flash,numeric-val-43,numeric,refuted,refuted,1,0,38.62644612501026,5,58831
+Qwen3.8-Flash,numeric-val-44,numeric,refuted,refuted,1,0,18.576612042001216,4,27081
+Qwen3.8-Flash,numeric-val-45,numeric,refuted,refuted,1,0,27.72692491597263,5,38487
+Qwen3.8-Flash,numeric-val-46,numeric,refuted,refuted,0,0,21.880466874979902,4,55964
+Qwen3.8-Flash,numeric-val-47,numeric,refuted,refuted,0,0,43.16815766700893,4,32082
+Qwen3.8-Flash,numeric-val-48,numeric,refuted,refuted,0,0,29.288812540995423,4,57281
+Qwen3.8-Flash,numeric-val-50,numeric,refuted,refuted,0,0,36.915684625011636,5,73993
+Qwen3.8-Flash,numeric-val-51,numeric,refuted,refuted,0,0,29.423276874993462,4,53622
+Qwen3.8-Flash,numeric-val-52,numeric,refuted,entailed,0,0,35.65690437500598,4,62129
+Qwen3.8-Flash,numeric-val-53,numeric,refuted,refuted,0,0,22.324006250011735,4,34843
+Qwen3.8-Flash,numeric-val-54,numeric,refuted,refuted,1,0,30.392686124978354,5,46112
+Qwen3.8-Flash,numeric-val-55,numeric,refuted,refuted,0,0,24.379866041010246,4,36862
+Qwen3.8-Flash,numeric-val-56,numeric,refuted,refuted,0,1,77.96415545800119,4,45119
+Qwen3.8-Flash,numeric-val-58,numeric,refuted,refuted,1,0,24.391819791984744,5,42238
+Qwen3.8-Flash,numeric-val-59,numeric,refuted,refuted,1,0,32.32968854199862,5,111562
+Qwen3.8-Flash,numeric-val-60,numeric,refuted,entailed,0,0,29.160693832993275,4,34474
+Qwen3.8-Flash,numeric-val-61,numeric,refuted,refuted,0,0,25.869748667028034,4,29676
+Qwen3.8-Flash,numeric-val-62,numeric,refuted,refuted,0,0,40.8894576249877,4,104421
+Qwen3.8-Flash,numeric-val-63,numeric,refuted,refuted,1,0,31.182731666980544,5,103361
+Qwen3.8-Flash,numeric-val-64,numeric,refuted,refuted,0,0,22.439088166021975,4,58058
+Qwen3.8-Flash,numeric-val-65,numeric,refuted,refuted,0,1,37.20612333298777,5,140044
+Qwen3.8-Flash,numeric-val-66,numeric,refuted,refuted,0,1,73.2327698750014,5,97299
+Qwen3.8-Flash,numeric-val-67,numeric,refuted,refuted,0,0,24.005512875010027,4,38120
+Qwen3.8-Flash,numeric-val-68,numeric,refuted,refuted,1,0,36.45429104100913,5,51392
+Qwen3.8-Flash,numeric-val-69,numeric,refuted,refuted,1,0,36.88532862497959,5,38764
+Qwen3.8-Flash,numeric-val-70,numeric,refuted,refuted,0,0,19.80376158299623,4,47206
+Qwen3.8-Flash,numeric-val-71,numeric,refuted,refuted,1,0,35.92048970898031,5,92165
+Qwen3.8-Flash,numeric-val-72,numeric,refuted,refuted,1,0,33.66694424999878,5,49634
+Qwen3.8-Flash,numeric-val-73,numeric,refuted,refuted,0,0,24.503014999994775,4,93916
+Qwen3.8-Flash,numeric-val-74,numeric,refuted,refuted,0,0,30.51447445800295,4,49585
+Qwen3.8-Flash,numeric-val-75,numeric,refuted,refuted,0,0,30.32447595798294,4,116769
+Qwen3.8-Flash,numeric-val-76,numeric,refuted,refuted,0,0,20.57103529199958,4,42626
+Qwen3.8-Flash,numeric-val-77,numeric,refuted,refuted,0,2,48.48413712499314,5,65228
+Qwen3.8-Flash,numeric-val-78,numeric,refuted,refuted,0,0,20.416286916006356,4,42839
+Qwen3.8-Flash,numeric-val-80,numeric,refuted,refuted,0,0,52.84209941700101,4,39325
+Qwen3.8-Flash,numeric-val-81,numeric,refuted,refuted,0,0,23.15689574999851,4,32202
+Qwen3.8-Flash,numeric-val-82,numeric,refuted,refuted,1,0,33.25468687500688,5,64326
+Qwen3.8-Flash,numeric-val-83,numeric,refuted,refuted,1,0,42.50182520900853,6,83603
+Qwen3.8-Flash,numeric-val-84,numeric,refuted,refuted,1,0,24.18640329199843,5,70370
+Qwen3.8-Flash,numeric-val-85,numeric,refuted,entailed,0,0,13.711374250007793,3,28433
+Qwen3.8-Flash,numeric-val-86,numeric,refuted,refuted,1,1,45.23925733298529,6,105598
+Qwen3.8-Flash,numeric-val-87,numeric,refuted,refuted,0,0,38.2363131250022,4,43762
+Qwen3.8-Flash,numeric-val-88,numeric,refuted,refuted,1,0,27.943211625010008,5,51289
+Qwen3.8-Flash,numeric-val-89,numeric,refuted,refuted,1,0,33.362230041995645,5,48730
+Qwen3.8-Flash,numeric-val-90,numeric,refuted,refuted,0,1,88.20121649999055,4,68445
+Qwen3.8-Flash,numeric-val-91,numeric,refuted,refuted,1,0,59.58001462498214,6,69748
+Qwen3.8-Flash,numeric-val-92,numeric,refuted,entailed,0,0,37.26588316602283,4,50277
+Qwen3.8-Flash,numeric-val-93,numeric,refuted,refuted,1,0,30.11796366699855,5,46583
+Qwen3.8-Flash,numeric-val-94,numeric,refuted,refuted,1,0,31.659716207999736,5,44087
+Qwen3.8-Flash,numeric-val-95,numeric,refuted,refuted,0,0,17.61842237500241,3,24058
+Qwen3.8-Flash,numeric-val-96,numeric,refuted,entailed,0,0,27.77626820799196,4,77119
+Qwen3.8-Flash,numeric-val-97,numeric,refuted,refuted,0,0,40.41419395801495,4,46903
+Qwen3.8-Flash,numeric-val-98,numeric,refuted,refuted,0,1,68.36723837500904,4,101062
+Qwen3.8-Flash,numeric-val-99,numeric,refuted,refuted,0,0,38.01482949999627,4,106658
+Qwen3.8-Flash,numeric-val-100,numeric,refuted,entailed,0,1,70.82110608398216,5,94074
+Qwen3.8-Flash,numeric-val-102,numeric,refuted,refuted,0,0,37.524037166003836,4,77671
+Qwen3.8-Flash,numeric-val-103,numeric,refuted,entailed,0,0,22.211498124990612,4,32717
+Qwen3.8-Flash,numeric-val-104,numeric,refuted,entailed,0,0,41.251218917022925,4,61981
+Qwen3.8-Flash,numeric-val-105,numeric,refuted,refuted,1,0,28.058914249995723,5,34849
+Qwen3.8-Flash,numeric-val-106,numeric,refuted,refuted,0,0,30.915227833989775,4,55732
+Qwen3.8-Flash,numeric-val-107,numeric,refuted,refuted,0,0,22.146093624993227,4,40900
+Qwen3.8-Flash,numeric-val-108,numeric,refuted,refuted,0,0,15.189995083987014,3,23773
+Qwen3.8-Flash,numeric-val-109,numeric,refuted,entailed,0,0,19.761997166002402,4,65318
+Qwen3.8-Flash,numeric-val-110,numeric,refuted,refuted,1,0,21.459707708010683,5,82109
+Qwen3.8-Flash,numeric-val-111,numeric,refuted,refuted,0,0,29.276582291000523,4,50285
+Qwen3.8-Flash,numeric-val-112,numeric,refuted,refuted,1,0,49.22127937499317,5,61514
+Qwen3.8-Flash,numeric-val-113,numeric,refuted,refuted,0,0,27.479436624998925,4,34204
+Qwen3.8-Flash,numeric-val-114,numeric,refuted,refuted,1,0,43.53625058301259,5,51475
+Qwen3.8-Flash,numeric-val-115,numeric,refuted,refuted,0,0,48.29710083297687,4,67009
+Qwen3.8-Flash,numeric-val-116,numeric,refuted,refuted,0,0,26.985369165980956,5,44928
+Qwen3.8-Flash,numeric-val-117,numeric,refuted,refuted,1,0,29.43131012498634,5,70217
+Qwen3.8-Flash,numeric-val-118,numeric,refuted,refuted,1,0,37.85327162500471,5,74475
+Qwen3.8-Flash,numeric-val-119,numeric,refuted,refuted,0,0,44.38842875001137,4,44036
+Qwen3.8-Flash,numeric-val-120,numeric,refuted,refuted,0,0,36.609719250001945,3,18710
+Qwen3.8-Flash,numeric-val-121,numeric,refuted,refuted,0,0,42.5461649170029,3,33022
+Qwen3.8-Flash,numeric-val-122,numeric,refuted,refuted,0,0,16.210290165996412,3,25502
+Qwen3.8-Flash,numeric-val-123,numeric,refuted,refuted,1,0,34.45418233299279,5,62912
+Qwen3.8-Flash,numeric-val-124,numeric,refuted,refuted,0,0,42.70914591700421,4,43417
+Qwen3.8-Flash,numeric-val-125,numeric,entailed,entailed,0,0,15.599608459015144,4,52309
+Qwen3.8-Flash,numeric-val-126,numeric,entailed,refuted,0,0,19.862313542020274,4,48848
+Qwen3.8-Flash,numeric-val-127,numeric,entailed,refuted,0,2,36.43151987498277,5,61458
+Qwen3.8-Flash,numeric-val-128,numeric,entailed,entailed,0,0,26.575130832992727,4,131081
+Qwen3.8-Flash,numeric-val-129,numeric,entailed,refuted,0,0,42.91441841699998,4,51773
+Qwen3.8-Flash,numeric-val-130,numeric,entailed,entailed,0,0,17.950922999996692,3,27947
+Qwen3.8-Flash,numeric-val-131,numeric,entailed,entailed,0,0,15.285096000006888,4,42818
+Qwen3.8-Flash,numeric-val-132,numeric,entailed,entailed,0,0,16.268534000002546,4,97504
+Qwen3.8-Flash,numeric-val-133,numeric,entailed,entailed,0,0,18.02776850000373,4,72523
+Qwen3.8-Flash,numeric-val-134,numeric,entailed,entailed,0,0,21.243013457977213,4,58552
+Qwen3.8-Flash,numeric-val-135,numeric,entailed,entailed,0,0,21.474783459008904,4,78375
+Qwen3.8-Flash,numeric-val-136,numeric,entailed,entailed,0,0,18.92311708300258,4,92176
+Qwen3.8-Flash,numeric-val-137,numeric,entailed,refuted,1,0,15.830186084000161,4,23067
+Qwen3.8-Flash,numeric-val-138,numeric,entailed,entailed,0,0,19.231101084005786,4,43560
+Qwen3.8-Flash,numeric-val-139,numeric,entailed,entailed,0,0,32.20070391698391,4,53549
+Qwen3.8-Flash,numeric-val-140,numeric,entailed,entailed,0,0,20.038631083996734,4,35303
+Qwen3.8-Flash,numeric-val-141,numeric,entailed,refuted,0,2,50.76989200001117,5,118120
+Qwen3.8-Flash,numeric-val-142,numeric,entailed,entailed,0,0,16.26623199999449,4,55527
+Qwen3.8-Flash,numeric-val-143,numeric,entailed,entailed,0,1,25.27370329099358,4,35492
+Qwen3.8-Flash,numeric-val-144,numeric,entailed,entailed,0,0,26.95913829098572,4,60084
+Qwen3.8-Flash,numeric-val-145,numeric,entailed,entailed,0,0,21.217422082991106,4,37303
+Qwen3.8-Flash,numeric-val-146,numeric,entailed,entailed,0,0,32.75973749998957,4,77294
+Qwen3.8-Flash,numeric-val-147,numeric,entailed,refuted,0,0,44.460477457992965,4,57252
+Qwen3.8-Flash,numeric-val-148,numeric,entailed,entailed,0,0,20.811749207990943,4,43117
+Qwen3.8-Flash,numeric-val-149,numeric,entailed,refuted,0,0,31.695845207985258,4,33322
+Qwen3.8-Flash,numeric-val-150,numeric,entailed,entailed,0,0,15.966943584004184,4,30179
+Qwen3.8-Flash,numeric-val-151,numeric,entailed,entailed,0,0,21.98653066699626,4,45181
+Qwen3.8-Flash,numeric-val-152,numeric,entailed,entailed,0,0,16.004310749995057,4,31254
+Qwen3.8-Flash,numeric-val-153,numeric,entailed,refuted,0,0,45.53445866701077,4,52293
+Qwen3.8-Flash,numeric-val-154,numeric,entailed,entailed,0,0,16.28345304200775,4,65849
+Qwen3.8-Flash,numeric-val-155,numeric,entailed,entailed,0,0,22.343167124985484,4,39942
+Qwen3.8-Flash,numeric-val-156,numeric,entailed,entailed,0,0,24.204605792008806,4,82655
+Qwen3.8-Flash,numeric-val-157,numeric,entailed,entailed,0,0,17.57819445899804,4,30900
+Qwen3.8-Flash,numeric-val-158,numeric,entailed,refuted,0,0,49.663186874997336,5,68278
+Qwen3.8-Flash,numeric-val-159,numeric,entailed,entailed,0,0,22.4172275000019,4,49387
+Qwen3.8-Flash,numeric-val-160,numeric,entailed,refuted,1,0,36.85688679199666,5,93192
+Qwen3.8-Flash,numeric-val-161,numeric,entailed,refuted,1,0,28.766175833006855,5,50470
+Qwen3.8-Flash,numeric-val-162,numeric,entailed,refuted,0,0,36.86383066698909,4,197165
+Qwen3.8-Flash,numeric-val-163,numeric,entailed,entailed,0,0,18.272039125004085,4,32622
+Qwen3.8-Flash,numeric-val-164,numeric,entailed,entailed,0,0,21.208305958018173,4,74335
+Qwen3.8-Flash,numeric-val-165,numeric,entailed,entailed,0,0,28.61861883298843,4,30477
+Qwen3.8-Flash,numeric-val-166,numeric,entailed,refuted,0,2,43.024737167026615,5,48348
+Qwen3.8-Flash,numeric-val-167,numeric,entailed,entailed,0,0,15.356006957998034,4,24576
+Qwen3.8-Flash,numeric-val-168,numeric,entailed,entailed,0,0,19.68855345901102,4,41132
+Qwen3.8-Flash,numeric-val-169,numeric,entailed,entailed,0,0,23.0073049160128,4,123242
+Qwen3.8-Flash,numeric-val-170,numeric,entailed,entailed,0,0,26.294302209018497,4,33778
+Qwen3.8-Flash,numeric-val-171,numeric,entailed,entailed,0,0,18.926057667005807,4,58739
+Qwen3.8-Flash,numeric-val-172,numeric,entailed,entailed,0,0,18.579185416019754,4,21596
+Qwen3.8-Flash,numeric-val-173,numeric,entailed,entailed,0,0,28.550156999990577,4,35398
+Qwen3.8-Flash,numeric-val-174,numeric,entailed,entailed,0,0,20.68637791700894,4,46805
+Qwen3.8-Flash,numeric-val-175,numeric,entailed,entailed,0,0,17.827330874977633,4,34084
+Qwen3.8-Flash,numeric-val-176,numeric,entailed,refuted,1,1,43.517973958019866,6,69573
+Qwen3.8-Flash,numeric-val-177,numeric,entailed,entailed,0,0,20.673865958000533,4,42174
+Qwen3.8-Flash,numeric-val-178,numeric,entailed,entailed,0,0,14.480150707997382,4,31330
+Qwen3.8-Flash,numeric-val-179,numeric,entailed,entailed,0,0,20.865226042020367,4,34503
+Qwen3.8-Flash,numeric-val-180,numeric,entailed,entailed,0,0,20.305685625004116,4,117279
+Qwen3.8-Flash,numeric-val-181,numeric,entailed,entailed,0,0,20.363161084009334,4,36720
+Qwen3.8-Flash,numeric-val-182,numeric,entailed,entailed,0,0,16.220752166991588,4,45739
+Qwen3.8-Flash,numeric-val-183,numeric,entailed,refuted,1,1,49.809397792007076,5,56511
+Qwen3.8-Flash,numeric-val-184,numeric,entailed,refuted,0,1,32.15060683400952,4,70515
+Qwen3.8-Flash,numeric-val-185,numeric,entailed,entailed,0,0,18.44257737501175,4,84363
+Qwen3.8-Flash,numeric-val-186,numeric,entailed,entailed,0,0,17.766537249990506,4,33667
+Qwen3.8-Flash,numeric-val-187,numeric,entailed,entailed,0,0,18.4945873329998,4,44877
+Qwen3.8-Flash,numeric-val-188,numeric,entailed,entailed,0,0,25.553627708985005,4,64920
+Qwen3.8-Flash,numeric-val-189,numeric,entailed,refuted,0,0,27.153137374989456,4,73126
+Qwen3.8-Flash,numeric-val-190,numeric,entailed,refuted,0,0,56.24440920900088,5,47473
+Qwen3.8-Flash,numeric-val-192,numeric,entailed,entailed,0,0,34.80849533400033,5,45282
+Qwen3.8-Flash,numeric-val-193,numeric,entailed,entailed,0,0,17.211484957981156,4,53254
+Qwen3.8-Flash,numeric-val-194,numeric,entailed,entailed,0,0,27.881892750010593,4,37498
+Qwen3.8-Flash,numeric-val-195,numeric,entailed,refuted,0,1,57.158380749984644,4,85846
+Qwen3.8-Flash,numeric-val-196,numeric,entailed,refuted,1,0,20.12708258299972,4,36537
+Qwen3.8-Flash,numeric-val-197,numeric,entailed,entailed,0,0,17.257274000003235,4,32497
+Qwen3.8-Flash,numeric-val-198,numeric,entailed,entailed,0,0,17.904043707996607,4,40676
+Qwen3.8-Flash,numeric-val-199,numeric,entailed,refuted,1,0,26.868770417000633,5,43761
+Qwen3.8-Flash,numeric-val-200,numeric,entailed,refuted,0,2,42.92025404199376,5,44598
+Qwen3.8-Flash,numeric-val-201,numeric,entailed,entailed,0,0,15.59705449998728,4,42545
+Qwen3.8-Flash,numeric-val-202,numeric,entailed,refuted,0,0,32.00306012501824,4,26554
+Qwen3.8-Flash,numeric-val-203,numeric,entailed,entailed,0,0,17.548701624997193,4,39698
+Qwen3.8-Flash,numeric-val-204,numeric,entailed,entailed,0,0,20.855255625006976,4,23393
+Qwen3.8-Flash,numeric-val-206,numeric,entailed,entailed,0,0,19.42441599999438,4,64221
+Qwen3.8-Flash,numeric-val-207,numeric,entailed,entailed,0,0,24.463609375001397,4,31533
+Qwen3.8-Flash,numeric-val-208,numeric,entailed,entailed,0,0,19.625311500014504,4,34557
+Qwen3.8-Flash,numeric-val-209,numeric,entailed,entailed,0,0,16.93705316699925,4,47224
+Qwen3.8-Flash,numeric-val-210,numeric,entailed,entailed,0,1,22.038015333004296,4,37311
+Qwen3.8-Flash,numeric-val-211,numeric,entailed,entailed,0,2,32.052510459005134,5,65985
+Qwen3.8-Flash,numeric-val-212,numeric,entailed,entailed,0,0,24.538704540987965,4,76819
+Qwen3.8-Flash,numeric-val-213,numeric,entailed,refuted,0,2,76.46442445801222,5,82518
+Qwen3.8-Flash,numeric-val-214,numeric,entailed,entailed,0,0,21.25405370799126,4,31358
+Qwen3.8-Flash,numeric-val-215,numeric,entailed,entailed,0,0,24.215030374994967,4,89615
+Qwen3.8-Flash,numeric-val-216,numeric,entailed,entailed,0,0,29.632321250013774,4,71481
+Qwen3.8-Flash,numeric-val-217,numeric,entailed,entailed,0,0,23.61975037501543,4,65640
+Qwen3.8-Flash,numeric-val-218,numeric,entailed,entailed,0,0,28.729113042005338,4,48979
+Qwen3.8-Flash,numeric-val-219,numeric,entailed,entailed,0,0,35.02593274999526,4,115481
+Qwen3.8-Flash,numeric-val-220,numeric,entailed,refuted,0,0,28.853167458990356,4,37764
+Qwen3.8-Flash,numeric-val-221,numeric,entailed,entailed,0,0,22.215287375001935,4,58851
+Qwen3.8-Flash,numeric-val-222,numeric,entailed,entailed,0,0,19.01384145798511,4,64892
+Qwen3.8-Flash,numeric-val-223,numeric,entailed,refuted,0,1,26.343616750004003,5,60802
+Qwen3.8-Flash,numeric-val-224,numeric,entailed,entailed,0,0,22.03050466699642,4,107399
+Qwen3.8-Flash,numeric-val-225,numeric,entailed,entailed,0,0,16.071464457985712,3,25088
+Qwen3.8-Flash,numeric-val-226,numeric,entailed,refuted,0,2,44.177335374988616,5,47666
+Qwen3.8-Flash,numeric-val-227,numeric,entailed,entailed,0,0,19.98004729099921,3,21506
+Qwen3.8-Flash,numeric-val-228,numeric,entailed,entailed,0,0,18.210554042016156,4,59859
+Qwen3.8-Flash,numeric-val-229,numeric,entailed,entailed,0,0,17.45446545901359,4,38055
+Qwen3.8-Flash,numeric-val-230,numeric,entailed,refuted,0,1,40.569229374988936,4,47934
+Qwen3.8-Flash,numeric-val-231,numeric,entailed,entailed,0,0,34.812164792005206,5,131924
+Qwen3.8-Flash,numeric-val-232,numeric,entailed,entailed,0,0,16.426993083994603,4,55250
+Qwen3.8-Flash,numeric-val-233,numeric,entailed,entailed,0,0,23.52311712500523,4,80932
+Qwen3.8-Flash,numeric-val-234,numeric,entailed,entailed,0,0,23.573938874993473,4,78965
+Qwen3.8-Flash,numeric-val-235,numeric,entailed,refuted,1,0,29.632872208982008,5,57127
+Qwen3.8-Flash,numeric-val-236,numeric,entailed,refuted,0,0,30.844630374980625,4,35867
+Qwen3.8-Flash,numeric-val-237,numeric,entailed,entailed,0,0,24.104425833997084,4,141075
+Qwen3.8-Flash,numeric-val-238,numeric,entailed,entailed,0,0,19.761736249987734,4,47390
+Qwen3.8-Flash,numeric-val-239,numeric,entailed,entailed,0,0,21.83454695797991,4,47183
+Qwen3.8-Flash,numeric-val-240,numeric,entailed,entailed,0,0,23.573167041002307,4,51159
+Qwen3.8-Flash,numeric-val-241,numeric,entailed,entailed,0,0,16.97043141699396,4,42583
+Qwen3.8-Flash,numeric-val-242,numeric,entailed,refuted,0,0,17.346113834006246,3,22340
+Qwen3.8-Flash,numeric-val-243,numeric,entailed,entailed,0,0,16.649223624990555,4,37143
+Qwen3.8-Flash,numeric-val-244,numeric,entailed,refuted,0,0,30.77664233298856,4,35845
+Qwen3.8-Flash,numeric-val-245,numeric,entailed,entailed,0,0,17.462553333985852,4,35907
+Qwen3.8-Flash,numeric-val-246,numeric,entailed,entailed,0,0,24.648458916024538,4,41376
+Qwen3.8-Flash,numeric-val-247,numeric,entailed,entailed,0,0,18.805370457994286,4,99253
+Qwen3.8-Flash,numeric-val-248,numeric,entailed,refuted,0,0,33.90985387499677,4,35577
+Qwen3.8-Flash,numeric-val-249,numeric,entailed,entailed,0,0,21.070127624989254,4,32837
+Qwen3.8-Flash,knowledge-val-0,knowledge,entailed,refuted,0,2,54.11137283302378,5,80814
+Qwen3.8-Flash,knowledge-val-1,knowledge,entailed,entailed,0,0,28.16927900002338,4,44224
+Qwen3.8-Flash,knowledge-val-2,knowledge,entailed,entailed,0,2,47.64346495800419,5,76176
+Qwen3.8-Flash,knowledge-val-3,knowledge,entailed,entailed,0,2,36.43960587499896,5,82427
+Qwen3.8-Flash,knowledge-val-4,knowledge,entailed,entailed,0,2,44.527481541008456,5,81494
+Qwen3.8-Flash,knowledge-val-5,knowledge,entailed,refuted,0,0,28.63051975000417,4,45307
+Qwen3.8-Flash,knowledge-val-6,knowledge,entailed,refuted,0,0,25.84397208399605,4,71593
+Qwen3.8-Flash,knowledge-val-7,knowledge,entailed,entailed,0,0,23.253039125003852,4,33602
+Qwen3.8-Flash,knowledge-val-8,knowledge,entailed,entailed,0,2,40.65742987499107,5,54128
+Qwen3.8-Flash,knowledge-val-9,knowledge,entailed,entailed,0,2,42.49070433402085,5,123180
+Qwen3.8-Flash,knowledge-val-10,knowledge,entailed,entailed,0,0,37.12076641601743,3,19130
+Qwen3.8-Flash,knowledge-val-11,knowledge,entailed,refuted,0,0,18.156529166997643,3,16087
+Qwen3.8-Flash,knowledge-val-12,knowledge,entailed,entailed,0,2,45.07428512498154,5,54880
+Qwen3.8-Flash,knowledge-val-13,knowledge,entailed,refuted,0,2,40.951322167005856,5,57274
+Qwen3.8-Flash,knowledge-val-14,knowledge,entailed,entailed,0,2,44.440003041992895,5,83951
+Qwen3.8-Flash,knowledge-val-15,knowledge,entailed,refuted,0,0,24.759806375019252,3,23776
+Qwen3.8-Flash,knowledge-val-16,knowledge,entailed,entailed,0,0,14.852713917003712,3,19064
+Qwen3.8-Flash,knowledge-val-17,knowledge,entailed,entailed,0,1,31.864055042009568,4,32993
+Qwen3.8-Flash,knowledge-val-18,knowledge,entailed,refuted,0,0,22.162393375008833,3,17674
+Qwen3.8-Flash,knowledge-val-19,knowledge,entailed,entailed,0,0,22.054286166996462,3,37795
+Qwen3.8-Flash,knowledge-val-21,knowledge,entailed,entailed,0,0,26.76883104199078,4,25166
+Qwen3.8-Flash,knowledge-val-22,knowledge,entailed,entailed,0,0,14.294700124999508,3,15714
+Qwen3.8-Flash,knowledge-val-23,knowledge,entailed,entailed,0,1,27.916801457991824,4,52327
+Qwen3.8-Flash,knowledge-val-24,knowledge,entailed,refuted,0,0,25.880168584000785,4,84401
+Qwen3.8-Flash,knowledge-val-25,knowledge,entailed,entailed,0,1,31.016935583989834,4,55065
+Qwen3.8-Flash,knowledge-val-26,knowledge,entailed,entailed,0,0,16.461099207983352,3,32223
+Qwen3.8-Flash,knowledge-val-27,knowledge,entailed,refuted,0,1,49.47160479199374,5,84090
+Qwen3.8-Flash,knowledge-val-28,knowledge,entailed,refuted,0,0,16.44766079200781,3,15655
+Qwen3.8-Flash,knowledge-val-29,knowledge,entailed,entailed,0,0,16.316000916005578,3,36403
+Qwen3.8-Flash,knowledge-val-30,knowledge,entailed,entailed,0,0,17.9913908749877,3,32996
+Qwen3.8-Flash,knowledge-val-31,knowledge,entailed,entailed,0,1,31.209139334008796,4,69777
+Qwen3.8-Flash,knowledge-val-32,knowledge,entailed,refuted,0,2,50.132999166991794,5,62062
+Qwen3.8-Flash,knowledge-val-33,knowledge,entailed,refuted,1,2,41.73374250001507,6,77609
+Qwen3.8-Flash,knowledge-val-34,knowledge,entailed,entailed,0,0,19.770835667004576,3,26245
+Qwen3.8-Flash,knowledge-val-35,knowledge,entailed,refuted,0,1,35.55157487501856,4,55854
+Qwen3.8-Flash,knowledge-val-36,knowledge,entailed,refuted,0,2,45.63857162499335,5,82907
+Qwen3.8-Flash,knowledge-val-37,knowledge,entailed,entailed,0,0,16.861455083009787,3,20448
+Qwen3.8-Flash,knowledge-val-38,knowledge,entailed,refuted,0,0,21.586321042006603,3,45077
+Qwen3.8-Flash,knowledge-val-39,knowledge,entailed,refuted,1,2,39.98181316698901,6,49392
+Qwen3.8-Flash,knowledge-val-40,knowledge,entailed,refuted,0,1,37.63196824997431,4,34353
+Qwen3.8-Flash,knowledge-val-41,knowledge,entailed,refuted,1,1,50.04527499998221,5,41061
+Qwen3.8-Flash,knowledge-val-42,knowledge,entailed,entailed,0,0,18.054572875000304,3,17977
+Qwen3.8-Flash,knowledge-val-43,knowledge,entailed,entailed,0,0,15.259538332989905,3,14730
+Qwen3.8-Flash,knowledge-val-44,knowledge,entailed,entailed,0,1,40.23077891700086,4,69979
+Qwen3.8-Flash,knowledge-val-45,knowledge,entailed,entailed,0,0,18.417964332998963,3,15622
+Qwen3.8-Flash,knowledge-val-46,knowledge,entailed,refuted,0,0,29.064923083991744,3,32447
+Qwen3.8-Flash,knowledge-val-47,knowledge,entailed,entailed,0,0,53.44354237499647,4,62567
+Qwen3.8-Flash,knowledge-val-48,knowledge,entailed,entailed,0,0,17.02125491699553,3,37902
+Qwen3.8-Flash,knowledge-val-49,knowledge,entailed,refuted,0,1,34.6457359160122,4,38506
+Qwen3.8-Flash,knowledge-val-50,knowledge,entailed,entailed,0,1,24.243721624981845,4,32020
+Qwen3.8-Flash,knowledge-val-51,knowledge,entailed,entailed,0,1,30.70171587500954,4,33964
+Qwen3.8-Flash,knowledge-val-52,knowledge,entailed,refuted,1,2,43.636394041997846,6,51967
+Qwen3.8-Flash,knowledge-val-53,knowledge,entailed,entailed,0,0,15.516443750006147,3,17477
+Qwen3.8-Flash,knowledge-val-54,knowledge,entailed,refuted,0,1,49.39230645800126,4,29613
+Qwen3.8-Flash,knowledge-val-55,knowledge,entailed,refuted,0,1,22.774828207999235,4,35923
+Qwen3.8-Flash,knowledge-val-56,knowledge,entailed,entailed,0,0,19.98742337501608,3,12577
+Qwen3.8-Flash,knowledge-val-57,knowledge,entailed,refuted,0,1,37.00636087500607,4,29619
+Qwen3.8-Flash,knowledge-val-58,knowledge,entailed,entailed,0,0,13.69821033300832,3,17800
+Qwen3.8-Flash,knowledge-val-59,knowledge,entailed,refuted,0,1,38.41469908299041,5,64703
+Qwen3.8-Flash,knowledge-val-60,knowledge,entailed,refuted,0,2,35.58966649998911,5,71840
+Qwen3.8-Flash,knowledge-val-61,knowledge,entailed,entailed,0,0,21.859247207990848,3,27374
+Qwen3.8-Flash,knowledge-val-62,knowledge,entailed,refuted,1,0,22.36178083298728,4,17857
+Qwen3.8-Flash,knowledge-val-63,knowledge,entailed,refuted,0,0,25.92668591698748,3,16298
+Qwen3.8-Flash,knowledge-val-64,knowledge,entailed,entailed,0,2,40.04063433301053,5,32276
+Qwen3.8-Flash,knowledge-val-65,knowledge,entailed,entailed,0,2,41.937488041992765,5,66404
+Qwen3.8-Flash,knowledge-val-66,knowledge,entailed,entailed,0,2,57.253030207997654,5,70948
+Qwen3.8-Flash,knowledge-val-67,knowledge,entailed,entailed,0,0,19.86526758299442,3,59119
+Qwen3.8-Flash,knowledge-val-68,knowledge,entailed,refuted,0,0,20.24786287502502,3,26429
+Qwen3.8-Flash,knowledge-val-69,knowledge,entailed,entailed,0,2,42.25230741701671,5,83843
+Qwen3.8-Flash,knowledge-val-70,knowledge,entailed,refuted,0,0,18.267634290998103,3,40234
+Qwen3.8-Flash,knowledge-val-71,knowledge,entailed,entailed,0,0,9.305279207997955,3,13379
+Qwen3.8-Flash,knowledge-val-72,knowledge,entailed,refuted,0,2,47.466102167003555,5,47927
+Qwen3.8-Flash,knowledge-val-73,knowledge,entailed,entailed,0,1,31.14295624999795,4,32602
+Qwen3.8-Flash,knowledge-val-74,knowledge,entailed,refuted,0,1,29.05941749998601,4,44998
+Qwen3.8-Flash,knowledge-val-75,knowledge,entailed,entailed,0,1,32.15817833298934,4,29554
+Qwen3.8-Flash,knowledge-val-76,knowledge,entailed,entailed,0,1,33.57130008400418,4,50093
+Qwen3.8-Flash,knowledge-val-77,knowledge,entailed,entailed,0,0,13.604725124983815,3,16061
+Qwen3.8-Flash,knowledge-val-78,knowledge,entailed,entailed,0,0,18.836459291022038,3,25735
+Qwen3.8-Flash,knowledge-val-79,knowledge,entailed,entailed,0,0,18.522790166985942,3,13807
+Qwen3.8-Flash,knowledge-val-80,knowledge,entailed,entailed,0,1,23.67006587499054,4,25886
+Qwen3.8-Flash,knowledge-val-81,knowledge,entailed,refuted,0,2,57.03465962500195,5,75112
+Qwen3.8-Flash,knowledge-val-82,knowledge,entailed,refuted,1,1,35.2446760830062,5,60682
+Qwen3.8-Flash,knowledge-val-83,knowledge,entailed,refuted,0,1,28.187934291985584,4,49445
+Qwen3.8-Flash,knowledge-val-85,knowledge,entailed,entailed,0,0,23.541258417011704,4,84396
+Qwen3.8-Flash,knowledge-val-87,knowledge,entailed,refuted,0,1,42.04708283400396,4,93834
+Qwen3.8-Flash,knowledge-val-88,knowledge,entailed,refuted,0,1,30.475200291984947,4,29811
+Qwen3.8-Flash,knowledge-val-89,knowledge,entailed,entailed,0,0,30.981244374997914,4,94202
+Qwen3.8-Flash,knowledge-val-90,knowledge,entailed,refuted,0,1,34.273875249986304,4,26843
+Qwen3.8-Flash,knowledge-val-91,knowledge,entailed,entailed,0,0,31.53607150001335,4,28878
+Qwen3.8-Flash,knowledge-val-92,knowledge,entailed,refuted,0,0,24.642578665982,3,16718
+Qwen3.8-Flash,knowledge-val-93,knowledge,entailed,entailed,0,0,21.35693537502084,3,29584
+Qwen3.8-Flash,knowledge-val-94,knowledge,entailed,refuted,1,0,28.727612791990396,4,77687
+Qwen3.8-Flash,knowledge-val-95,knowledge,entailed,entailed,0,0,17.432779166003456,3,17854
+Qwen3.8-Flash,knowledge-val-96,knowledge,entailed,entailed,0,1,23.46073016599985,4,48399
+Qwen3.8-Flash,knowledge-val-97,knowledge,entailed,entailed,0,0,28.880702499998733,3,44743
+Qwen3.8-Flash,knowledge-val-98,knowledge,entailed,refuted,0,2,35.226324374991236,5,41932
+Qwen3.8-Flash,knowledge-val-99,knowledge,entailed,entailed,0,0,14.165348000009544,3,17001
+Qwen3.8-Flash,knowledge-val-100,knowledge,refuted,refuted,0,0,20.894863209017785,3,25240
+Qwen3.8-Flash,knowledge-val-101,knowledge,refuted,refuted,1,2,48.66810487501789,6,50640
+Qwen3.8-Flash,knowledge-val-102,knowledge,refuted,refuted,1,0,15.97961100001703,4,20262
+Qwen3.8-Flash,knowledge-val-103,knowledge,refuted,refuted,0,0,25.770001791999675,3,44049
+Qwen3.8-Flash,knowledge-val-104,knowledge,refuted,refuted,1,0,20.627500167000107,4,28923
+Qwen3.8-Flash,knowledge-val-105,knowledge,refuted,refuted,1,0,20.204428375000134,4,19937
+Qwen3.8-Flash,knowledge-val-106,knowledge,refuted,refuted,1,1,28.398097458994016,5,71891
+Qwen3.8-Flash,knowledge-val-107,knowledge,refuted,refuted,1,1,39.37820154099609,5,57873
+Qwen3.8-Flash,knowledge-val-108,knowledge,refuted,refuted,0,0,25.142304125009105,3,22491
+Qwen3.8-Flash,knowledge-val-109,knowledge,refuted,refuted,1,0,33.89724766698782,4,27423
+Qwen3.8-Flash,knowledge-val-110,knowledge,refuted,invalid,0,1,27.949107124994043,3,55815
+Qwen3.8-Flash,knowledge-val-111,knowledge,refuted,refuted,1,0,31.078447874984704,4,24920
+Qwen3.8-Flash,knowledge-val-112,knowledge,refuted,refuted,0,0,11.207412500021746,3,26441
+Qwen3.8-Flash,knowledge-val-113,knowledge,refuted,refuted,1,2,40.24030212502112,6,74149
+Qwen3.8-Flash,knowledge-val-114,knowledge,refuted,refuted,1,1,34.57924025002285,5,69181
+Qwen3.8-Flash,knowledge-val-115,knowledge,refuted,refuted,1,2,56.943142291973345,6,43749
+Qwen3.8-Flash,knowledge-val-116,knowledge,refuted,refuted,0,1,26.612868166994303,4,30134
+Qwen3.8-Flash,knowledge-val-117,knowledge,refuted,refuted,0,1,34.68752520898124,4,65090
+Qwen3.8-Flash,knowledge-val-118,knowledge,refuted,refuted,0,0,31.747129333001794,4,121640
+Qwen3.8-Flash,knowledge-val-119,knowledge,refuted,refuted,0,2,38.69727108400548,5,74969
+Qwen3.8-Flash,knowledge-val-120,knowledge,refuted,refuted,1,2,48.492228290997446,6,73526
+Qwen3.8-Flash,knowledge-val-121,knowledge,refuted,refuted,0,0,11.738119624991668,3,31025
+Qwen3.8-Flash,knowledge-val-122,knowledge,refuted,refuted,1,0,20.854379917000188,4,53189
+Qwen3.8-Flash,knowledge-val-123,knowledge,refuted,refuted,1,2,52.71376391698141,6,59877
+Qwen3.8-Flash,knowledge-val-124,knowledge,refuted,refuted,0,0,14.594655708991922,3,26216
+Qwen3.8-Flash,knowledge-val-125,knowledge,refuted,refuted,0,0,19.89843825000571,3,14700
+Qwen3.8-Flash,knowledge-val-126,knowledge,refuted,refuted,1,0,24.848435499996413,4,37444
+Qwen3.8-Flash,knowledge-val-127,knowledge,refuted,refuted,0,0,25.17161795802531,3,17451
+Qwen3.8-Flash,knowledge-val-128,knowledge,refuted,refuted,1,1,33.561198334005894,5,30825
+Qwen3.8-Flash,knowledge-val-129,knowledge,refuted,refuted,0,1,27.65069029200822,4,66269
+Qwen3.8-Flash,knowledge-val-130,knowledge,refuted,refuted,0,0,17.14008941699285,3,15155
+Qwen3.8-Flash,knowledge-val-131,knowledge,refuted,refuted,0,1,28.689848208014155,4,33968
+Qwen3.8-Flash,knowledge-val-132,knowledge,refuted,refuted,1,0,38.07010604199604,5,118005
+Qwen3.8-Flash,knowledge-val-133,knowledge,refuted,refuted,1,1,39.67639512498863,5,40555
+Qwen3.8-Flash,knowledge-val-134,knowledge,refuted,refuted,0,0,13.509798290993785,3,14178
+Qwen3.8-Flash,knowledge-val-135,knowledge,refuted,refuted,0,0,16.391235624992987,3,13645
+Qwen3.8-Flash,knowledge-val-136,knowledge,refuted,refuted,1,1,35.87549470900558,5,45100
+Qwen3.8-Flash,knowledge-val-137,knowledge,refuted,refuted,0,0,16.385648167022737,3,15668
+Qwen3.8-Flash,knowledge-val-138,knowledge,refuted,refuted,1,2,37.82602483397932,6,51634
+Qwen3.8-Flash,knowledge-val-139,knowledge,refuted,refuted,0,0,16.801520291977795,3,16986
+Qwen3.8-Flash,knowledge-val-140,knowledge,refuted,refuted,0,0,20.947470042010536,3,46576
+Qwen3.8-Flash,knowledge-val-141,knowledge,refuted,refuted,1,1,43.068592499999795,6,91015
+Qwen3.8-Flash,knowledge-val-142,knowledge,refuted,refuted,1,0,19.55058308300795,4,18896
+Qwen3.8-Flash,knowledge-val-143,knowledge,refuted,refuted,1,1,34.502117249998264,6,58054
+Qwen3.8-Flash,knowledge-val-144,knowledge,refuted,refuted,1,1,28.92591225000797,6,50321
+Qwen3.8-Flash,knowledge-val-145,knowledge,refuted,refuted,1,0,14.033642666996457,4,24130
+Qwen3.8-Flash,knowledge-val-146,knowledge,refuted,refuted,1,1,34.42051558298408,5,39465
+Qwen3.8-Flash,knowledge-val-147,knowledge,refuted,refuted,1,0,27.68684225002653,4,20410
+Qwen3.8-Flash,knowledge-val-148,knowledge,refuted,refuted,1,0,22.317069957993226,4,20668
+Qwen3.8-Flash,knowledge-val-150,knowledge,refuted,refuted,0,1,29.97868312499486,4,25646
+Qwen3.8-Flash,knowledge-val-151,knowledge,refuted,refuted,0,1,32.505441749992315,5,106769
+Qwen3.8-Flash,knowledge-val-152,knowledge,refuted,refuted,0,0,20.686394666001434,3,42361
+Qwen3.8-Flash,knowledge-val-153,knowledge,refuted,refuted,0,2,64.86986583299586,5,146302
+Qwen3.8-Flash,knowledge-val-154,knowledge,refuted,refuted,0,2,39.887427707988536,5,63842
+Qwen3.8-Flash,knowledge-val-156,knowledge,refuted,refuted,1,0,18.904058250016533,4,42747
+Qwen3.8-Flash,knowledge-val-157,knowledge,refuted,refuted,1,0,21.92173083301168,4,22033
+Qwen3.8-Flash,knowledge-val-158,knowledge,refuted,refuted,0,0,26.943968000006862,3,14114
+Qwen3.8-Flash,knowledge-val-159,knowledge,refuted,refuted,1,0,23.33597554199514,4,27706
+Qwen3.8-Flash,knowledge-val-160,knowledge,refuted,refuted,1,1,27.158839916985016,5,35567
+Qwen3.8-Flash,knowledge-val-161,knowledge,refuted,refuted,0,0,17.638532750017475,3,49468
+Qwen3.8-Flash,knowledge-val-162,knowledge,refuted,refuted,0,0,22.76146629199502,3,23157
+Qwen3.8-Flash,knowledge-val-163,knowledge,refuted,refuted,0,0,21.541815291013336,3,13898
+Qwen3.8-Flash,knowledge-val-164,knowledge,refuted,refuted,1,2,49.20540599999367,6,61972
+Qwen3.8-Flash,knowledge-val-165,knowledge,refuted,refuted,0,2,58.541937708010664,5,72115
+Qwen3.8-Flash,knowledge-val-166,knowledge,refuted,refuted,1,1,25.223106124991318,5,40081
+Qwen3.8-Flash,knowledge-val-167,knowledge,refuted,refuted,1,0,18.89305712498026,4,31638
+Qwen3.8-Flash,knowledge-val-168,knowledge,refuted,refuted,0,0,17.88665133397444,4,31758
+Qwen3.8-Flash,knowledge-val-169,knowledge,refuted,refuted,0,0,15.957503209006973,3,14442
+Qwen3.8-Flash,knowledge-val-170,knowledge,refuted,refuted,1,1,42.756007707997924,6,92574
+Qwen3.8-Flash,knowledge-val-171,knowledge,refuted,refuted,1,1,34.60037408300559,5,52556
+Qwen3.8-Flash,knowledge-val-173,knowledge,refuted,refuted,1,1,29.86403770800098,5,36176
+Qwen3.8-Flash,knowledge-val-174,knowledge,refuted,refuted,0,1,28.4886667499959,4,52104
+Qwen3.8-Flash,knowledge-val-175,knowledge,refuted,refuted,0,2,42.28956937498879,5,66287
+Qwen3.8-Flash,knowledge-val-176,knowledge,refuted,refuted,1,0,24.440771499997936,4,22276
+Qwen3.8-Flash,knowledge-val-177,knowledge,refuted,refuted,0,0,14.582415665994631,3,27900
+Qwen3.8-Flash,knowledge-val-178,knowledge,refuted,refuted,1,1,42.3697597499995,6,68254
+Qwen3.8-Flash,knowledge-val-179,knowledge,refuted,refuted,0,0,18.295264792017406,3,19361
+Qwen3.8-Flash,knowledge-val-180,knowledge,refuted,refuted,0,0,14.81469820899656,3,16996
+Qwen3.8-Flash,knowledge-val-181,knowledge,refuted,refuted,0,0,21.882439374981914,3,18719
+Qwen3.8-Flash,knowledge-val-182,knowledge,refuted,invalid,0,2,30.160511416004738,4,50499
+Qwen3.8-Flash,knowledge-val-183,knowledge,refuted,refuted,1,1,21.176840540982084,5,39983
+Qwen3.8-Flash,knowledge-val-184,knowledge,refuted,refuted,0,0,20.638783666014206,3,17329
+Qwen3.8-Flash,knowledge-val-185,knowledge,refuted,refuted,0,0,23.93773604099988,3,17185
+Qwen3.8-Flash,knowledge-val-186,knowledge,refuted,refuted,1,0,15.637236749986187,4,22089
+Qwen3.8-Flash,knowledge-val-187,knowledge,refuted,entailed,0,0,26.335845541994786,4,31064
+Qwen3.8-Flash,knowledge-val-188,knowledge,refuted,refuted,1,0,20.17050779197598,4,23638
+Qwen3.8-Flash,knowledge-val-189,knowledge,refuted,refuted,1,0,26.240388374979375,5,64780
+Qwen3.8-Flash,knowledge-val-190,knowledge,refuted,refuted,1,1,34.88972674999968,5,61773
+Qwen3.8-Flash,knowledge-val-191,knowledge,refuted,refuted,0,1,31.431808417022694,4,31038
+Qwen3.8-Flash,knowledge-val-192,knowledge,refuted,refuted,0,1,21.403766834002454,4,37464
+Qwen3.8-Flash,knowledge-val-193,knowledge,refuted,refuted,1,2,36.303737209003884,6,94986
+Qwen3.8-Flash,knowledge-val-194,knowledge,refuted,refuted,0,0,13.027901084016776,3,14338
+Qwen3.8-Flash,knowledge-val-195,knowledge,refuted,refuted,0,2,32.745222624973394,5,43120
+Qwen3.8-Flash,knowledge-val-196,knowledge,refuted,refuted,1,0,24.155863833992044,5,32106
+Qwen3.8-Flash,knowledge-val-197,knowledge,refuted,refuted,0,0,17.712505542003782,3,15973
+Qwen3.8-Flash,knowledge-val-198,knowledge,refuted,refuted,1,0,18.776617250026902,4,21353
+Qwen3.8-Flash,knowledge-val-199,knowledge,refuted,refuted,1,0,27.043660625000484,5,35970
+DeepSeek Flash,ie-val-162,ie,entailed,entailed,0,0,4.152937167003984,3,41702
+DeepSeek Flash,ie-val-236,ie,entailed,entailed,0,0,6.150746125000296,3,25045
+DeepSeek Flash,ie-val-69,ie,refuted,refuted,0,1,23.789834582974436,4,91705
+DeepSeek Flash,ie-val-106,ie,refuted,refuted,1,1,28.987425458006328,5,44307
+DeepSeek Flash,ie-val-37,ie,refuted,refuted,1,1,26.656783833022928,5,49695
+DeepSeek Flash,ie-val-220,ie,entailed,entailed,0,0,5.310122916998807,3,22284
+DeepSeek Flash,ie-val-102,ie,refuted,refuted,1,0,7.1544739170058165,4,23934
+DeepSeek Flash,numeric-val-79,numeric,refuted,refuted,0,1,45.074187833000906,5,239758
+DeepSeek Flash,numeric-val-49,numeric,refuted,entailed,0,0,7.226105375011684,4,45841
+DeepSeek Flash,numeric-val-57,numeric,refuted,refuted,1,0,12.530513333011186,6,66189
+DeepSeek Flash,numeric-val-205,numeric,entailed,entailed,1,0,6.916470500000287,5,44555
+DeepSeek Flash,numeric-val-35,numeric,refuted,refuted,1,0,7.051059374993201,5,102529
+DeepSeek Flash,numeric-val-101,numeric,refuted,refuted,0,1,26.856685542006744,4,44135
+DeepSeek Flash,numeric-val-191,numeric,entailed,entailed,0,0,5.044431832997361,4,31489
+DeepSeek Flash,knowledge-val-155,knowledge,refuted,refuted,1,0,6.925132333009969,4,17548
+DeepSeek Flash,knowledge-val-86,knowledge,entailed,refuted,1,0,12.384915666974848,4,32953
+DeepSeek Flash,knowledge-val-149,knowledge,refuted,refuted,1,0,7.551642915990669,4,39551
+DeepSeek Flash,knowledge-val-84,knowledge,entailed,entailed,0,0,7.140589750022627,3,17429
+DeepSeek Flash,knowledge-val-172,knowledge,refuted,entailed,1,2,47.06220562499948,6,47700
+DeepSeek Flash,knowledge-val-20,knowledge,entailed,entailed,0,0,7.594115666986909,3,23288
+DeepSeek Flash,ie-val-0,ie,refuted,refuted,1,1,48.41995758298435,5,47294
+DeepSeek Flash,ie-val-1,ie,refuted,refuted,1,0,6.237167166982545,4,18871
+DeepSeek Flash,ie-val-2,ie,refuted,refuted,0,2,43.16297887501423,5,41516
+DeepSeek Flash,ie-val-3,ie,refuted,refuted,1,0,6.83894445799524,4,18203
+DeepSeek Flash,ie-val-4,ie,refuted,refuted,0,1,21.349076959013473,4,41752
+DeepSeek Flash,ie-val-5,ie,refuted,refuted,1,0,7.067756708012894,4,17717
+DeepSeek Flash,ie-val-6,ie,refuted,refuted,1,0,8.46093075000681,5,62782
+DeepSeek Flash,ie-val-7,ie,refuted,refuted,1,0,6.203614665981149,4,16394
+DeepSeek Flash,ie-val-8,ie,refuted,refuted,1,1,29.340034207998542,5,27044
+DeepSeek Flash,ie-val-9,ie,refuted,refuted,1,1,53.31995904201176,5,118027
+DeepSeek Flash,ie-val-10,ie,refuted,refuted,1,0,10.581531041971175,5,57986
+DeepSeek Flash,ie-val-11,ie,refuted,refuted,1,1,55.4068227079988,5,70425
+DeepSeek Flash,ie-val-12,ie,refuted,refuted,1,1,22.318808957992587,5,69910
+DeepSeek Flash,ie-val-13,ie,refuted,refuted,1,1,58.70592583299731,5,36445
+DeepSeek Flash,ie-val-14,ie,refuted,refuted,1,0,6.565707166999346,4,23582
+DeepSeek Flash,ie-val-15,ie,refuted,refuted,1,0,6.840897249989212,4,39571
+DeepSeek Flash,ie-val-16,ie,refuted,refuted,1,0,6.19552575002308,4,23025
+DeepSeek Flash,ie-val-17,ie,refuted,refuted,1,1,54.01772449997952,5,41619
+DeepSeek Flash,ie-val-18,ie,refuted,refuted,1,0,6.232724750007037,4,19411
+DeepSeek Flash,ie-val-19,ie,refuted,refuted,1,1,48.8818156660127,5,54235
+DeepSeek Flash,ie-val-20,ie,refuted,refuted,0,1,32.2612014170154,4,26762
+DeepSeek Flash,ie-val-21,ie,refuted,refuted,1,0,7.834140874998411,4,19528
+DeepSeek Flash,ie-val-22,ie,refuted,refuted,1,0,7.793544207990635,4,19559
+DeepSeek Flash,ie-val-23,ie,refuted,refuted,1,0,8.047722291987156,5,59189
+DeepSeek Flash,ie-val-24,ie,refuted,refuted,1,0,10.156736832985189,5,73138
+DeepSeek Flash,ie-val-25,ie,refuted,refuted,1,0,7.977423584001372,4,24067
+DeepSeek Flash,ie-val-26,ie,refuted,refuted,1,0,5.294565166987013,4,23782
+DeepSeek Flash,ie-val-27,ie,refuted,refuted,1,2,63.95687470800476,6,55139
+DeepSeek Flash,ie-val-28,ie,refuted,refuted,0,1,68.97109433298465,4,58670
+DeepSeek Flash,ie-val-29,ie,refuted,refuted,1,1,46.02893354202388,5,39623
+DeepSeek Flash,ie-val-30,ie,refuted,refuted,1,1,38.74722483300138,5,53097
+DeepSeek Flash,ie-val-31,ie,refuted,refuted,1,0,8.227571208000882,4,22471
+DeepSeek Flash,ie-val-32,ie,refuted,refuted,1,1,39.8435439169989,5,47319
+DeepSeek Flash,ie-val-33,ie,refuted,refuted,1,1,40.30108829200617,5,40517
+DeepSeek Flash,ie-val-34,ie,refuted,refuted,1,0,4.67681583299418,4,29762
+DeepSeek Flash,ie-val-35,ie,refuted,refuted,0,1,23.723874916002387,4,36244
+DeepSeek Flash,ie-val-36,ie,refuted,refuted,1,0,9.54096133299754,4,33341
+DeepSeek Flash,ie-val-38,ie,refuted,refuted,1,0,8.67671075000544,4,19012
+DeepSeek Flash,ie-val-39,ie,refuted,refuted,1,1,33.81582591601182,5,61050
+DeepSeek Flash,ie-val-40,ie,refuted,refuted,1,1,29.69312708301004,5,39225
+DeepSeek Flash,ie-val-41,ie,refuted,refuted,1,1,18.165355917008128,5,33261
+DeepSeek Flash,ie-val-42,ie,refuted,entailed,0,1,90.64460091700312,4,37621
+DeepSeek Flash,ie-val-43,ie,refuted,refuted,1,0,7.62538733301335,4,17848
+DeepSeek Flash,ie-val-44,ie,refuted,refuted,0,1,24.92054187497706,4,23683
+DeepSeek Flash,ie-val-45,ie,refuted,refuted,1,0,7.035518124990631,4,33375
+DeepSeek Flash,ie-val-46,ie,refuted,refuted,1,1,23.348584499995923,5,29435
+DeepSeek Flash,ie-val-47,ie,refuted,refuted,0,0,5.525782250013435,3,18947
+DeepSeek Flash,ie-val-48,ie,refuted,refuted,1,2,51.9248505840078,6,49626
+DeepSeek Flash,ie-val-49,ie,refuted,refuted,1,0,6.612164458987536,4,19750
+DeepSeek Flash,ie-val-50,ie,refuted,entailed,1,0,7.279819166986272,4,17901
+DeepSeek Flash,ie-val-51,ie,refuted,refuted,1,1,31.702736084000207,5,56329
+DeepSeek Flash,ie-val-52,ie,refuted,refuted,1,1,26.326198249997105,5,34231
+DeepSeek Flash,ie-val-53,ie,refuted,refuted,1,0,4.966407957981573,4,16900
+DeepSeek Flash,ie-val-54,ie,refuted,refuted,1,0,9.562982583011035,4,23505
+DeepSeek Flash,ie-val-55,ie,refuted,refuted,1,2,51.50291041700984,6,66998
+DeepSeek Flash,ie-val-56,ie,refuted,refuted,1,0,6.930980625009397,4,30025
+DeepSeek Flash,ie-val-57,ie,refuted,refuted,1,1,34.323768500005826,5,44796
+DeepSeek Flash,ie-val-58,ie,refuted,refuted,1,0,6.918979000009131,4,18787
+DeepSeek Flash,ie-val-59,ie,refuted,refuted,1,0,6.504837792017497,4,17637
+DeepSeek Flash,ie-val-60,ie,refuted,refuted,1,1,30.342327708000084,5,37775
+DeepSeek Flash,ie-val-61,ie,refuted,refuted,1,0,6.010119083017344,4,19999
+DeepSeek Flash,ie-val-62,ie,refuted,refuted,1,0,6.938040584005648,4,17569
+DeepSeek Flash,ie-val-63,ie,refuted,refuted,0,1,26.502810292004142,4,39221
+DeepSeek Flash,ie-val-64,ie,refuted,refuted,0,1,54.76045941701159,4,27935
+DeepSeek Flash,ie-val-65,ie,refuted,refuted,0,1,36.27795504199457,4,49649
+DeepSeek Flash,ie-val-66,ie,refuted,refuted,1,1,21.22167349999654,5,36857
+DeepSeek Flash,ie-val-67,ie,refuted,refuted,1,0,8.111500833998434,4,21638
+DeepSeek Flash,ie-val-68,ie,refuted,refuted,1,0,8.964067417022306,4,41646
+DeepSeek Flash,ie-val-70,ie,refuted,refuted,1,1,27.63073941701441,5,25557
+DeepSeek Flash,ie-val-71,ie,refuted,refuted,1,2,60.766733958007535,6,46778
+DeepSeek Flash,ie-val-72,ie,refuted,refuted,1,0,6.195332624978619,4,24056
+DeepSeek Flash,ie-val-73,ie,refuted,refuted,1,2,47.43615112497355,6,48823
+DeepSeek Flash,ie-val-74,ie,refuted,refuted,1,0,7.204774499987252,4,18818
+DeepSeek Flash,ie-val-75,ie,refuted,refuted,1,1,32.932555041013984,5,25396
+DeepSeek Flash,ie-val-76,ie,refuted,refuted,1,1,34.69313383300323,5,65158
+DeepSeek Flash,ie-val-77,ie,refuted,refuted,1,1,61.01471970800776,5,64938
+DeepSeek Flash,ie-val-78,ie,refuted,refuted,1,1,41.3197976249794,5,42483
+DeepSeek Flash,ie-val-79,ie,refuted,refuted,1,0,7.182988415996078,4,25777
+DeepSeek Flash,ie-val-80,ie,refuted,entailed,0,2,48.68833249999443,5,36980
+DeepSeek Flash,ie-val-81,ie,refuted,refuted,1,1,35.51340504200198,5,46207
+DeepSeek Flash,ie-val-82,ie,refuted,refuted,1,1,44.39868166699307,5,46164
+DeepSeek Flash,ie-val-83,ie,refuted,refuted,1,1,24.38498633299605,5,67309
+DeepSeek Flash,ie-val-84,ie,refuted,refuted,1,1,32.00502437501564,5,51205
+DeepSeek Flash,ie-val-85,ie,refuted,refuted,1,0,7.76553912498639,4,19982
+DeepSeek Flash,ie-val-86,ie,refuted,refuted,1,0,7.453502207994461,4,44356
+DeepSeek Flash,ie-val-87,ie,refuted,entailed,0,0,5.567692000011448,3,13498
+DeepSeek Flash,ie-val-88,ie,refuted,refuted,1,1,26.24686991699855,5,40581
+DeepSeek Flash,ie-val-89,ie,refuted,entailed,0,0,5.370577541994862,3,14234
+DeepSeek Flash,ie-val-90,ie,refuted,refuted,1,0,6.6639951250108425,4,36537
+DeepSeek Flash,ie-val-91,ie,refuted,refuted,1,0,8.233686999999918,4,28014
+DeepSeek Flash,ie-val-92,ie,refuted,refuted,1,0,7.993670166993979,4,21787
+DeepSeek Flash,ie-val-93,ie,refuted,refuted,1,2,43.154108665999956,6,65391
+DeepSeek Flash,ie-val-94,ie,refuted,refuted,1,1,27.61173212499125,5,34856
+DeepSeek Flash,ie-val-95,ie,refuted,refuted,1,0,6.406596958026057,4,16364
+DeepSeek Flash,ie-val-96,ie,refuted,refuted,0,1,16.401020374993095,4,35804
+DeepSeek Flash,ie-val-97,ie,refuted,refuted,1,2,31.752388291992247,6,66959
+DeepSeek Flash,ie-val-98,ie,refuted,refuted,1,0,6.316433750005672,4,20832
+DeepSeek Flash,ie-val-99,ie,refuted,refuted,1,1,18.10936212501838,5,33782
+DeepSeek Flash,ie-val-100,ie,refuted,refuted,1,0,5.714049750007689,4,20536
+DeepSeek Flash,ie-val-101,ie,refuted,refuted,1,0,5.5341899580089375,4,18335
+DeepSeek Flash,ie-val-103,ie,refuted,refuted,1,1,26.09163766700658,5,27280
+DeepSeek Flash,ie-val-104,ie,refuted,refuted,0,1,24.530409583996516,4,39535
+DeepSeek Flash,ie-val-105,ie,refuted,refuted,1,0,7.76671041699592,4,19255
+DeepSeek Flash,ie-val-107,ie,refuted,refuted,0,0,6.063626332994318,3,12793
+DeepSeek Flash,ie-val-108,ie,refuted,refuted,1,0,6.085701625008369,4,28669
+DeepSeek Flash,ie-val-109,ie,refuted,refuted,1,0,6.496942875004606,4,25922
+DeepSeek Flash,ie-val-110,ie,refuted,refuted,1,1,20.472468374995515,6,66843
+DeepSeek Flash,ie-val-111,ie,refuted,refuted,1,1,26.36254437500611,5,25859
+DeepSeek Flash,ie-val-112,ie,refuted,refuted,0,2,48.12938229099382,5,44349
+DeepSeek Flash,ie-val-113,ie,refuted,refuted,1,0,5.261595249990933,4,27474
+DeepSeek Flash,ie-val-114,ie,refuted,refuted,1,0,9.220035125006689,4,23018
+DeepSeek Flash,ie-val-115,ie,refuted,refuted,1,0,7.544994791998761,4,22330
+DeepSeek Flash,ie-val-116,ie,refuted,refuted,1,0,6.28144745901227,4,28925
+DeepSeek Flash,ie-val-117,ie,refuted,refuted,1,1,20.64306862500962,5,27658
+DeepSeek Flash,ie-val-118,ie,refuted,refuted,1,1,25.16173633397557,5,28509
+DeepSeek Flash,ie-val-119,ie,refuted,refuted,1,0,6.703298874985194,4,25500
+DeepSeek Flash,ie-val-120,ie,refuted,refuted,1,1,31.93498241598718,5,31233
+DeepSeek Flash,ie-val-121,ie,refuted,refuted,1,1,27.39146158398944,5,38812
+DeepSeek Flash,ie-val-122,ie,refuted,refuted,0,1,22.6259732079925,4,22832
+DeepSeek Flash,ie-val-123,ie,refuted,refuted,1,0,7.420328125008382,4,28529
+DeepSeek Flash,ie-val-124,ie,refuted,refuted,1,1,37.985728583007585,5,69081
+DeepSeek Flash,ie-val-125,ie,entailed,refuted,0,1,21.85681108298013,4,30309
+DeepSeek Flash,ie-val-126,ie,entailed,entailed,0,1,24.12077962499461,4,29893
+DeepSeek Flash,ie-val-127,ie,entailed,entailed,0,0,3.7023771249805577,3,37123
+DeepSeek Flash,ie-val-128,ie,entailed,entailed,0,0,5.6839898340112995,3,14346
+DeepSeek Flash,ie-val-129,ie,entailed,entailed,0,0,4.969721208006376,3,13492
+DeepSeek Flash,ie-val-130,ie,entailed,entailed,0,1,37.17337295800098,4,43455
+DeepSeek Flash,ie-val-131,ie,entailed,entailed,0,0,5.373431333980989,3,22755
+DeepSeek Flash,ie-val-132,ie,entailed,entailed,1,0,8.947890625015134,5,30547
+DeepSeek Flash,ie-val-133,ie,entailed,entailed,0,0,4.202272416005144,3,29559
+DeepSeek Flash,ie-val-134,ie,entailed,entailed,0,1,33.19476429198403,4,24379
+DeepSeek Flash,ie-val-135,ie,entailed,entailed,0,1,24.40696312498767,4,34548
+DeepSeek Flash,ie-val-136,ie,entailed,refuted,0,2,65.37367841700325,5,79684
+DeepSeek Flash,ie-val-137,ie,entailed,entailed,1,0,9.161562124994816,5,102759
+DeepSeek Flash,ie-val-138,ie,entailed,entailed,0,0,7.360698542004684,3,40800
+DeepSeek Flash,ie-val-139,ie,entailed,entailed,0,0,5.394923834013753,3,20348
+DeepSeek Flash,ie-val-140,ie,entailed,entailed,0,0,5.543451457982883,3,20399
+DeepSeek Flash,ie-val-141,ie,entailed,entailed,0,0,5.300334500003373,3,24939
+DeepSeek Flash,ie-val-142,ie,entailed,entailed,0,1,20.624480124999536,4,43999
+DeepSeek Flash,ie-val-143,ie,entailed,entailed,1,0,8.469636624999112,4,18800
+DeepSeek Flash,ie-val-144,ie,entailed,entailed,0,1,41.13510841698735,4,60868
+DeepSeek Flash,ie-val-145,ie,entailed,entailed,0,0,5.20644483299111,3,24806
+DeepSeek Flash,ie-val-146,ie,entailed,entailed,0,0,6.0063750830013305,3,13672
+DeepSeek Flash,ie-val-147,ie,entailed,refuted,1,2,57.13790958299069,6,46363
+DeepSeek Flash,ie-val-148,ie,entailed,refuted,0,1,42.876168165996205,4,27361
+DeepSeek Flash,ie-val-149,ie,entailed,entailed,0,0,5.986055124987615,3,19586
+DeepSeek Flash,ie-val-150,ie,entailed,entailed,0,0,5.458340082986979,3,21145
+DeepSeek Flash,ie-val-151,ie,entailed,entailed,0,0,5.563558666995959,3,66075
+DeepSeek Flash,ie-val-152,ie,entailed,refuted,0,1,27.56999408401316,4,27091
+DeepSeek Flash,ie-val-153,ie,entailed,entailed,0,0,5.683790500013856,3,27324
+DeepSeek Flash,ie-val-154,ie,entailed,entailed,0,0,5.890933042013785,3,13717
+DeepSeek Flash,ie-val-155,ie,entailed,entailed,0,0,4.226230750005925,3,43416
+DeepSeek Flash,ie-val-156,ie,entailed,entailed,0,0,6.390127874998143,3,13479
+DeepSeek Flash,ie-val-157,ie,entailed,refuted,1,1,23.14590016598231,5,36974
+DeepSeek Flash,ie-val-158,ie,entailed,entailed,0,1,24.194028124999022,4,37329
+DeepSeek Flash,ie-val-159,ie,entailed,entailed,1,0,7.890455250017112,4,22062
+DeepSeek Flash,ie-val-160,ie,entailed,refuted,0,1,21.94557666601031,4,33699
+DeepSeek Flash,ie-val-161,ie,entailed,entailed,0,0,8.090175958990585,3,53455
+DeepSeek Flash,ie-val-163,ie,entailed,entailed,1,0,8.886103833996458,4,17820
+DeepSeek Flash,ie-val-164,ie,entailed,entailed,0,0,5.659924250008771,4,28386
+DeepSeek Flash,ie-val-165,ie,entailed,entailed,1,0,8.175569333019666,4,23542
+DeepSeek Flash,ie-val-166,ie,entailed,entailed,0,0,4.226337833009893,3,16878
+DeepSeek Flash,ie-val-167,ie,entailed,entailed,0,2,49.803596249985276,5,86138
+DeepSeek Flash,ie-val-168,ie,entailed,refuted,1,0,7.0010596250067465,4,17973
+DeepSeek Flash,ie-val-169,ie,entailed,entailed,1,0,7.597330499993404,4,47526
+DeepSeek Flash,ie-val-170,ie,entailed,refuted,1,1,16.23308783301036,5,28696
+DeepSeek Flash,ie-val-171,ie,entailed,entailed,0,0,4.865190459007863,3,13808
+DeepSeek Flash,ie-val-172,ie,entailed,entailed,0,0,5.1904798750183545,3,21401
+DeepSeek Flash,ie-val-173,ie,entailed,entailed,0,0,9.199360291007906,5,81503
+DeepSeek Flash,ie-val-174,ie,entailed,entailed,1,0,6.427247291983804,4,23853
+DeepSeek Flash,ie-val-175,ie,entailed,entailed,0,0,5.419895166007336,3,31284
+DeepSeek Flash,ie-val-176,ie,entailed,refuted,0,0,6.2237082079809625,3,13315
+DeepSeek Flash,ie-val-177,ie,entailed,refuted,0,1,12.560569749999559,4,25027
+DeepSeek Flash,ie-val-178,ie,entailed,refuted,1,1,22.337436749978224,6,73085
+DeepSeek Flash,ie-val-179,ie,entailed,entailed,0,1,29.686235125001986,4,32107
+DeepSeek Flash,ie-val-180,ie,entailed,refuted,1,1,26.622418334009126,5,32644
+DeepSeek Flash,ie-val-181,ie,entailed,refuted,1,2,75.95214933299576,6,45762
+DeepSeek Flash,ie-val-182,ie,entailed,entailed,0,0,4.610070042021107,3,40729
+DeepSeek Flash,ie-val-183,ie,entailed,entailed,1,0,8.668695708009182,4,27799
+DeepSeek Flash,ie-val-184,ie,entailed,entailed,0,1,17.655335249990458,4,25332
+DeepSeek Flash,ie-val-185,ie,entailed,entailed,0,0,4.401774917001603,3,44340
+DeepSeek Flash,ie-val-186,ie,entailed,entailed,0,2,32.39426854200428,5,34889
+DeepSeek Flash,ie-val-187,ie,entailed,entailed,1,0,7.312304624996614,4,22546
+DeepSeek Flash,ie-val-188,ie,entailed,refuted,0,2,55.58882566599641,5,84543
+DeepSeek Flash,ie-val-189,ie,entailed,entailed,0,0,5.130552625021664,3,16518
+DeepSeek Flash,ie-val-190,ie,entailed,refuted,1,1,23.29259875000571,5,80480
+DeepSeek Flash,ie-val-191,ie,entailed,refuted,1,0,7.357559417025186,4,29190
+DeepSeek Flash,ie-val-192,ie,entailed,entailed,0,0,6.096032166999066,3,34916
+DeepSeek Flash,ie-val-193,ie,entailed,entailed,1,0,7.499383208021754,4,25283
+DeepSeek Flash,ie-val-194,ie,entailed,entailed,0,2,29.330413834017236,5,39012
+DeepSeek Flash,ie-val-195,ie,entailed,refuted,1,1,25.17869066700223,5,43740
+DeepSeek Flash,ie-val-196,ie,entailed,entailed,0,0,5.695852582983207,3,27733
+DeepSeek Flash,ie-val-197,ie,entailed,entailed,0,1,48.04371041699778,4,41827
+DeepSeek Flash,ie-val-198,ie,entailed,entailed,1,0,6.599030290992232,4,28410
+DeepSeek Flash,ie-val-199,ie,entailed,entailed,1,0,6.338057666987879,4,18581
+DeepSeek Flash,ie-val-200,ie,entailed,entailed,1,1,16.03971683300915,5,41829
+DeepSeek Flash,ie-val-201,ie,entailed,entailed,1,0,8.172817708022194,4,24055
+DeepSeek Flash,ie-val-202,ie,entailed,entailed,0,2,28.35029258299619,5,53735
+DeepSeek Flash,ie-val-203,ie,entailed,refuted,0,1,19.27200070800609,4,43803
+DeepSeek Flash,ie-val-204,ie,entailed,refuted,1,1,15.523918417020468,5,33087
+DeepSeek Flash,ie-val-205,ie,entailed,entailed,0,0,5.176640708988998,3,20551
+DeepSeek Flash,ie-val-206,ie,entailed,entailed,0,0,6.355254416994285,3,15017
+DeepSeek Flash,ie-val-207,ie,entailed,entailed,0,0,4.2325060830044094,3,16992
+DeepSeek Flash,ie-val-208,ie,entailed,refuted,1,0,7.866890042001614,4,28575
+DeepSeek Flash,ie-val-209,ie,entailed,refuted,1,0,6.82818166600191,4,35104
+DeepSeek Flash,ie-val-210,ie,entailed,refuted,1,1,26.646794750005938,5,24523
+DeepSeek Flash,ie-val-211,ie,entailed,refuted,0,1,16.102988833008567,5,74320
+DeepSeek Flash,ie-val-212,ie,entailed,entailed,0,0,7.048943791014608,3,42008
+DeepSeek Flash,ie-val-213,ie,entailed,entailed,0,0,4.576423042017268,3,15252
+DeepSeek Flash,ie-val-214,ie,entailed,refuted,0,1,19.668335958995158,4,42231
+DeepSeek Flash,ie-val-215,ie,entailed,refuted,1,0,6.983108624990564,4,26937
+DeepSeek Flash,ie-val-216,ie,entailed,refuted,0,0,6.831746249983553,3,37508
+DeepSeek Flash,ie-val-217,ie,entailed,entailed,0,1,35.883701208018465,4,43267
+DeepSeek Flash,ie-val-218,ie,entailed,entailed,1,1,24.91441508301068,6,75108
+DeepSeek Flash,ie-val-219,ie,entailed,entailed,1,0,6.969916250003735,4,42143
+DeepSeek Flash,ie-val-221,ie,entailed,entailed,0,0,4.8579823749896605,3,15104
+DeepSeek Flash,ie-val-222,ie,entailed,entailed,0,0,6.851180832978571,3,33226
+DeepSeek Flash,ie-val-223,ie,entailed,entailed,0,2,28.04698512502364,5,39953
+DeepSeek Flash,ie-val-224,ie,entailed,entailed,1,0,9.359802249993663,4,21352
+DeepSeek Flash,ie-val-225,ie,entailed,refuted,0,1,35.433500874991296,4,38792
+DeepSeek Flash,ie-val-226,ie,entailed,entailed,0,0,6.230962415982503,3,36760
+DeepSeek Flash,ie-val-227,ie,entailed,entailed,0,0,7.052743457985343,3,13323
+DeepSeek Flash,ie-val-228,ie,entailed,entailed,1,1,17.628195458004484,5,42603
+DeepSeek Flash,ie-val-229,ie,entailed,entailed,0,0,6.227012124989415,3,22259
+DeepSeek Flash,ie-val-230,ie,entailed,entailed,0,0,6.996846458001528,4,23881
+DeepSeek Flash,ie-val-231,ie,entailed,entailed,0,0,5.73107770801289,3,15069
+DeepSeek Flash,ie-val-232,ie,entailed,entailed,0,1,32.33051070800866,4,34418
+DeepSeek Flash,ie-val-233,ie,entailed,entailed,0,2,53.352485625015106,5,46010
+DeepSeek Flash,ie-val-234,ie,entailed,refuted,0,2,56.173414541000966,5,43337
+DeepSeek Flash,ie-val-235,ie,entailed,entailed,1,1,26.887424082990037,5,36495
+DeepSeek Flash,ie-val-237,ie,entailed,entailed,0,2,54.41236179199768,5,51297
+DeepSeek Flash,ie-val-238,ie,entailed,entailed,0,1,22.746725707984297,4,65107
+DeepSeek Flash,ie-val-239,ie,entailed,entailed,0,0,7.439760124980239,3,26226
+DeepSeek Flash,ie-val-240,ie,entailed,entailed,0,0,4.569991958007449,3,32320
+DeepSeek Flash,ie-val-241,ie,entailed,entailed,0,0,7.659714207984507,3,22483
+DeepSeek Flash,ie-val-242,ie,entailed,entailed,0,0,4.468257458007429,3,15888
+DeepSeek Flash,ie-val-243,ie,entailed,entailed,0,0,4.243524666992016,3,14987
+DeepSeek Flash,ie-val-244,ie,entailed,entailed,0,1,23.92441316699842,5,49801
+DeepSeek Flash,ie-val-245,ie,entailed,entailed,0,1,22.623725375015056,4,22803
+DeepSeek Flash,ie-val-246,ie,entailed,entailed,0,1,23.58133208300569,4,68222
+DeepSeek Flash,ie-val-247,ie,entailed,refuted,1,1,14.08655641702353,5,50654
+DeepSeek Flash,ie-val-248,ie,entailed,refuted,0,1,10.702524000022095,4,32102
+DeepSeek Flash,ie-val-249,ie,entailed,entailed,0,1,11.594545957981609,4,34502
+DeepSeek Flash,numeric-val-0,numeric,refuted,refuted,1,0,9.976903583010426,6,112078
+DeepSeek Flash,numeric-val-1,numeric,refuted,refuted,1,0,7.916071916988585,5,51174
+DeepSeek Flash,numeric-val-2,numeric,refuted,refuted,1,0,8.407473375002155,5,36370
+DeepSeek Flash,numeric-val-3,numeric,refuted,refuted,1,0,7.066747083008522,5,34460
+DeepSeek Flash,numeric-val-4,numeric,refuted,refuted,0,0,7.411614042008296,4,25357
+DeepSeek Flash,numeric-val-5,numeric,refuted,entailed,0,0,8.14311491700937,4,31830
+DeepSeek Flash,numeric-val-6,numeric,refuted,entailed,1,0,7.94177058400237,5,48834
+DeepSeek Flash,numeric-val-7,numeric,refuted,refuted,1,0,8.433887458988465,6,50217
+DeepSeek Flash,numeric-val-8,numeric,refuted,refuted,1,0,7.507468083000276,5,63565
+DeepSeek Flash,numeric-val-9,numeric,refuted,refuted,1,0,9.894670375011628,5,63399
+DeepSeek Flash,numeric-val-10,numeric,refuted,refuted,1,0,10.172040542005561,5,45021
+DeepSeek Flash,numeric-val-11,numeric,refuted,refuted,1,0,10.900508582999464,6,58410
+DeepSeek Flash,numeric-val-12,numeric,refuted,refuted,1,0,7.535870333987987,5,32635
+DeepSeek Flash,numeric-val-13,numeric,refuted,refuted,1,0,7.503405166993616,5,31047
+DeepSeek Flash,numeric-val-14,numeric,refuted,refuted,1,0,10.020540375000564,5,101393
+DeepSeek Flash,numeric-val-15,numeric,refuted,refuted,1,0,6.126297375012655,5,64567
+DeepSeek Flash,numeric-val-16,numeric,refuted,refuted,1,0,6.199168541003019,5,46722
+DeepSeek Flash,numeric-val-17,numeric,refuted,refuted,1,0,8.611044166987995,5,74135
+DeepSeek Flash,numeric-val-18,numeric,refuted,refuted,1,0,7.604174166015582,5,43635
+DeepSeek Flash,numeric-val-19,numeric,refuted,refuted,1,0,11.402347333991202,6,52855
+DeepSeek Flash,numeric-val-20,numeric,refuted,refuted,1,0,6.523974000010639,5,60223
+DeepSeek Flash,numeric-val-21,numeric,refuted,refuted,1,0,6.884472165984334,5,40643
+DeepSeek Flash,numeric-val-22,numeric,refuted,refuted,0,1,15.166412916994886,5,48379
+DeepSeek Flash,numeric-val-23,numeric,refuted,refuted,1,0,10.067665166978259,6,51238
+DeepSeek Flash,numeric-val-24,numeric,refuted,entailed,0,0,5.460300750011811,4,36584
+DeepSeek Flash,numeric-val-25,numeric,refuted,refuted,1,1,14.463188541994896,5,31283
+DeepSeek Flash,numeric-val-26,numeric,refuted,entailed,0,0,5.871688874991378,4,75292
+DeepSeek Flash,numeric-val-27,numeric,refuted,entailed,0,0,6.749714625009801,4,40938
+DeepSeek Flash,numeric-val-28,numeric,refuted,refuted,1,0,12.268983459012816,6,90934
+DeepSeek Flash,numeric-val-29,numeric,refuted,refuted,1,0,9.012833459011745,6,44040
+DeepSeek Flash,numeric-val-30,numeric,refuted,refuted,1,0,11.26724975000252,6,176028
+DeepSeek Flash,numeric-val-31,numeric,refuted,refuted,1,0,10.373857124999631,5,46409
+DeepSeek Flash,numeric-val-32,numeric,refuted,refuted,0,0,6.522288792009931,4,24723
+DeepSeek Flash,numeric-val-33,numeric,refuted,refuted,0,1,13.200374625012046,4,62361
+DeepSeek Flash,numeric-val-34,numeric,refuted,entailed,1,0,7.957426707987906,5,41148
+DeepSeek Flash,numeric-val-36,numeric,refuted,refuted,0,0,5.750443583005108,4,30890
+DeepSeek Flash,numeric-val-37,numeric,refuted,refuted,0,0,5.930979500000831,3,18893
+DeepSeek Flash,numeric-val-38,numeric,refuted,refuted,1,0,9.929035500012105,5,44999
+DeepSeek Flash,numeric-val-39,numeric,refuted,entailed,0,0,6.114849582983879,4,74153
+DeepSeek Flash,numeric-val-40,numeric,refuted,refuted,1,0,8.471530833019642,4,28386
+DeepSeek Flash,numeric-val-41,numeric,refuted,refuted,1,0,7.6975140839931555,5,41224
+DeepSeek Flash,numeric-val-42,numeric,refuted,refuted,0,0,7.235889333009254,3,31949
+DeepSeek Flash,numeric-val-43,numeric,refuted,entailed,0,0,6.4475876670039725,4,38196
+DeepSeek Flash,numeric-val-44,numeric,refuted,refuted,1,0,6.404888791003032,4,22728
+DeepSeek Flash,numeric-val-45,numeric,refuted,refuted,1,0,8.265447833982762,5,32609
+DeepSeek Flash,numeric-val-46,numeric,refuted,refuted,1,0,8.046080625004834,5,49697
+DeepSeek Flash,numeric-val-47,numeric,refuted,refuted,1,0,10.600740834022872,6,39586
+DeepSeek Flash,numeric-val-48,numeric,refuted,refuted,1,1,18.740107833000366,6,65534
+DeepSeek Flash,numeric-val-50,numeric,refuted,entailed,0,0,6.319063625007402,5,65284
+DeepSeek Flash,numeric-val-51,numeric,refuted,refuted,1,0,7.173884125018958,5,50716
+DeepSeek Flash,numeric-val-52,numeric,refuted,entailed,0,0,11.283289209008217,5,66015
+DeepSeek Flash,numeric-val-53,numeric,refuted,refuted,1,0,6.472644500026945,5,32963
+DeepSeek Flash,numeric-val-54,numeric,refuted,refuted,0,0,6.096135333995335,4,31929
+DeepSeek Flash,numeric-val-55,numeric,refuted,refuted,1,0,8.71993870800361,5,36335
+DeepSeek Flash,numeric-val-56,numeric,refuted,refuted,0,2,20.496682791999774,5,51038
+DeepSeek Flash,numeric-val-58,numeric,refuted,refuted,1,0,9.586621125024976,5,35545
+DeepSeek Flash,numeric-val-59,numeric,refuted,refuted,0,0,8.024470417003613,5,109856
+DeepSeek Flash,numeric-val-60,numeric,refuted,refuted,1,0,8.512519084004452,5,32315
+DeepSeek Flash,numeric-val-61,numeric,refuted,refuted,1,1,15.251666291995207,6,38910
+DeepSeek Flash,numeric-val-62,numeric,refuted,refuted,0,0,7.458923958998639,4,84825
+DeepSeek Flash,numeric-val-63,numeric,refuted,entailed,0,0,9.435301958990749,4,72563
+DeepSeek Flash,numeric-val-64,numeric,refuted,refuted,0,0,7.906749124987982,4,45254
+DeepSeek Flash,numeric-val-65,numeric,refuted,refuted,1,1,14.703683500003535,6,84098
+DeepSeek Flash,numeric-val-66,numeric,refuted,refuted,1,1,16.70793562498875,6,88976
+DeepSeek Flash,numeric-val-67,numeric,refuted,refuted,0,0,9.681992291996721,5,42507
+DeepSeek Flash,numeric-val-68,numeric,refuted,entailed,0,0,6.431855583010474,4,34623
+DeepSeek Flash,numeric-val-69,numeric,refuted,refuted,1,1,18.086232083005598,6,53117
+DeepSeek Flash,numeric-val-70,numeric,refuted,refuted,1,0,11.582723583007464,6,59563
+DeepSeek Flash,numeric-val-71,numeric,refuted,refuted,1,0,9.444103291985812,5,73088
+DeepSeek Flash,numeric-val-72,numeric,refuted,refuted,1,0,9.408589416998439,6,53452
+DeepSeek Flash,numeric-val-73,numeric,refuted,refuted,0,0,6.097968833026243,4,78953
+DeepSeek Flash,numeric-val-74,numeric,refuted,refuted,1,0,9.28954149998026,6,59950
+DeepSeek Flash,numeric-val-75,numeric,refuted,refuted,1,0,8.04570783302188,5,108442
+DeepSeek Flash,numeric-val-76,numeric,refuted,refuted,1,0,7.595153833011864,5,39571
+DeepSeek Flash,numeric-val-77,numeric,refuted,refuted,0,2,18.877775000000838,5,50843
+DeepSeek Flash,numeric-val-78,numeric,refuted,refuted,1,0,7.852124708995689,5,39982
+DeepSeek Flash,numeric-val-80,numeric,refuted,refuted,1,0,9.192340209003305,5,35308
+DeepSeek Flash,numeric-val-81,numeric,refuted,refuted,1,0,8.488275832991349,5,30610
+DeepSeek Flash,numeric-val-82,numeric,refuted,refuted,0,0,6.360123833001126,4,43029
+DeepSeek Flash,numeric-val-83,numeric,refuted,entailed,1,0,11.34594491700409,6,67354
+DeepSeek Flash,numeric-val-84,numeric,refuted,entailed,1,0,7.2344273749913555,5,59453
+DeepSeek Flash,numeric-val-85,numeric,refuted,entailed,0,0,4.329812250012765,3,23783
+DeepSeek Flash,numeric-val-86,numeric,refuted,entailed,1,1,14.180408332991647,6,99782
+DeepSeek Flash,numeric-val-87,numeric,refuted,refuted,1,0,9.502383166982327,5,40481
+DeepSeek Flash,numeric-val-88,numeric,refuted,refuted,1,0,8.060044958023354,5,41979
+DeepSeek Flash,numeric-val-89,numeric,refuted,refuted,1,1,16.62551679101307,6,65443
+DeepSeek Flash,numeric-val-90,numeric,refuted,refuted,1,0,10.427087165997364,5,80563
+DeepSeek Flash,numeric-val-91,numeric,refuted,refuted,0,0,6.11142720800126,3,21796
+DeepSeek Flash,numeric-val-92,numeric,refuted,refuted,1,0,7.707656874990789,5,42207
+DeepSeek Flash,numeric-val-93,numeric,refuted,refuted,0,0,6.271044041990535,4,32479
+DeepSeek Flash,numeric-val-94,numeric,refuted,refuted,1,0,8.38962500001071,5,38506
+DeepSeek Flash,numeric-val-95,numeric,refuted,refuted,1,0,9.037202250008704,5,38436
+DeepSeek Flash,numeric-val-96,numeric,refuted,entailed,0,0,7.314381707983557,4,60473
+DeepSeek Flash,numeric-val-97,numeric,refuted,refuted,0,0,10.164320292009506,5,52425
+DeepSeek Flash,numeric-val-98,numeric,refuted,refuted,0,2,29.148743750003632,5,114023
+DeepSeek Flash,numeric-val-99,numeric,refuted,refuted,1,0,10.208264999993844,6,132120
+DeepSeek Flash,numeric-val-100,numeric,refuted,refuted,1,0,6.8041225420020055,5,54099
+DeepSeek Flash,numeric-val-102,numeric,refuted,refuted,1,0,10.955908834002912,6,93827
+DeepSeek Flash,numeric-val-103,numeric,refuted,entailed,0,0,5.978894458996365,3,16898
+DeepSeek Flash,numeric-val-104,numeric,refuted,refuted,0,1,13.665151332999812,4,54114
+DeepSeek Flash,numeric-val-105,numeric,refuted,refuted,1,0,6.642509249999421,5,28225
+DeepSeek Flash,numeric-val-106,numeric,refuted,refuted,1,0,8.347484792000614,5,48199
+DeepSeek Flash,numeric-val-107,numeric,refuted,entailed,0,0,5.5065929160045926,4,33143
+DeepSeek Flash,numeric-val-108,numeric,refuted,refuted,1,0,7.782533207995584,5,37292
+DeepSeek Flash,numeric-val-109,numeric,refuted,entailed,0,0,6.088146124995546,4,48801
+DeepSeek Flash,numeric-val-110,numeric,refuted,refuted,1,0,7.895509207999567,5,66741
+DeepSeek Flash,numeric-val-111,numeric,refuted,refuted,0,1,11.754852875019424,5,60700
+DeepSeek Flash,numeric-val-112,numeric,refuted,refuted,1,0,9.539878207986476,5,48830
+DeepSeek Flash,numeric-val-113,numeric,refuted,refuted,1,0,12.599348124989774,6,55548
+DeepSeek Flash,numeric-val-114,numeric,refuted,refuted,1,0,7.618216917006066,5,39246
+DeepSeek Flash,numeric-val-115,numeric,refuted,entailed,1,0,8.329135208012303,4,45782
+DeepSeek Flash,numeric-val-116,numeric,refuted,refuted,1,0,11.9417158330034,6,43951
+DeepSeek Flash,numeric-val-117,numeric,refuted,refuted,0,0,5.754878583014943,4,48358
+DeepSeek Flash,numeric-val-118,numeric,refuted,refuted,0,0,6.410761792008998,4,52997
+DeepSeek Flash,numeric-val-119,numeric,refuted,refuted,0,0,7.995257958013099,3,20449
+DeepSeek Flash,numeric-val-120,numeric,refuted,entailed,1,0,7.982854833011515,5,27896
+DeepSeek Flash,numeric-val-121,numeric,refuted,refuted,0,0,8.01723425000091,4,41672
+DeepSeek Flash,numeric-val-122,numeric,refuted,refuted,1,1,12.705823874974158,5,36003
+DeepSeek Flash,numeric-val-123,numeric,refuted,refuted,1,0,8.619877249991987,6,66570
+DeepSeek Flash,numeric-val-124,numeric,refuted,refuted,1,0,7.275814167020144,5,40214
+DeepSeek Flash,numeric-val-125,numeric,entailed,entailed,0,0,5.117290917027276,4,41044
+DeepSeek Flash,numeric-val-126,numeric,entailed,refuted,1,0,9.423926624993328,6,60554
+DeepSeek Flash,numeric-val-127,numeric,entailed,refuted,0,1,7.821158791979542,4,32447
+DeepSeek Flash,numeric-val-128,numeric,entailed,refuted,1,0,8.360955915995874,4,76573
+DeepSeek Flash,numeric-val-129,numeric,entailed,entailed,0,0,6.4834758329961915,4,39655
+DeepSeek Flash,numeric-val-130,numeric,entailed,entailed,0,0,4.908294374996331,3,22099
+DeepSeek Flash,numeric-val-131,numeric,entailed,entailed,1,0,6.684078417019919,5,39936
+DeepSeek Flash,numeric-val-132,numeric,entailed,entailed,0,0,5.453117833007127,4,75206
+DeepSeek Flash,numeric-val-133,numeric,entailed,entailed,0,0,5.545339959004195,4,58244
+DeepSeek Flash,numeric-val-134,numeric,entailed,entailed,0,0,5.4044655410107225,4,46377
+DeepSeek Flash,numeric-val-135,numeric,entailed,entailed,0,0,7.521806500008097,4,60129
+DeepSeek Flash,numeric-val-136,numeric,entailed,entailed,1,0,7.13462958400487,5,85374
+DeepSeek Flash,numeric-val-137,numeric,entailed,refuted,0,1,9.87571479199687,4,26582
+DeepSeek Flash,numeric-val-138,numeric,entailed,entailed,1,0,8.278067707986338,5,40054
+DeepSeek Flash,numeric-val-139,numeric,entailed,entailed,0,0,6.575477958016563,4,42858
+DeepSeek Flash,numeric-val-140,numeric,entailed,entailed,0,0,7.9756934590113815,5,40439
+DeepSeek Flash,numeric-val-141,numeric,entailed,refuted,1,1,18.50141079199966,5,71129
+DeepSeek Flash,numeric-val-142,numeric,entailed,entailed,0,0,5.181493458978366,4,43418
+DeepSeek Flash,numeric-val-143,numeric,entailed,entailed,1,1,12.32185166599811,5,36810
+DeepSeek Flash,numeric-val-144,numeric,entailed,entailed,0,0,8.028739708010107,4,46572
+DeepSeek Flash,numeric-val-145,numeric,entailed,entailed,1,0,7.3506334999983665,5,35615
+DeepSeek Flash,numeric-val-146,numeric,entailed,entailed,1,0,9.134344083984615,5,72898
+DeepSeek Flash,numeric-val-147,numeric,entailed,refuted,1,0,8.587895166972885,5,51294
+DeepSeek Flash,numeric-val-148,numeric,entailed,entailed,0,0,5.677185042004567,4,35215
+DeepSeek Flash,numeric-val-149,numeric,entailed,entailed,0,0,3.9182349999900907,3,16072
+DeepSeek Flash,numeric-val-150,numeric,entailed,entailed,0,0,5.842615500005195,4,25484
+DeepSeek Flash,numeric-val-151,numeric,entailed,entailed,0,0,5.441691540996544,3,22473
+DeepSeek Flash,numeric-val-152,numeric,entailed,entailed,0,0,6.264411165990168,4,27311
+DeepSeek Flash,numeric-val-153,numeric,entailed,refuted,1,0,12.864809999999125,6,65331
+DeepSeek Flash,numeric-val-154,numeric,entailed,entailed,0,0,6.5869587089982815,4,52103
+DeepSeek Flash,numeric-val-155,numeric,entailed,entailed,0,0,6.808051041996805,4,31793
+DeepSeek Flash,numeric-val-156,numeric,entailed,refuted,1,0,8.489572833001148,5,79907
+DeepSeek Flash,numeric-val-157,numeric,entailed,entailed,0,0,4.929517000011401,4,25542
+DeepSeek Flash,numeric-val-158,numeric,entailed,refuted,1,0,8.945033666008385,6,57745
+DeepSeek Flash,numeric-val-159,numeric,entailed,entailed,0,0,7.648654457996599,5,53636
+DeepSeek Flash,numeric-val-160,numeric,entailed,entailed,1,0,6.982239083998138,4,44705
+DeepSeek Flash,numeric-val-161,numeric,entailed,entailed,0,0,6.679884041979676,3,20405
+DeepSeek Flash,numeric-val-162,numeric,entailed,refuted,1,0,8.104877959005535,4,100659
+DeepSeek Flash,numeric-val-163,numeric,entailed,entailed,0,0,6.806386124982964,4,26509
+DeepSeek Flash,numeric-val-164,numeric,entailed,entailed,0,0,6.014641332993051,4,57968
+DeepSeek Flash,numeric-val-165,numeric,entailed,entailed,0,0,8.386814625002444,4,25855
+DeepSeek Flash,numeric-val-166,numeric,entailed,refuted,0,0,4.890073916991241,3,12333
+DeepSeek Flash,numeric-val-167,numeric,entailed,entailed,0,0,5.82956962499884,4,21858
+DeepSeek Flash,numeric-val-168,numeric,entailed,entailed,1,0,6.969109832978575,5,37693
+DeepSeek Flash,numeric-val-169,numeric,entailed,entailed,0,0,6.305161666998174,4,89499
+DeepSeek Flash,numeric-val-170,numeric,entailed,entailed,1,0,10.59188720799284,6,41135
+DeepSeek Flash,numeric-val-171,numeric,entailed,entailed,0,0,5.3894362920254935,4,45738
+DeepSeek Flash,numeric-val-172,numeric,entailed,entailed,0,0,5.230258875002619,4,19327
+DeepSeek Flash,numeric-val-173,numeric,entailed,entailed,0,0,6.9314330000197515,4,27719
+DeepSeek Flash,numeric-val-174,numeric,entailed,entailed,0,0,5.179622041992843,4,36891
+DeepSeek Flash,numeric-val-175,numeric,entailed,entailed,0,0,5.433905667014187,4,28326
+DeepSeek Flash,numeric-val-176,numeric,entailed,refuted,1,0,10.737629915995058,5,40285
+DeepSeek Flash,numeric-val-177,numeric,entailed,entailed,1,0,6.236041500000283,5,39297
+DeepSeek Flash,numeric-val-178,numeric,entailed,entailed,1,0,6.98694008300663,5,30982
+DeepSeek Flash,numeric-val-179,numeric,entailed,entailed,0,0,5.441494541999418,4,27710
+DeepSeek Flash,numeric-val-180,numeric,entailed,entailed,0,0,6.888861374987755,4,85891
+DeepSeek Flash,numeric-val-181,numeric,entailed,entailed,1,0,7.648946792003699,5,34923
+DeepSeek Flash,numeric-val-182,numeric,entailed,entailed,0,0,5.497306916018715,4,35207
+DeepSeek Flash,numeric-val-183,numeric,entailed,refuted,0,1,13.539673124992987,5,57761
+DeepSeek Flash,numeric-val-184,numeric,entailed,refuted,0,1,15.15565729199443,4,45235
+DeepSeek Flash,numeric-val-185,numeric,entailed,entailed,0,0,5.436694041010924,4,69620
+DeepSeek Flash,numeric-val-186,numeric,entailed,entailed,0,0,7.476265457982663,4,27974
+DeepSeek Flash,numeric-val-187,numeric,entailed,entailed,1,0,7.793953999993391,5,40750
+DeepSeek Flash,numeric-val-188,numeric,entailed,entailed,0,0,5.213336999993771,4,49210
+DeepSeek Flash,numeric-val-189,numeric,entailed,refuted,1,0,8.273311750002904,5,71206
+DeepSeek Flash,numeric-val-190,numeric,entailed,refuted,0,0,9.333630875014933,5,38141
+DeepSeek Flash,numeric-val-192,numeric,entailed,entailed,0,0,6.199106832995312,4,27145
+DeepSeek Flash,numeric-val-193,numeric,entailed,entailed,1,0,6.531612291990314,5,48764
+DeepSeek Flash,numeric-val-194,numeric,entailed,entailed,0,0,5.788979999982985,3,18401
+DeepSeek Flash,numeric-val-195,numeric,entailed,entailed,1,1,20.44839774997672,5,93633
+DeepSeek Flash,numeric-val-196,numeric,entailed,entailed,0,0,7.027888874989003,3,25222
+DeepSeek Flash,numeric-val-197,numeric,entailed,entailed,1,0,9.495564167009434,5,32506
+DeepSeek Flash,numeric-val-198,numeric,entailed,entailed,0,0,6.087309125025058,4,32751
+DeepSeek Flash,numeric-val-199,numeric,entailed,refuted,1,0,8.128092500002822,5,36420
+DeepSeek Flash,numeric-val-200,numeric,entailed,refuted,0,0,5.066220458014868,3,14228
+DeepSeek Flash,numeric-val-201,numeric,entailed,entailed,0,0,4.984085707983468,4,35870
+DeepSeek Flash,numeric-val-202,numeric,entailed,refuted,1,1,19.866758749994915,6,49156
+DeepSeek Flash,numeric-val-203,numeric,entailed,refuted,0,0,5.81333150001592,3,20474
+DeepSeek Flash,numeric-val-204,numeric,entailed,entailed,1,0,5.953988917026436,5,26242
+DeepSeek Flash,numeric-val-206,numeric,entailed,entailed,0,0,5.792119541991269,4,50030
+DeepSeek Flash,numeric-val-207,numeric,entailed,refuted,1,0,7.8417594589991495,5,31504
+DeepSeek Flash,numeric-val-208,numeric,entailed,entailed,0,0,6.9194231659930665,4,28942
+DeepSeek Flash,numeric-val-209,numeric,entailed,entailed,0,0,5.150605583010474,4,38851
+DeepSeek Flash,numeric-val-210,numeric,entailed,refuted,0,1,9.48280545900343,4,35195
+DeepSeek Flash,numeric-val-211,numeric,entailed,entailed,0,0,7.297151791979559,4,38167
+DeepSeek Flash,numeric-val-212,numeric,entailed,entailed,0,0,6.768073749990435,4,57688
+DeepSeek Flash,numeric-val-213,numeric,entailed,refuted,0,0,10.442064583010506,5,62708
+DeepSeek Flash,numeric-val-214,numeric,entailed,entailed,1,0,8.465672749996884,5,30984
+DeepSeek Flash,numeric-val-215,numeric,entailed,entailed,0,0,5.930994875001488,4,73129
+DeepSeek Flash,numeric-val-216,numeric,entailed,entailed,0,0,5.2078244170115795,3,38091
+DeepSeek Flash,numeric-val-217,numeric,entailed,entailed,0,0,5.606157208007062,4,52297
+DeepSeek Flash,numeric-val-218,numeric,entailed,entailed,0,0,6.913677499978803,4,39220
+DeepSeek Flash,numeric-val-219,numeric,entailed,entailed,0,0,8.317697666992899,4,86237
+DeepSeek Flash,numeric-val-220,numeric,entailed,refuted,0,0,6.211408166011097,4,29821
+DeepSeek Flash,numeric-val-221,numeric,entailed,entailed,1,0,7.913956959004281,5,58007
+DeepSeek Flash,numeric-val-222,numeric,entailed,entailed,0,0,5.342821416998049,4,50954
+DeepSeek Flash,numeric-val-223,numeric,entailed,refuted,0,1,12.059867375006434,5,48622
+DeepSeek Flash,numeric-val-224,numeric,entailed,entailed,0,0,6.932613291981397,4,83905
+DeepSeek Flash,numeric-val-225,numeric,entailed,entailed,0,0,4.259348749998026,3,19996
+DeepSeek Flash,numeric-val-226,numeric,entailed,refuted,1,0,11.32996216599713,6,42565
+DeepSeek Flash,numeric-val-227,numeric,entailed,entailed,1,0,6.868851750012254,4,21873
+DeepSeek Flash,numeric-val-228,numeric,entailed,refuted,1,0,7.735471833002521,5,57768
+DeepSeek Flash,numeric-val-229,numeric,entailed,entailed,0,0,6.0187818330014125,4,32800
+DeepSeek Flash,numeric-val-230,numeric,entailed,refuted,1,0,8.824604500026908,4,17995
+DeepSeek Flash,numeric-val-231,numeric,entailed,entailed,0,0,6.770797666016733,4,75650
+DeepSeek Flash,numeric-val-232,numeric,entailed,entailed,0,0,7.624738790997071,4,43321
+DeepSeek Flash,numeric-val-233,numeric,entailed,entailed,1,0,7.738942374999169,5,69262
+DeepSeek Flash,numeric-val-234,numeric,entailed,entailed,0,0,6.278347457991913,4,66507
+DeepSeek Flash,numeric-val-235,numeric,entailed,refuted,1,0,8.20256104200962,5,45623
+DeepSeek Flash,numeric-val-236,numeric,entailed,refuted,0,0,8.116134499985492,5,41562
+DeepSeek Flash,numeric-val-237,numeric,entailed,entailed,0,0,7.905620000005001,5,144979
+DeepSeek Flash,numeric-val-238,numeric,entailed,entailed,0,0,5.107567458006088,4,37674
+DeepSeek Flash,numeric-val-239,numeric,entailed,entailed,0,0,5.4963806250016205,4,37788
+DeepSeek Flash,numeric-val-240,numeric,entailed,entailed,0,0,4.613823916995898,4,43054
+DeepSeek Flash,numeric-val-241,numeric,entailed,entailed,1,0,8.318151333020069,5,39236
+DeepSeek Flash,numeric-val-242,numeric,entailed,refuted,0,0,8.597166291991016,4,29553
+DeepSeek Flash,numeric-val-243,numeric,entailed,entailed,0,0,5.9953037920058705,4,30801
+DeepSeek Flash,numeric-val-244,numeric,entailed,entailed,1,0,6.048760833975393,5,31574
+DeepSeek Flash,numeric-val-245,numeric,entailed,entailed,1,0,8.235608583985595,5,36121
+DeepSeek Flash,numeric-val-246,numeric,entailed,entailed,1,0,7.757050208019791,5,38387
+DeepSeek Flash,numeric-val-247,numeric,entailed,entailed,1,0,7.991599750006571,6,123537
+DeepSeek Flash,numeric-val-248,numeric,entailed,refuted,1,0,10.09931437499472,5,35134
+DeepSeek Flash,numeric-val-249,numeric,entailed,entailed,0,0,6.523759458999848,4,27682
+DeepSeek Flash,knowledge-val-0,knowledge,entailed,refuted,0,1,13.469586249993881,4,32331
+DeepSeek Flash,knowledge-val-1,knowledge,entailed,entailed,1,0,8.644086250016699,5,41177
+DeepSeek Flash,knowledge-val-2,knowledge,entailed,entailed,1,2,22.468687791988486,6,72652
+DeepSeek Flash,knowledge-val-3,knowledge,entailed,entailed,0,1,17.059870666998904,4,34614
+DeepSeek Flash,knowledge-val-4,knowledge,entailed,entailed,1,0,8.285384374990826,4,47572
+DeepSeek Flash,knowledge-val-5,knowledge,entailed,refuted,1,2,26.255517000012333,6,99642
+DeepSeek Flash,knowledge-val-6,knowledge,entailed,refuted,1,0,8.715675458981423,4,50850
+DeepSeek Flash,knowledge-val-7,knowledge,entailed,entailed,0,0,8.11340441700304,4,28368
+DeepSeek Flash,knowledge-val-8,knowledge,entailed,entailed,0,0,6.58334779102006,3,23661
+DeepSeek Flash,knowledge-val-9,knowledge,entailed,refuted,0,1,12.677119041996775,4,49719
+DeepSeek Flash,knowledge-val-10,knowledge,entailed,entailed,0,0,7.349036291008815,3,15755
+DeepSeek Flash,knowledge-val-11,knowledge,entailed,entailed,0,0,7.586173624993535,3,14962
+DeepSeek Flash,knowledge-val-12,knowledge,entailed,refuted,0,2,19.888365958002396,5,44649
+DeepSeek Flash,knowledge-val-13,knowledge,entailed,entailed,0,0,6.837048125016736,3,23192
+DeepSeek Flash,knowledge-val-14,knowledge,entailed,entailed,1,0,6.613678458001232,4,36276
+DeepSeek Flash,knowledge-val-15,knowledge,entailed,entailed,0,1,11.690828332997626,4,50425
+DeepSeek Flash,knowledge-val-16,knowledge,entailed,entailed,0,0,7.054723584005842,3,18408
+DeepSeek Flash,knowledge-val-17,knowledge,entailed,refuted,0,1,11.892899166996358,4,31379
+DeepSeek Flash,knowledge-val-18,knowledge,entailed,refuted,1,0,9.846262667007977,4,20812
+DeepSeek Flash,knowledge-val-19,knowledge,entailed,entailed,0,1,12.822491708007874,4,40733
+DeepSeek Flash,knowledge-val-21,knowledge,entailed,refuted,1,0,9.713070833997335,4,18851
+DeepSeek Flash,knowledge-val-22,knowledge,entailed,entailed,0,0,3.9684652500145603,3,13845
+DeepSeek Flash,knowledge-val-23,knowledge,entailed,entailed,1,1,13.264696083002491,5,34053
+DeepSeek Flash,knowledge-val-24,knowledge,entailed,entailed,1,0,8.501506667002104,5,72639
+DeepSeek Flash,knowledge-val-25,knowledge,entailed,entailed,0,0,6.023760207986925,3,39396
+DeepSeek Flash,knowledge-val-26,knowledge,entailed,entailed,1,0,8.423711375013227,4,36430
+DeepSeek Flash,knowledge-val-27,knowledge,entailed,refuted,1,1,16.809833708015503,5,45613
+DeepSeek Flash,knowledge-val-28,knowledge,entailed,refuted,1,0,6.946293165994575,4,18821
+DeepSeek Flash,knowledge-val-29,knowledge,entailed,entailed,0,0,4.681197458994575,3,32655
+DeepSeek Flash,knowledge-val-30,knowledge,entailed,entailed,0,0,6.856244915979914,3,27694
+DeepSeek Flash,knowledge-val-31,knowledge,entailed,entailed,0,0,9.320753750012955,3,47243
+DeepSeek Flash,knowledge-val-32,knowledge,entailed,refuted,0,0,6.58783933299128,3,22603
+DeepSeek Flash,knowledge-val-33,knowledge,entailed,refuted,1,0,8.747636084008263,4,44814
+DeepSeek Flash,knowledge-val-34,knowledge,entailed,entailed,0,1,15.769418291019974,4,60565
+DeepSeek Flash,knowledge-val-35,knowledge,entailed,entailed,0,1,19.902609209006187,4,44522
+DeepSeek Flash,knowledge-val-36,knowledge,entailed,entailed,0,2,19.3926857910119,5,62877
+DeepSeek Flash,knowledge-val-37,knowledge,entailed,entailed,1,0,6.817927374999272,4,22122
+DeepSeek Flash,knowledge-val-38,knowledge,entailed,refuted,1,1,17.615800125000533,5,49529
+DeepSeek Flash,knowledge-val-39,knowledge,entailed,refuted,1,0,7.249628666992066,4,20096
+DeepSeek Flash,knowledge-val-40,knowledge,entailed,refuted,0,0,7.242498665989842,3,17679
+DeepSeek Flash,knowledge-val-41,knowledge,entailed,refuted,0,2,18.93927995901322,5,35812
+DeepSeek Flash,knowledge-val-42,knowledge,entailed,entailed,0,0,6.460475750005571,3,16145
+DeepSeek Flash,knowledge-val-43,knowledge,entailed,entailed,1,0,7.635438375000376,4,18216
+DeepSeek Flash,knowledge-val-44,knowledge,entailed,entailed,0,0,7.729442749987356,3,28871
+DeepSeek Flash,knowledge-val-45,knowledge,entailed,entailed,0,0,6.8221229589835275,3,14463
+DeepSeek Flash,knowledge-val-46,knowledge,entailed,entailed,0,0,6.1850128340011,3,27962
+DeepSeek Flash,knowledge-val-47,knowledge,entailed,entailed,1,0,9.068979832984041,4,34809
+DeepSeek Flash,knowledge-val-48,knowledge,entailed,entailed,0,0,5.08305470799678,3,33807
+DeepSeek Flash,knowledge-val-49,knowledge,entailed,refuted,1,0,7.2754908749775495,4,27773
+DeepSeek Flash,knowledge-val-50,knowledge,entailed,entailed,0,0,5.559384541003965,3,13778
+DeepSeek Flash,knowledge-val-51,knowledge,entailed,refuted,0,0,7.056719041022006,3,16831
+DeepSeek Flash,knowledge-val-52,knowledge,entailed,refuted,0,0,8.037438832980115,3,15225
+DeepSeek Flash,knowledge-val-53,knowledge,entailed,entailed,0,0,8.82936166698346,3,15723
+DeepSeek Flash,knowledge-val-54,knowledge,entailed,refuted,0,0,7.0597142500046175,3,14735
+DeepSeek Flash,knowledge-val-55,knowledge,entailed,refuted,0,2,23.129782416013768,5,32466
+DeepSeek Flash,knowledge-val-56,knowledge,entailed,refuted,0,1,12.626432041986845,4,19806
+DeepSeek Flash,knowledge-val-57,knowledge,entailed,entailed,0,0,5.848868917004438,3,13875
+DeepSeek Flash,knowledge-val-58,knowledge,entailed,entailed,0,1,13.053273707977496,4,29090
+DeepSeek Flash,knowledge-val-59,knowledge,entailed,entailed,0,1,13.006520291994093,4,34390
+DeepSeek Flash,knowledge-val-60,knowledge,entailed,refuted,1,0,8.69782858301187,5,43568
+DeepSeek Flash,knowledge-val-61,knowledge,entailed,entailed,1,0,7.861860542005161,4,27067
+DeepSeek Flash,knowledge-val-62,knowledge,entailed,refuted,0,0,5.545206249982584,3,12898
+DeepSeek Flash,knowledge-val-63,knowledge,entailed,entailed,1,0,8.671218625007896,4,18221
+DeepSeek Flash,knowledge-val-64,knowledge,entailed,entailed,0,2,30.148707083018962,5,28036
+DeepSeek Flash,knowledge-val-65,knowledge,entailed,entailed,0,0,5.805338875012239,3,12838
+DeepSeek Flash,knowledge-val-66,knowledge,entailed,refuted,0,0,6.500020250008674,3,29006
+DeepSeek Flash,knowledge-val-67,knowledge,entailed,entailed,1,1,19.52429645898519,5,82984
+DeepSeek Flash,knowledge-val-68,knowledge,entailed,entailed,1,0,9.117874207993736,4,28798
+DeepSeek Flash,knowledge-val-69,knowledge,entailed,entailed,1,1,13.539580584008945,5,48804
+DeepSeek Flash,knowledge-val-70,knowledge,entailed,refuted,1,0,7.853013875021134,4,44036
+DeepSeek Flash,knowledge-val-71,knowledge,entailed,entailed,0,0,7.92430758397677,3,13111
+DeepSeek Flash,knowledge-val-72,knowledge,entailed,entailed,1,0,7.000643042003503,4,17896
+DeepSeek Flash,knowledge-val-73,knowledge,entailed,entailed,1,0,9.106788708013482,4,23041
+DeepSeek Flash,knowledge-val-74,knowledge,entailed,entailed,0,0,6.8478052919963375,3,21445
+DeepSeek Flash,knowledge-val-75,knowledge,entailed,entailed,0,0,6.244903167011216,3,16631
+DeepSeek Flash,knowledge-val-76,knowledge,entailed,entailed,0,0,7.766522791003808,3,29317
+DeepSeek Flash,knowledge-val-77,knowledge,entailed,entailed,0,0,6.161060458020074,3,14313
+DeepSeek Flash,knowledge-val-78,knowledge,entailed,entailed,0,0,7.248856916994555,3,21535
+DeepSeek Flash,knowledge-val-79,knowledge,entailed,entailed,0,1,12.864552958024433,4,20673
+DeepSeek Flash,knowledge-val-80,knowledge,entailed,entailed,0,1,14.610344874992734,4,22143
+DeepSeek Flash,knowledge-val-81,knowledge,entailed,refuted,1,0,8.516500249999808,4,32347
+DeepSeek Flash,knowledge-val-82,knowledge,entailed,refuted,1,0,7.776857959019253,4,36248
+DeepSeek Flash,knowledge-val-83,knowledge,entailed,entailed,0,0,5.355167375004385,3,21534
+DeepSeek Flash,knowledge-val-85,knowledge,entailed,entailed,0,0,5.698249666980701,3,44235
+DeepSeek Flash,knowledge-val-87,knowledge,entailed,refuted,0,1,15.655321415979415,4,82721
+DeepSeek Flash,knowledge-val-88,knowledge,entailed,refuted,0,2,20.88378625002224,5,45915
+DeepSeek Flash,knowledge-val-89,knowledge,entailed,entailed,1,0,8.381586083007278,4,64975
+DeepSeek Flash,knowledge-val-90,knowledge,entailed,refuted,0,0,5.054697458981536,3,14674
+DeepSeek Flash,knowledge-val-91,knowledge,entailed,entailed,0,0,6.025496334012132,3,16818
+DeepSeek Flash,knowledge-val-92,knowledge,entailed,refuted,1,0,6.4956217920116615,4,18100
+DeepSeek Flash,knowledge-val-93,knowledge,entailed,entailed,0,0,5.608523458999116,3,24437
+DeepSeek Flash,knowledge-val-94,knowledge,entailed,refuted,0,1,17.35782679199474,4,84738
+DeepSeek Flash,knowledge-val-95,knowledge,entailed,entailed,0,0,6.004739541007439,3,15776
+DeepSeek Flash,knowledge-val-96,knowledge,entailed,entailed,0,1,11.56696374999592,4,43190
+DeepSeek Flash,knowledge-val-97,knowledge,entailed,entailed,1,0,7.484485584020149,4,50333
+DeepSeek Flash,knowledge-val-98,knowledge,entailed,refuted,1,2,19.379327792004915,6,38289
+DeepSeek Flash,knowledge-val-99,knowledge,entailed,entailed,0,0,5.877648665977176,3,15973
+DeepSeek Flash,knowledge-val-100,knowledge,refuted,refuted,1,0,6.867556624987628,4,25562
+DeepSeek Flash,knowledge-val-101,knowledge,refuted,refuted,1,0,9.033799083001213,4,18872
+DeepSeek Flash,knowledge-val-102,knowledge,refuted,refuted,1,0,5.438546582998242,4,18029
+DeepSeek Flash,knowledge-val-103,knowledge,refuted,refuted,0,0,7.909123125020415,3,36495
+DeepSeek Flash,knowledge-val-104,knowledge,refuted,refuted,1,0,8.116344165988266,4,25050
+DeepSeek Flash,knowledge-val-105,knowledge,refuted,refuted,1,0,7.608697207993828,4,18558
+DeepSeek Flash,knowledge-val-106,knowledge,refuted,refuted,1,1,12.377019624982495,5,64881
+DeepSeek Flash,knowledge-val-107,knowledge,refuted,refuted,1,1,15.921757749980316,5,50019
+DeepSeek Flash,knowledge-val-108,knowledge,refuted,refuted,1,0,7.172668582992628,4,24681
+DeepSeek Flash,knowledge-val-109,knowledge,refuted,refuted,1,1,13.193181041016942,5,28933
+DeepSeek Flash,knowledge-val-110,knowledge,refuted,refuted,1,1,12.974171916983323,5,54359
+DeepSeek Flash,knowledge-val-111,knowledge,refuted,refuted,1,0,8.004134042013902,4,22585
+DeepSeek Flash,knowledge-val-112,knowledge,refuted,refuted,1,0,6.002529499994125,4,27648
+DeepSeek Flash,knowledge-val-113,knowledge,refuted,refuted,1,1,12.337655624985928,5,44851
+DeepSeek Flash,knowledge-val-114,knowledge,refuted,refuted,0,0,6.614555125008337,3,26946
+DeepSeek Flash,knowledge-val-115,knowledge,refuted,entailed,0,1,13.345904250018066,4,23697
+DeepSeek Flash,knowledge-val-116,knowledge,refuted,refuted,1,1,15.867722875002073,5,29780
+DeepSeek Flash,knowledge-val-117,knowledge,refuted,refuted,0,1,15.932968500012066,4,57537
+DeepSeek Flash,knowledge-val-118,knowledge,refuted,refuted,0,1,16.6182639170147,4,88730
+DeepSeek Flash,knowledge-val-119,knowledge,refuted,refuted,0,0,6.739543083007447,3,28294
+DeepSeek Flash,knowledge-val-120,knowledge,refuted,refuted,1,1,16.195313000003807,5,53121
+DeepSeek Flash,knowledge-val-121,knowledge,refuted,refuted,1,0,5.989942750020418,4,30938
+DeepSeek Flash,knowledge-val-122,knowledge,refuted,refuted,1,0,7.86423899998772,4,41613
+DeepSeek Flash,knowledge-val-123,knowledge,refuted,refuted,1,1,13.586130916984985,5,42466
+DeepSeek Flash,knowledge-val-124,knowledge,refuted,refuted,1,0,8.585275332996389,4,32021
+DeepSeek Flash,knowledge-val-125,knowledge,refuted,refuted,0,0,6.582654750003712,3,14005
+DeepSeek Flash,knowledge-val-126,knowledge,refuted,refuted,1,1,15.228585625009146,5,55240
+DeepSeek Flash,knowledge-val-127,knowledge,refuted,refuted,1,0,10.346034666988999,4,19033
+DeepSeek Flash,knowledge-val-128,knowledge,refuted,refuted,1,0,8.195858083985513,4,19113
+DeepSeek Flash,knowledge-val-129,knowledge,refuted,refuted,0,0,4.84911858299165,3,28103
+DeepSeek Flash,knowledge-val-130,knowledge,refuted,refuted,1,0,13.067330667021452,4,18611
+DeepSeek Flash,knowledge-val-131,knowledge,refuted,refuted,1,0,8.291545832995325,4,19111
+DeepSeek Flash,knowledge-val-132,knowledge,refuted,refuted,1,0,8.028119208000135,4,67918
+DeepSeek Flash,knowledge-val-133,knowledge,refuted,refuted,1,1,12.947890917013865,5,36841
+DeepSeek Flash,knowledge-val-134,knowledge,refuted,refuted,1,0,9.796728416986298,4,17520
+DeepSeek Flash,knowledge-val-135,knowledge,refuted,refuted,1,0,8.311238291003974,4,16732
+DeepSeek Flash,knowledge-val-136,knowledge,refuted,refuted,1,0,8.070074416988064,4,19182
+DeepSeek Flash,knowledge-val-137,knowledge,refuted,refuted,1,0,6.740602417004993,4,18015
+DeepSeek Flash,knowledge-val-138,knowledge,refuted,refuted,1,0,6.268369333003648,4,28942
+DeepSeek Flash,knowledge-val-139,knowledge,refuted,refuted,1,0,7.6637350840028375,4,19792
+DeepSeek Flash,knowledge-val-140,knowledge,refuted,refuted,1,0,7.519282624998596,4,50467
+DeepSeek Flash,knowledge-val-141,knowledge,refuted,refuted,1,2,20.422462791990256,6,58227
+DeepSeek Flash,knowledge-val-142,knowledge,refuted,refuted,1,1,15.818823165987851,5,30237
+DeepSeek Flash,knowledge-val-143,knowledge,refuted,refuted,1,1,13.299355666997144,5,36419
+DeepSeek Flash,knowledge-val-144,knowledge,refuted,refuted,1,1,12.773946083005285,5,39294
+DeepSeek Flash,knowledge-val-145,knowledge,refuted,refuted,1,0,6.021847916010302,4,20555
+DeepSeek Flash,knowledge-val-146,knowledge,refuted,refuted,1,0,7.051279167004395,4,29217
+DeepSeek Flash,knowledge-val-147,knowledge,refuted,refuted,1,0,9.18085412500659,4,19257
+DeepSeek Flash,knowledge-val-148,knowledge,refuted,refuted,1,0,6.903565750020789,4,18692
+DeepSeek Flash,knowledge-val-150,knowledge,refuted,refuted,1,0,7.473425667005358,4,20232
+DeepSeek Flash,knowledge-val-151,knowledge,refuted,refuted,0,1,16.926238625019323,4,66895
+DeepSeek Flash,knowledge-val-152,knowledge,refuted,refuted,1,1,13.834705374989426,5,52412
+DeepSeek Flash,knowledge-val-153,knowledge,refuted,entailed,0,1,17.546076083002845,4,72510
+DeepSeek Flash,knowledge-val-154,knowledge,refuted,refuted,1,1,14.594605541991768,5,42783
+DeepSeek Flash,knowledge-val-156,knowledge,refuted,refuted,1,0,7.055814666004153,4,38999
+DeepSeek Flash,knowledge-val-157,knowledge,refuted,entailed,1,0,7.136021874990547,4,19448
+DeepSeek Flash,knowledge-val-158,knowledge,refuted,entailed,1,0,7.856235832994571,4,16618
+DeepSeek Flash,knowledge-val-159,knowledge,refuted,refuted,1,0,8.44486741599394,4,24494
+DeepSeek Flash,knowledge-val-160,knowledge,refuted,refuted,1,0,6.3253985840128735,4,15786
+DeepSeek Flash,knowledge-val-161,knowledge,refuted,refuted,1,1,16.743331416975707,5,79899
+DeepSeek Flash,knowledge-val-162,knowledge,refuted,refuted,0,0,5.295833292009775,3,19339
+DeepSeek Flash,knowledge-val-163,knowledge,refuted,refuted,0,0,7.3590303749952,3,13297
+DeepSeek Flash,knowledge-val-164,knowledge,refuted,refuted,1,1,15.83229575000587,5,36736
+DeepSeek Flash,knowledge-val-165,knowledge,refuted,refuted,0,2,21.681840500008548,5,53194
+DeepSeek Flash,knowledge-val-166,knowledge,refuted,refuted,1,1,10.92116925001028,5,31948
+DeepSeek Flash,knowledge-val-167,knowledge,refuted,refuted,1,0,5.913558416010346,4,26557
+DeepSeek Flash,knowledge-val-168,knowledge,refuted,refuted,1,0,9.783413291996112,4,21270
+DeepSeek Flash,knowledge-val-169,knowledge,refuted,refuted,1,1,10.25116333301412,5,26020
+DeepSeek Flash,knowledge-val-170,knowledge,refuted,refuted,1,1,14.344182667002315,5,39539
+DeepSeek Flash,knowledge-val-171,knowledge,refuted,refuted,1,1,16.732752874988364,5,45405
+DeepSeek Flash,knowledge-val-173,knowledge,refuted,refuted,1,1,11.687291042006109,5,31206
+DeepSeek Flash,knowledge-val-174,knowledge,refuted,refuted,0,0,6.9925031249877065,3,19431
+DeepSeek Flash,knowledge-val-175,knowledge,refuted,refuted,1,1,15.719643458985956,5,43595
+DeepSeek Flash,knowledge-val-176,knowledge,refuted,refuted,1,0,10.214642957987962,4,21056
+DeepSeek Flash,knowledge-val-177,knowledge,refuted,refuted,1,0,6.801171041995985,4,29180
+DeepSeek Flash,knowledge-val-178,knowledge,refuted,refuted,1,1,15.99552012499771,5,40637
+DeepSeek Flash,knowledge-val-179,knowledge,refuted,refuted,1,0,8.345606249989942,4,22827
+DeepSeek Flash,knowledge-val-180,knowledge,refuted,refuted,0,0,8.74046695898869,3,15510
+DeepSeek Flash,knowledge-val-181,knowledge,refuted,entailed,0,0,7.250496124994243,3,17562
+DeepSeek Flash,knowledge-val-182,knowledge,refuted,refuted,0,1,10.715290791005827,4,28279
+DeepSeek Flash,knowledge-val-183,knowledge,refuted,refuted,1,0,6.07297366700368,4,22661
+DeepSeek Flash,knowledge-val-184,knowledge,refuted,refuted,0,0,5.503675625019241,3,16107
+DeepSeek Flash,knowledge-val-185,knowledge,refuted,refuted,0,0,7.152868707984453,3,15383
+DeepSeek Flash,knowledge-val-186,knowledge,refuted,refuted,1,0,5.480063458002405,4,19424
+DeepSeek Flash,knowledge-val-187,knowledge,refuted,entailed,1,0,7.030485791998217,4,20273
+DeepSeek Flash,knowledge-val-188,knowledge,refuted,refuted,1,0,6.951709709013812,4,20758
+DeepSeek Flash,knowledge-val-189,knowledge,refuted,entailed,0,2,19.09578312499798,5,45365
+DeepSeek Flash,knowledge-val-190,knowledge,refuted,refuted,1,1,13.83073924999917,5,44254
+DeepSeek Flash,knowledge-val-191,knowledge,refuted,entailed,0,0,7.672444625000935,3,15825
+DeepSeek Flash,knowledge-val-192,knowledge,refuted,refuted,1,0,6.480920917005278,4,19433
+DeepSeek Flash,knowledge-val-193,knowledge,refuted,refuted,1,2,21.174820666987216,6,80154
+DeepSeek Flash,knowledge-val-194,knowledge,refuted,refuted,1,1,13.474238333001267,5,26419
+DeepSeek Flash,knowledge-val-195,knowledge,refuted,refuted,1,0,6.498178874986479,4,18310
+DeepSeek Flash,knowledge-val-196,knowledge,refuted,refuted,1,1,12.015354417002527,5,28178
+DeepSeek Flash,knowledge-val-197,knowledge,refuted,refuted,1,0,7.0994110830069985,4,17741
+DeepSeek Flash,knowledge-val-198,knowledge,refuted,refuted,1,0,6.669180708006024,4,19089
+DeepSeek Flash,knowledge-val-199,knowledge,refuted,refuted,1,1,12.485266834002687,5,36405

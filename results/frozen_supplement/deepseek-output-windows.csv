@@ -1,0 +1,9 @@
+configuration,phase,n,max_provider_completion_tokens,provider_gt_1024,provider_eq_1024,quality_records,invalid_label_at_window,incomplete_json_at_window,flagged_as_truncated
+Base,submit,700,356,0,0,700,0,0,0
+Base,plain_review,328,346,0,0,328,1,0,0
+Skill,submit,700,364,0,0,700,0,0,0
+Skill,plain_review,377,328,0,0,377,0,0,0
+ReAct,submit,700,523,0,0,700,1,1,0
+ReAct,plain_review,393,382,0,0,393,0,0,0
+ReAct + shared reranker,submit,700,334,0,0,700,0,0,0
+ReAct + shared reranker,plain_review,390,347,0,0,390,0,0,0
