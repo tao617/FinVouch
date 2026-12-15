@@ -88,11 +88,11 @@ Accuracy, macro-F1 and subset accuracies are percentages. IE covers 250 informat
 
 The [inference entry point](reproduce.py) combines the two frozen engines, the merged-evidence control and the supplementary prompt templates. The unified runner supports the nine configurations below. The frozen records above are the reference for the paper. New API responses can vary.
 
-1. Extract `FinVouch-Replication-Data-v1.0.0.zip` into its own directory alongside the repository. The dataset DOI is [10.5281/zenodo.25219844](https://doi.org/10.5281/zenodo.25219844). The SHA-256 of this release ZIP is `d92f3d80e040ad74472f14e6d2e2a9744f4ccd9b2c58fae4b6b4050b32e570d9`.
+1. Extract `FinVouch-Replication-Data.zip` into its own directory alongside the repository. The dataset DOI is [10.5281/zenodo.25219844](https://doi.org/10.5281/zenodo.25219844). The SHA-256 of this release ZIP is `d92f3d80e040ad74472f14e6d2e2a9744f4ccd9b2c58fae4b6b4050b32e570d9`.
 2. Verify the extracted directory and link its `data/` into this repository. Pass the directory that contains `SHA256SUMS.txt`. Omit `--mount` to check files without creating the link.
 
    ```sh
-   python3 scripts/fetch_or_verify_zenodo_data.py ../FinVouch-Replication-Data-v1.0.0 --mount
+   python3 scripts/fetch_or_verify_zenodo_data.py ../FinVouch-Replication-Data --mount
    ```
 
    The [manifest](data_manifest_sha256.json) covers the archive README, checksum list and all data files, including 255 reports, 255 pairs of dense matrices and index metadata, the initial Dense Top-10 lists, the reference tokenizer and the FinDVer benchmark.
