@@ -1,8 +1,7 @@
-"""Recompute the Section 6.1 Full-system retrieval audit with the Python standard library.
+"""Recompute the Section 5.1 Full-system retrieval audit with the Python standard library.
 
-router_audit.jsonl contains one record per acquisition step. Qwen3.8-Flash records
-come from the settled Full executions; DeepSeek Flash records follow the raw_file
-in the Full prediction export. Step, report and claim identify the log entry.
+router_audit.jsonl contains one record per acquisition step for the two Flash
+models. Backbone, claim and step identify the log entry.
 sources_before and sources_after map source IDs to filing block IDs. pinned_sources
 are the protected source IDs recorded by the Router. reranked_top10 is the joint
 reranker's score order before protection. Each search's ranks rows contain the block
@@ -63,6 +62,7 @@ def full_trace_counts():
 def main():
     totals = defaultdict(Counter)
     per_claim = defaultdict(Counter)
+    by_step = Counter()
     seen = set()
     with (HERE / "router_audit.jsonl").open(encoding="utf-8") as stream:
         for line in stream:
@@ -80,6 +80,8 @@ def main():
             rescued = bool(retained_pins.difference(row["reranked_top10"]))
             if changed and not row["reranked_top10"]:
                 raise ValueError(f"Missing reranker order for {model}, {claim}, {step}")
+            if changed and rescued:
+                by_step[model, step] += 1
             totals[model].update(changed=changed, rescued=changed and rescued)
             per_claim[model, claim].update(searches=len(row["searches"]), reads=row["read_count"],
                                          changed=changed)
@@ -91,9 +93,11 @@ def main():
     expected = {"Qwen3.8-Flash": (136, 9, 49, 4, 54, 147, 31),
                 "DeepSeek Flash": (13, 0, 7, 0, 7, 15, 4)}
     observed = {model: tuple(counts[k] for k in fields) for model, counts in totals.items()}
+    if by_step != {("Qwen3.8-Flash", 0): 26, ("Qwen3.8-Flash", 1): 5, ("DeepSeek Flash", 0): 4}:
+        raise ValueError(f"Retention counts by step disagree: {by_step}")
     if observed != expected:
-        raise ValueError(f"Section 6.1 counts disagree: {observed}")
-    print("Backbone | searches | row-only | promoted | both | either | changed rounds | anchor rescues")
+        raise ValueError(f"Section 5.1 counts disagree: {observed}")
+    print("Backbone | searches | row-only | promoted | both | either | changed rounds | updates retaining a cited block outside the top ten")
     for model in expected:
         print(model, *observed[model], sep=" | ")
 

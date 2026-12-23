@@ -90,7 +90,7 @@ def router_summary(path, groups, models):
 
 
 def summarize(groups, reported, models, configs, root):
-    """Compute all panels in manuscript order. Table 6 supplies the displayed token means."""
+    """Compute the auxiliary summaries using token means from results.csv."""
     scores, reviews, efficiency, strata = [], [], [], []
     values = {}
     for model, config in product(models, configs):
@@ -124,12 +124,12 @@ def summarize(groups, reported, models, configs, root):
         ref = reported[model, config, "overall"]
         searches, reads = (sum(int(r[f]) for r in records) for f in ("searches", "reads"))
         require(round(searches/n, 3) == float(ref["searches_per_claim"]) and
-                round(reads/n, 3) == float(ref["reads_per_claim"]), f"Table 6 requests: {key}")
+                round(reads/n, 3) == float(ref["reads_per_claim"]), f"Retrieval request counts: {key}")
         tokens = 1000 * float(ref["backbone_tokens_k_per_claim"])
         requests = searches + reads
         delta = mi - values[model, "Base", "overall"]
         efficiency.append(dict(**key, n=n, I_bits=mi, H_residual_bits=1-mi, delta_I_base_bits=delta,
-                               table6_mean_tokens=int(round(tokens)), bits_per_token=mi/tokens,
+                               mean_backbone_tokens=int(round(tokens)), bits_per_token=mi/tokens,
                                bits_per_100k_tokens=100000*mi/tokens, online_requests=requests,
                                requests_per_100_claims=100*requests/n,
                                delta_I_per_request_per_100_claims=delta*n/(100*requests) if requests else "",
@@ -151,7 +151,7 @@ def summarize(groups, reported, models, configs, root):
             "router_retention.csv": router_summary(root / "router_audit.jsonl", groups, models)}
 
 
-def output_tables(tables, root, export=False):
+def output_tables(tables, root, export=False, verbose=True):
     """Write new summaries on request, otherwise compare against the released CSVs."""
     for name, rows in tables.items():
         path = root / name
@@ -165,4 +165,5 @@ def output_tables(tables, root, export=False):
         with path.open(newline="", encoding="utf-8") as f:
             actual = list(csv.DictReader(f))
         require(actual == formatted, f"Information summary mismatch: {name}")
-        print(f"Verified {name} ({len(rows)} rows)")
+        if verbose:
+            print(f"Verified {name} ({len(rows)} rows)")

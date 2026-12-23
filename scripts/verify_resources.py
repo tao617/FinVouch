@@ -1,4 +1,4 @@
-"""Recompute Table 6 from the archived claim-level scored-attempt resource records."""
+"""Verify the archived resource counts and the retrieval requests in Table 4."""
 import csv
 from collections import Counter
 from itertools import product
@@ -99,7 +99,7 @@ def metadata(row, benchmark):
             check(row[field] == ref[field], f"{row['example_id']}: inconsistent {field}")
 
 
-def compare_table6(reported, key, tokens, calls, searches, reads, correct):
+def compare_resources(reported, key, tokens, calls, searches, reads, correct):
     actual = {
         "llm_calls_per_claim": f"{calls / 700:.2f}",
         "searches_per_claim": f"{searches / 700:.3f}",
@@ -110,7 +110,7 @@ def compare_table6(reported, key, tokens, calls, searches, reads, correct):
     for field, value in actual.items():
         expected = reported[key][field]
         check(float(value) == float(expected),
-              f"Table 6 mismatch for {key}, {field}: records {value}, manuscript {expected}")
+              f"Resource mismatch for {key}, {field}: records {value}, summary {expected}")
 
 
 def verify_qwen(model, filename, expected_totals, ids, benchmark, predictions, reported, merged, traces):
@@ -151,24 +151,21 @@ def verify_qwen(model, filename, expected_totals, ids, benchmark, predictions, r
         totals[config]["correct"] += row["prediction"] == row["gold"]
     if model == QWEN:
         verify_qwen38_full(ids, predictions)
-        # Table 6 and Section 5.1 both count completed responses in the scored attempt.
+        # Use completed responses in the scored attempt.
         retried = records["ReAct", "numeric-val-90"]
         check(number(retried, "backbone_tokens") == 52293 and number(retried, "llm_calls") == 3,
               "Qwen3.8 Standard Search recovered claim differs from its scored attempt")
         check(totals["ReAct"]["backbone_tokens"] + 40974 + 2065 == 33553105,
               "Qwen3.8 Standard Search tokens do not reconcile with the full response ledger")
-        for config in ("ReAct", "Full"):
-            tokens = totals[config]["backbone_tokens"]
-            print(f"Section 5.1 | {model} | {config} | {tokens/1_000_000:.2f}M scored-attempt backbone tokens")
     for config, expected in expected_totals.items():
         total = totals[config]
         quantities = tuple(total[f] for f in QWEN_FIELDS)
-        check(quantities == expected, f"Manuscript resource totals differ for {model}, {config}: {quantities}")
-        compare_table6(reported, (model, config), *quantities, total["correct"])
+        check(quantities == expected, f"Archived resource totals differ for {model}, {config}: {quantities}")
+        compare_resources(reported, (model, config), *quantities, total["correct"])
 
 
-def check_retrieval_triggers():
-    """Reproduce Table 2 using post-initial requests and distinct claim IDs."""
+def check_retrieval_triggers(verbose):
+    """Reproduce Table 4 using post-initial requests and distinct claim IDs."""
     methods = ("ReAct", SHARED, MERGED, "Full")
     expected = {
         QWEN27: ((18, 18), (19, 19), (22, 22), (29, 27)),
@@ -199,16 +196,18 @@ def check_retrieval_triggers():
             requests = sum(group.values())
             triggered = sum(n > 0 for n in group.values())
             check(len(group) == 700 and (requests, triggered) == reference,
-                  f"Table 2 mismatch: {model} {method} ({requests} requests, {triggered} triggering claims)")
+                  f"Table 4 mismatch: {model} {method} ({requests} requests, {triggered} triggering claims)")
+        if not verbose:
+            continue
         full = counts[model, "Full"]
         full_total = sum(full.values())
         for method in methods[:-1]:
             control_total = sum(counts[model, method].values())
             delta = full_total - control_total
-            print(f"Table 2 | {model} | {method} to Full | {control_total} to {full_total} requests | "
+            print(f"Table 4 | {model} | {method} to Full | {control_total} to {full_total} requests | "
                   f"{delta:+d} ({100*delta/control_total:+.1f}%)")
         if model == QWEN27:
-            print(f"Table 2 | {model} Full | {100*full_total/len(full):.1f} requests per 100 claims")
+            print(f"Table 4 | {model} Full | {100*full_total/len(full):.1f} requests per 100 claims")
 
 
 def verify_qwen38_full(ids, predictions):
@@ -224,10 +223,9 @@ def verify_qwen38_full(ids, predictions):
             check(count == number(trial, field), f"Qwen3.8-Flash Full scored {field} differs for {example}")
             totals[field] += count
     check(tuple(totals[k] for k in metrics) == (412, 2833, 2833, 39361534), "Qwen3.8 Full totals differ")
-    print(f"Section 5.2 | {QWEN} Full | {totals['rerank_calls']} scored-attempt reranker dispatches")
 
 
-def resources():
+def resources(verbose=True):
     subsets = {"ie": 250, "numeric": 250, "knowledge": 200}
     ids = {f"{subset}-val-{i}" for subset, size in subsets.items() for i in range(size)}
     benchmark = index_file("benchmark_claims.csv", ("example_id",), {(i,) for i in ids},
@@ -235,7 +233,7 @@ def resources():
     for (i,), row in benchmark.items():
         check(i.split("-")[0] == row["subset"] and row["gold"] in {"entailed", "refuted"},
               f"Invalid benchmark record for {i}")
-    reported = index_file("table6_reported.csv", ("backbone", "configuration"), set(product(BACKBONES, CONFIGURATIONS)))
+    reported = index_file("resource_summary.csv", ("backbone", "configuration"), set(product(BACKBONES, CONFIGURATIONS)))
     predictions = index_file("claim_predictions.csv", ("backbone", "configuration", "example_id"),
                              set(product(BACKBONES, CONFIGURATIONS, ids)))
 
@@ -292,7 +290,7 @@ def resources():
         check(tuple(physical_sum[f] for f in FIELDS) == expected, f"Original ledger totals disagree for {c}")
         tokens = physical_sum["prompt_tokens"] + physical_sum["completion_tokens"]
         correct = sum(predictions[DS, c, i]["prediction"] == benchmark[i,]["gold"] for i in ids)
-        compare_table6(reported, (DS, c), tokens, physical_sum["llm_calls"],
+        compare_resources(reported, (DS, c), tokens, physical_sum["llm_calls"],
                        acquisition[c]["search"], acquisition[c]["read"], correct)
 
     qtrace_configs = {"Full", "w/o Router", "w/o Verifier"}
@@ -300,13 +298,14 @@ def resources():
     qtraces = index_file("qwen_review_traces.csv", ("backbone", "configuration", "example_id"), qtrace_keys)
     verify_qwen(QWEN, "qwen38_resource_counts.csv", QWEN_TOTALS, ids, benchmark, predictions, reported, merged, qtraces)
     verify_qwen(QWEN27, "qwen35_resource_counts.csv", QWEN27_TOTALS, ids, benchmark, predictions, reported, merged, qtraces)
-    print("Table 6 | backbone | configuration | LLM calls/claim | searches/claim | reads/claim | "
-          "backbone tokens (k)/claim | accuracy (%)")
-    for (model, config), row in reported.items():
-        print(" | ".join((model, config, row["llm_calls_per_claim"], row["searches_per_claim"],
-                          row["reads_per_claim"], row["backbone_tokens_k_per_claim"], row["accuracy_pct"])))
-    print("Verified all 27 Table 6 rows against resource records, scored verdicts and manuscript rounding.")
-    check_retrieval_triggers()
+    if verbose:
+        print("Resources | backbone | configuration | LLM calls/claim | searches/claim | reads/claim | "
+              "backbone tokens (k)/claim | accuracy (%)")
+        for (model, config), row in reported.items():
+            print(" | ".join((model, config, row["llm_calls_per_claim"], row["searches_per_claim"],
+                              row["reads_per_claim"], row["backbone_tokens_k_per_claim"], row["accuracy_pct"])))
+        print("Verified 27 resource summaries against the scored claims.")
+    check_retrieval_triggers(verbose)
 
 
 if __name__ == "__main__":

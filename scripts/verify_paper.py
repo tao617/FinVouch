@@ -15,6 +15,7 @@ sys.dont_write_bytecode = True
 if sys.flags.isolated:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import coverage_and_pairs
 import verify_resources
 import verify_router
 import verdict_information
@@ -100,8 +101,8 @@ def check_results(groups):
             check(src == "backbone_tokens" or all(values), f"Missing {src} in {model}, {config}")
             total = sum(int(v) for v in values if v)
             divisor = 700000 if src == "backbone_tokens" else 700
-            check(round(total/divisor, precision) == float(overall[dst]), f"Table 6: {model}, {config}, {src}")
-    # Table 6 and Section 5.1 both count completed backbone responses in the scored attempt.
+            check(round(total/divisor, precision) == float(overall[dst]), f"Resources: {model}, {config}, {src}")
+    # Check completed backbone responses for the scored attempt.
     for config, expected_calls, expected_tokens in (("ReAct", 2879, 33510066), ("Full", 2833, 39361534)):
         group = groups["Qwen3.8-Flash", config]
         check(all(r["llm_calls"] == r["llm_calls_with_token_usage"] for r in group.values()),
@@ -109,30 +110,30 @@ def check_results(groups):
         calls = sum(int(r["llm_calls"]) for r in group.values())
         tokens = sum(int(r["backbone_tokens"]) for r in group.values())
         check((calls, tokens) == (expected_calls, expected_tokens), f"Qwen3.8-Flash resource totals: {config}")
-        print(f"Qwen3.8-Flash | {config} | {calls/len(group):.2f} calls per claim | "
-              f"{tokens/1e6:.2f}M scored-attempt backbone tokens")
     recovered = groups["Qwen3.8-Flash", "ReAct"]["numeric-val-90"]
     check((int(recovered["llm_calls"]), int(recovered["backbone_tokens"])) == (3, 52293),
           "Qwen3.8-Flash Standard Search numeric-val-90 scored-attempt calls and tokens")
     return reported
 
 
-def check_paired(groups):
-    paired = by_key(rows("paired_comparisons.csv"), "backbone", "control")
+def check_paired(pairs):
+    """Check both the full contrast table and the original subset of 16 contrasts."""
+    legacy = by_key(rows("paired_comparisons.csv"), "backbone", "control")
     expected = set(product(MODELS, ("Base", "w/o Router", *CONTROLS)))
     expected.add(("Qwen3.5-27B", "Skill"))
-    check(set(paired) == expected, "Incomplete paired comparisons")
-    print("Full vs. control | backbone | control | wins | losses | exact two-sided McNemar p")
-    for (model, control), ref in paired.items():
-        full, other = groups[model, "Full"], groups[model, control]
-        counts = Counter((r["prediction"] == r["gold"], other[i]["prediction"] == r["gold"]) for i, r in full.items())
-        a, b = counts[True, False], counts[False, True]
-        check(int(ref["n"]) == 700 and (counts[True, True], a, b, counts[False, False]) ==
-              tuple(int(ref[k]) for k in ("both_correct", "full_only_correct", "control_only_correct", "both_incorrect")),
-              f"Discordant counts: {model}, {control}")
-        p = min(1.0, 2 * sum(math.comb(a+b, k) for k in range(min(a,b)+1)) / 2**(a+b))
-        check(math.isclose(p, float(ref["p_value"]), rel_tol=1e-14), f"McNemar p-value: {model}, {control}")
-        print("Paired", model, control, a, b, f"{p:.12g}", sep=" | ")
+    check(set(legacy) == expected, "Incomplete paired comparison subset")
+    expected.update((model, "w/o Verifier") for model in MODELS)
+    check(set(by_key(pairs, "backbone", "control")) == expected, "Incomplete paired comparisons")
+    print("Full vs. control | backbone | control | wins | losses | exact McNemar p | Holm p (ReAct)")
+    for pair in pairs:
+        model, control = pair["backbone"], pair["control"]
+        if (model, control) in legacy:
+            ref = legacy[model, control]
+            check(all(str(pair[k]) == value for k, value in ref.items()),
+                  f"Inconsistent contrast: {model}, {control}")
+        holm = pair["holm_react9"]
+        print("Paired", model, control, pair["full_only_correct"], pair["control_only_correct"],
+              f"{pair['p_value']:.6g}", f"{holm:.6g}" if holm != "" else "-", sep=" | ")
 
 
 def check_retrieval(groups):
@@ -157,7 +158,7 @@ def check_retrieval(groups):
         for config, expected in zip((*CONTROLS, "Full"), reference[model]):
             group = groups[model, config]
             denominator = len(group)
-            check(denominator == 700, f"Table 2 denominator: {model}, {config}")
+            check(denominator == 700, f"Table 4 denominator: {model}, {config}")
             searches = sum(int(r["searches"]) for r in group.values())
             reads = sum(int(r["reads"]) for r in group.values())
             requested = [r for r in group.values() if int(r["searches"]) + int(r["reads"]) > 0]
@@ -179,7 +180,7 @@ def check_retrieval(groups):
                     paired[fixed[claim]["prediction"] == row["gold"], row["prediction"] == row["gold"]] += 1
             both, wins, losses = paired[True, True], paired[False, True], paired[True, False]
             actual = (sum(paired.values()), both + losses, both + wins, wins, losses)
-            check(actual == expected, f"Table 3 paired stratum: {model}, changed={changed}")
+            check(actual == expected, f"Table 5 paired stratum: {model}, changed={changed}")
 
     # Physical reranker dispatches in Standard, Shared, Merged and Full order.
     # Qwen3.8 Merged has batch-level counts in merged_reranker_batches.csv.
@@ -242,7 +243,7 @@ def check_review_stages(groups):
 
 
 def check_reviews(groups):
-    # Reference counts are (reviews, corrections, regressions) in Section 4.4.
+    # Reference counts are (reviews, corrections, regressions) in Section 4.5.
     reference = {(MODELS[0], "Full"): (192, 1, 3), (MODELS[0], "w/o Verifier"): (169, 0, 3),
                  (MODELS[1], "Full"): (188, 5, 4), (MODELS[1], "w/o Verifier"): (177, 7, 2),
                  (MODELS[2], "Full"): (380, 17, 6),
@@ -291,7 +292,7 @@ def check_cases(groups):
     check(set(cases) == wanted and len(wanted) == 57, "Numerical case coverage")
 
 
-def check_answer_records(groups):
+def check_answer_records(groups, case_records):
     remaining = {(model, config, claim): r["prediction"]
                  for (model, config), group in groups.items() for claim, r in group.items()}
     counts = Counter()
@@ -301,6 +302,12 @@ def check_answer_records(groups):
             key = row["backbone"], row["configuration"], row["example_id"]
             check(key in remaining and remaining.pop(key) == row["scored_label"], f"Output key or label: {key}")
             answer = row["response"]
+            model, config, claim = key
+            if model == MODELS[2] and config == "Full" and (claim, config) in case_records:
+                case = case_records[claim, config]
+                check(case["explanation"] == answer["reason"] and
+                      [r["source_id"] for r in case["citations"]] == answer["evidence_ids"],
+                      f"Full answer for {claim}")
             status = row["status"]
             if status == "structured_answer":
                 check(isinstance(answer, dict) and bool(answer), f"Missing structured response: {key}")
@@ -328,9 +335,9 @@ def check_additional_evidence(groups):
     check(cases_by_group == {
         "Metric definition, scope, period or textual nuance": 17,
         "Rounding conventions or numerical tolerance": 15,
-        "Alternative accounting interpretations (Section 6.1)": 8,
+        "Alternative accounting interpretations": 8,
         "Missing disclosure": 1, "Explanation–verdict mismatch": 1, "Unresolved": 3,
-    }, "Section 6.1 error-group counts")
+    }, "Section 5.2 error-group counts")
     batches = by_key(rows("merged_reranker_batches.csv"), "backbone", "batch")
     check(len(batches) == 18 and all(k[0] == "Qwen3.8-Flash" for k in batches), "Merged reranker batches")
     check(sum(int(r["claims"]) for r in batches.values()) == 700, "Merged reranker panel")
@@ -341,7 +348,7 @@ def check_additional_evidence(groups):
         shared = [i for i in full if int(merged[i]["searches"]) and int(full[i]["searches"]) + int(full[i]["reads"])]
         counts = (len(shared), sum(full[i]["prediction"] == full[i]["gold"] for i in shared),
                   sum(merged[i]["prediction"] == merged[i]["gold"] for i in shared))
-        check(counts == expected, f"Section 6.1 co-triggered subset: {model}")
+        check(counts == expected, f"Shared retrieval subset: {model}")
     windows = by_key(rows("deepseek-output-windows.csv"), "configuration", "phase")
     for phase, n, limit in (("submit", 700, 334), ("plain_review", 390, 347)):
         row = windows[CONTROLS[1], phase]
@@ -350,15 +357,29 @@ def check_additional_evidence(groups):
               and row["provider_gt_1024"] == row["provider_eq_1024"] == "0",
               f"DeepSeek Flash Shared Reranker output window: {phase}")
     cases = {r["example_id"]: r for r in json.loads((DATA / "case_evidence.json").read_bytes())}
-    check(set(cases) == {"ie-val-184", "numeric-val-128"}, "Missing worked case")
+    check({k: r["table"] for k, r in cases.items()} == {"ie-val-184": 7, "numeric-val-128": 8},
+          "Worked cases in Tables 7 and 8")
+    refs = by_key(rows("reference_blocks.csv"), "example_id")
+    for claim, case in cases.items():
+        ref = refs[claim,]
+        check(case["report"] == ref["report"] and case["gold"] == groups[MODELS[2], "Full"][claim]["gold"]
+              and case["reference_blocks"] == json.loads(ref["relevant_context"])
+              and case["initial_blocks"] == json.loads(ref["paragraph_ids"]), f"Case sources: {claim}")
+    records = by_key(json.loads((DATA / "case_records.json").read_bytes()), "example_id", "configuration")
+    check(set(records) == set(product(cases, (*CONTROLS, "Full"))), "Case record coverage")
+    for (claim, config), row in records.items():
+        scored = groups[MODELS[2], config][claim]
+        check(row["table"] == cases[claim]["table"] and row["backbone"] == MODELS[2]
+              and row["searches"] == int(scored["searches"]) and row["prediction"] == scored["prediction"],
+              f"Case verdict or search count: {claim}, {config}")
     blocks = {x["id"]: x["context"] for x in cases["ie-val-184"]["blocks"]}
-    check(all(x in blocks[323] for x in ("219.4", "3.3", "216.1")) and all("780" in blocks[i] for i in (133, 321)) and all(x in blocks[135] for x in ("219.4", "3.3", "216.1")), "Table 4 filing amounts")
-    check(Decimal("219.4") - Decimal("3.3") == Decimal("216.1"), "Table 4 net amount")
+    check(all(x in blocks[323] for x in ("219.4", "3.3", "216.1")) and all("780" in blocks[i] for i in (133, 321)) and all(x in blocks[135] for x in ("219.4", "3.3", "216.1")), "Table 7 filing amounts")
+    check(Decimal("219.4") - Decimal("3.3") == Decimal("216.1"), "Table 7 net amount")
     blocks = {x["id"]: x["context"] for x in cases["numeric-val-128"]["blocks"]}
     withdrawals = (94489075, 79652874, 50312460)
-    check(all(f"{x:,}" in blocks[5] for x in withdrawals) and sum(withdrawals) == 224454409, "Table 5 withdrawals")
-    check(all(x in blocks[67] for x in ("634,257", "237,537,270", "72,731,536")), "Table 5 comparison")
-    # DeepSeek Flash verdicts on the two worked claims in Tables 4 and 5.
+    check(all(f"{x:,}" in blocks[5] for x in withdrawals) and sum(withdrawals) == 224454409, "Table 8 withdrawals")
+    check(all(x in blocks[67] for x in ("634,257", "237,537,270", "72,731,536")), "Table 8 comparison")
+    # DeepSeek Flash verdicts on the two worked claims in Tables 7 and 8.
     for claim, entailed in (("ie-val-184", {"ReAct", CONTROLS[2], "w/o Verifier", "Full"}),
                             ("numeric-val-128", {CONTROLS[1], "w/o Router", "Full"})):
         for config in CONFIGS:
@@ -367,43 +388,54 @@ def check_additional_evidence(groups):
             check(row["gold"] == "entailed" and row["prediction"] == expected, f"Case verdict: {claim}, {config}")
     for model in MODELS:
         check(all(r["prediction"] in LABELS for r in groups[model, "Full"].values()), f"Invalid Full verdict: {model}")
+    return records
 
 
 def main():
     groups = load_claims()
     reported = check_results(groups)
-    check_paired(groups)
+    pairs = coverage_and_pairs.verify(groups)
+    check_paired(pairs)
     check_retrieval(groups)
     check_reviews(groups)
     check_first_analysis(groups)
     check_review_stages(groups)
     check_cases(groups)
-    check_answer_records(groups)
-    check_additional_evidence(groups)
+    case_records = check_additional_evidence(groups)
+    check_answer_records(groups, case_records)
     verify_router.main()
     tables = verdict_information.summarize(groups, reported, MODELS, CONFIGS, DATA)
-    verdict_information.output_tables(tables, DATA)
-    verify_resources.resources()
+    verdict_information.output_tables(tables, DATA, verbose=False)
+    verify_resources.resources(verbose=False)
 
-    print("Review | backbone | configuration | I before (bits) | I after (bits) | change (bits)")
+    print("Evidence retention | backbone | updates retaining cited blocks outside the top ten "
+          "| protected sources retained | mean block retention")
+    for row in tables["router_retention.csv"]:
+        if row["rounds_included"] == "changed":
+            print(f"Retention | {row['backbone']} | {row['rescue_rounds']}/{row['rounds']} | "
+                  f"{row['retained_pins']}/{row['pinned_sources']} | {row['mean_retention']:.1%}")
+
+    print("Review | backbone | configuration | reviewed | corrections | regressions")
     for row in tables["review_information.csv"]:
-        print(f"Review | {row['backbone']} | {row['configuration']} | {row['I_pre_bits']:.6f} | "
-              f"{row['I_final_bits']:.6f} | {row['delta_I_rev_bits']:+.6f}")
+        if row["configuration"] in ("Full", "w/o Verifier"):
+            print("Review", row["backbone"], row["configuration"], row["reviewed"],
+                  row["corrections"], row["regressions"], sep=" | ")
 
-    print("Backbone | configuration | subset | correct | accuracy | macro-F1 | H(Y|prediction) | I(Y;prediction)")
-    for row in tables["verdict_information.csv"]:
-        model, config, subset = row["backbone"], row["configuration"], row["subset"]
-        result = reported[model, config, subset]
-        print(f"{model} | {config} | {subset} | {result['correct']}/{result['n']} | "
-              f"{float(result['accuracy']):.2f}% | {float(result['f1']):.2f}% | "
-              f"{row['H_residual_bits']:.6f} | {row['I_bits']:.6f}")
+    print("Backbone | configuration | correct | accuracy | macro-F1 | IE acc. | NUM acc. | KNOW acc.")
+    for model, config in product(MODELS, CONFIGS):
+        overall = reported[model, config, "overall"]
+        scores = [f"{float(reported[model, config, subset]['accuracy']):.2f}%"
+                  for subset in ("ie", "numeric", "knowledge")]
+        print(model, config, f"{overall['correct']}/{overall['n']}", f"{float(overall['accuracy']):.2f}%",
+              f"{float(overall['f1']):.2f}%", *scores, sep=" | ")
     for model in MODELS:
         full = reported[model, "Full", "overall"]
         numeric = reported[model, "Full", "numeric"]
         print(f"{model} Full = {full['correct']}/700 ({float(full['accuracy']):.2f}%), "
               f"NUM = {numeric['correct']}/250 ({float(numeric['accuracy']):.2f}%)")
-    print("PASS | Verified 18,900 verdicts, 108 classification rows, 27 resource rows, "
-          "16 paired tests, 9,100 review records, 165 routing rounds and 57 numerical cases.")
+    print("PASS | Verified 18,900 verdicts, 108 classification rows, 27 resource summaries, "
+          f"{len(pairs)} archived paired tests, two additional Skill comparisons, "
+          "9,100 review records, 165 routing rounds, reference coverage and 57 numerical cases.")
 
 
 if __name__ == "__main__":

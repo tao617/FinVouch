@@ -1,9 +1,27 @@
 [
   {
-    "table": 4,
+    "table": 7,
     "example_id": "ie-val-184",
+    "statement": "On December 31, 2023, the company had a term loan with an outstanding amount of $219.4 million, which included accumulated discounts and unamortized deferred financing fees of $3.3 million, resulting in a net amount outstanding of $216.1 million, and was secured by assets with a book value of approximately $780 million.",
+    "gold": "entailed",
     "report": "HY-2024-02-27_10-K.json",
     "url": "https://www.sec.gov/Archives/edgar/data/1173514/000117351424000014/hy-20231231.htm",
+    "reference_blocks": [
+      323,
+      321
+    ],
+    "initial_blocks": [
+      125,
+      129,
+      135,
+      136,
+      137,
+      310,
+      312,
+      323,
+      324,
+      325
+    ],
     "blocks": [
       {
         "id": 133,
@@ -28,10 +46,27 @@
     ]
   },
   {
-    "table": 5,
+    "table": 8,
     "example_id": "numeric-val-128",
+    "statement": "The net cash balance in the trust account decreased by $224,454,409 due to the series of stockholder redemptions from February 2023 to February 2024.",
+    "gold": "entailed",
     "report": "IRRX-2024-04-17_10-K.json",
     "url": "https://www.sec.gov/Archives/edgar/data/1854795/000119312524098048/d786794d10k.htm",
+    "reference_blocks": [
+      5
+    ],
+    "initial_blocks": [
+      5,
+      10,
+      65,
+      66,
+      67,
+      100,
+      101,
+      102,
+      103,
+      108
+    ],
     "blocks": [
       {
         "id": 5,

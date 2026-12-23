@@ -1,101 +1,70 @@
 # FinVouch
 
-**Conditional Uncertainty Reduction for Long-Filing Financial Claim Verification via Structure-Aware Routing and Source-Bound Reasoning**
+**Evidence Retention and Source-Bound Reasoning for Financial Claim Verification**
 
-Zhen Bi, Xin Tao, Benyao Chen, XueShu Chen, Qing Shen, Jungang Lou, and Kang Zhao  
-Submitted to *Entropy* · [Citation and ORCIDs](CITATION.cff)
+Zhen Bi, Xin Tao, Benyao Chen, Xueshu Chen, Qing Shen, Jungang Lou and Kang Zhao
 
-FinVouch verifies claims against long financial filings. It starts from ten filing blocks per claim. The Full system uses structure-aware routing to update the visible evidence and a source-bound verifier to check the preliminary decision before conditional review.
+[Reproduce the results](#reproduce-the-results) · [All 27 configurations](docs/results.md) · [Replication data](https://doi.org/10.5281/zenodo.25219844) · [Citation](CITATION.cff)
 
-## Recompute the paper offline
+FinVouch checks claims against long financial filings. The Verifier links numerical inputs to specific passages and table cells. When a new search changes the ranking, the Router keeps cited sources in a ten-block evidence window.
 
-Run this command from the repository root with Python 3.12. The check uses only the standard library and the [frozen supplement](results/frozen_supplement/). It took under three seconds in the release check, with no installed packages, API keys, network access, filings or vectors.
+![FinVouch keeps the loan balance in Block 135 while retrieving the collateral disclosure. Two further updates show how protected blocks outside the top ten stay visible.](docs/finvouch-workflow.png)
+
+In the [term-loan example](results/frozen_supplement/case_evidence.json), the initial window contains the debt schedule but lacks the collateral value. After one search, the verifier can check both amounts against the filing.
+
+## Main results
+
+Each model was evaluated on the same 700 claims from [FinDVer](https://github.com/yilunzhao/FinDVer) `testmini`. The gain in overall accuracy is relative to the fixed-evidence Base Agent, in percentage points.
+
+| Model | Correct | Accuracy | Gain | Macro-F1 | Numerical accuracy |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Qwen3.5-27B | 541/700 | 77.29% | +3.29 | 76.70% | 77.20% |
+| Qwen3.8-Flash | 579/700 | 82.71% | +5.43 | 82.50% | 79.20% |
+| DeepSeek Flash | 580/700 | 82.86% | +4.29 | 82.73% | 82.00% |
+
+**Evidence retention.** In 31 of 147 evidence-changing updates on Qwen3.8-Flash and 4 of 15 on DeepSeek Flash, the Router kept at least one cited block that fell outside the reranker's top ten. The [retrieval traces](results/frozen_supplement/router_audit.jsonl) record the ranking and the window before and after each update.
+
+## Reproduce the results
+
+From the repository root, run the offline checks with Python 3.12 and the standard library. The [archived records](results/frozen_supplement/) are included in the repository. No API key or data download is needed.
 
 ```sh
 python3 scripts/verify_paper.py
 ```
 
-The verifier checks 18,900 scored predictions. Each backbone and configuration covers the same 700 distinct FinDVer testmini claims. It prints the four panels for each of the 27 runs and exits with an error if a check fails. For DeepSeek Flash Full it checks **580/700 (82.86%)** overall and **205/250 (82.00%)** on NUM.
-
-To replay one configuration or inspect the routing and resource checks separately, run
+For a single configuration, replay the saved predictions. The other commands check coverage, routing and resource counts separately.
 
 ```sh
 python3 reproduce.py replay full --backbone "DeepSeek Flash"
+python3 scripts/coverage_and_pairs.py
 python3 scripts/verify_router.py
 python3 scripts/verify_resources.py
 ```
 
-### What the verifier checks
-
-| Paper result | Frozen records and calculation |
+| Result | Supporting records |
 | --- | --- |
-| Classification and uncertainty | [Claim predictions](results/frozen_supplement/claim_predictions.csv) give the gold and final verdicts. The script computes accuracy, macro-F1, empirical mutual information and residual conditional entropy from 108 confusion matrices. Invalid verdicts count as errors and enter the binary matrix opposite the gold label. |
-| Paired comparisons | The script joins Full and control verdicts by claim, checks all four correctness counts and computes the [16 exact two-sided McNemar tests](results/frozen_supplement/paired_comparisons.csv) from the binomial tails. |
-| Conditional review | [9,100 paired verdicts](results/frozen_supplement/review_verdicts.csv) cover 13 configurations. The change in mutual information is the final value minus the preliminary value over the same 700 claims, including unchanged verdicts. |
-| Retrieval and routing | [Retrieval rounds](results/frozen_supplement/router_audit.jsonl) support replay of rank fusion and protected sources on Qwen3.8-Flash and DeepSeek Flash. [Evidence strata](results/frozen_supplement/evidence_information.csv) group claims by whether Full changed visible evidence on each backbone. |
-| Resource use | [Table 6](results/frozen_supplement/table6_reported.csv) divides the completed calls, tokens, searches and reads from the scored attempts by 700. [Information efficiency](results/frozen_supplement/information_efficiency.csv) uses the displayed token means and exact retrieval request counts. |
-| Worked examples | The verifier checks [filing excerpts](results/frozen_supplement/case_evidence.json), nine DeepSeek Flash verdicts for each worked example and the [57 numerical cases](results/frozen_supplement/numerical_cases.csv). |
+| Accuracy and macro-F1 | [Claim predictions](results/frozen_supplement/claim_predictions.csv) and [overall and subset scores](results/frozen_supplement/results.csv) |
+| Paired tests | [Exact McNemar comparisons](results/frozen_supplement/paired_extended.csv), including Holm adjustments for the nine ReAct comparisons |
+| Evidence coverage | [Reference blocks](results/frozen_supplement/reference_blocks.csv), [changes by claim](results/frozen_supplement/coverage_by_claim.csv) and [coverage totals](results/frozen_supplement/coverage.csv) |
+| Source retention | [Router audit](results/frozen_supplement/router_audit.jsonl) and [retention statistics](results/frozen_supplement/router_retention.csv) |
+| Conditional review | [Preliminary and final verdicts](results/frozen_supplement/review_verdicts.csv) |
+| Worked examples | [Filing excerpts](results/frozen_supplement/case_evidence.json), [case records](results/frozen_supplement/case_records.json) and [numerical cases](results/frozen_supplement/numerical_cases.csv) |
+| Resource use | [Calls, tokens, searches and reads](results/frozen_supplement/resource_summary.csv) |
 
-The [answer archive](results/frozen_supplement/final-outputs.jsonl.gz) joins to the predictions by `backbone`, `configuration` and `example_id`. All 18,900 rows have a scored verdict. Of these, 14,688 have a retained text or structured answer. The other rows record the response status. Standard JSON Unicode escapes preserve the original wording of financial terms. The [prompt templates](results/frozen_supplement/prompt-templates.json) include the calculator contracts.
+The [response archive](results/frozen_supplement/final-outputs.jsonl.gz) joins to the predictions on `backbone`, `configuration` and `example_id`. All 18,900 records have a scored verdict. Of these, 14,688 contain a saved text or structured answer. The remaining records give the response status. The [prompt templates](results/frozen_supplement/prompt-templates.json) include the calculator contracts.
 
-## Frozen results
+## Run new inference
 
-Accuracy, macro-F1 and subset accuracies are percentages. IE covers 250 information-extraction claims, NUM covers 250 numerical claims and KNOW covers 200 knowledge-intensive claims. The final two columns give overall residual conditional entropy and empirical mutual information in bits. The [classification results](results/frozen_supplement/results.csv) and [information measures](results/frozen_supplement/verdict_information.csv) include the subset scores at full reporting precision.
+The [inference runner](reproduce.py) supports all nine configurations. It uses the [Zenodo archive](https://doi.org/10.5281/zenodo.25219844) for the benchmark, 255 filings, frozen indexes, initial Dense Top-10 lists and reference tokenizer.
 
-### Qwen3.5-27B
-
-| Configuration | Correct | Accuracy | Macro-F1 | IE | NUM | KNOW | H(Y ∣ Ŷ) | I(Y; Ŷ) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Direct | 477/700 | 68.14 | 67.79 | 70.00 | 63.60 | 71.50 | 0.897789 | 0.102211 |
-| Base | 518/700 | 74.00 | 73.32 | 75.60 | 72.40 | 74.00 | 0.800406 | 0.199594 |
-| Skill | 524/700 | 74.86 | 74.17 | 76.80 | 72.00 | 76.00 | 0.783131 | 0.216869 |
-| ReAct | 538/700 | 76.86 | 76.33 | 77.20 | 76.00 | 77.50 | 0.749767 | 0.250233 |
-| ReAct + shared reranker | 535/700 | 76.43 | 75.89 | 77.20 | 75.60 | 76.50 | 0.757921 | 0.242079 |
-| ReAct + Merged Reranker | 535/700 | 76.43 | 75.84 | 77.20 | 76.00 | 76.00 | 0.755086 | 0.244914 |
-| w/o Router | 526/700 | 75.14 | 74.34 | 75.60 | 76.00 | 73.50 | 0.770164 | 0.229836 |
-| w/o Verifier | 536/700 | 76.57 | 76.10 | 77.60 | 75.20 | 77.00 | 0.759578 | 0.240422 |
-| Full | 541/700 | 77.29 | 76.70 | 78.40 | 77.20 | 76.00 | 0.735095 | 0.264905 |
-
-### Qwen3.8-Flash
-
-| Configuration | Correct | Accuracy | Macro-F1 | IE | NUM | KNOW | H(Y ∣ Ŷ) | I(Y; Ŷ) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Direct | 515/700 | 73.57 | 73.47 | 80.00 | 62.40 | 79.50 | 0.829962 | 0.170038 |
-| Base | 541/700 | 77.29 | 76.61 | 76.40 | 81.20 | 73.50 | 0.727700 | 0.272300 |
-| Skill | 557/700 | 79.57 | 79.15 | 80.80 | 81.20 | 76.00 | 0.692942 | 0.307058 |
-| ReAct | 570/700 | 81.43 | 81.12 | 82.00 | 82.80 | 79.00 | 0.655265 | 0.344735 |
-| ReAct + shared reranker | 558/700 | 79.71 | 79.27 | 79.20 | 80.80 | 79.00 | 0.686554 | 0.313446 |
-| ReAct + Merged Reranker | 557/700 | 79.57 | 79.20 | 81.20 | 80.00 | 77.00 | 0.698192 | 0.301808 |
-| w/o Router | 540/700 | 77.14 | 76.56 | 78.00 | 80.00 | 72.50 | 0.739079 | 0.260921 |
-| w/o Verifier | 570/700 | 81.43 | 81.10 | 86.40 | 79.60 | 77.50 | 0.653220 | 0.346780 |
-| Full | 579/700 | 82.71 | 82.50 | 87.20 | 79.20 | 81.50 | 0.634200 | 0.365800 |
-
-### DeepSeek Flash
-
-| Configuration | Correct | Accuracy | Macro-F1 | IE | NUM | KNOW | H(Y ∣ Ŷ) | I(Y; Ŷ) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Direct | 528/700 | 75.43 | 75.43 | 84.80 | 60.80 | 82.00 | 0.804283 | 0.195717 |
-| Base | 550/700 | 78.57 | 78.38 | 82.80 | 73.60 | 79.50 | 0.736244 | 0.263756 |
-| Skill | 559/700 | 79.86 | 79.57 | 82.00 | 79.60 | 77.50 | 0.699230 | 0.300770 |
-| ReAct | 569/700 | 81.29 | 81.14 | 85.60 | 77.60 | 80.50 | 0.680295 | 0.319705 |
-| ReAct + shared reranker | 569/700 | 81.29 | 81.13 | 84.00 | 77.20 | 83.00 | 0.679200 | 0.320800 |
-| ReAct + Merged Reranker | 565/700 | 80.71 | 80.57 | 85.60 | 78.00 | 78.00 | 0.693175 | 0.306825 |
-| w/o Router | 565/700 | 80.71 | 80.51 | 82.40 | 80.40 | 79.00 | 0.687598 | 0.312402 |
-| w/o Verifier | 572/700 | 81.71 | 81.60 | 85.60 | 77.60 | 82.00 | 0.673054 | 0.326946 |
-| Full | 580/700 | 82.86 | 82.73 | 84.80 | 82.00 | 81.50 | 0.643506 | 0.356494 |
-
-## Run new inference with the Zenodo data
-
-The [inference entry point](reproduce.py) combines the two frozen engines, the merged-evidence control and the supplementary prompt templates. The unified runner supports the nine configurations below. The frozen records above are the reference for the paper. New API responses can vary.
-
-1. Extract `FinVouch-Replication-Data.zip` into its own directory alongside the repository. The dataset DOI is [10.5281/zenodo.25219844](https://doi.org/10.5281/zenodo.25219844). The SHA-256 of this release ZIP is `1b3529cc9680659495eab9a7adf9a7dcb7845b90f500da39d2d4259aef1a7dc4`.
+1. Extract `FinVouch-Replication-Data.zip` into its own directory alongside the repository. The ZIP file has SHA-256 digest `1b3529cc9680659495eab9a7adf9a7dcb7845b90f500da39d2d4259aef1a7dc4`.
 2. Verify the extracted directory and link its `data/` into this repository. Pass the directory that contains `SHA256SUMS.txt`. Omit `--mount` to check files without creating the link.
 
    ```sh
    python3 scripts/fetch_or_verify_zenodo_data.py ../FinVouch-Replication-Data --mount
    ```
 
-   The [manifest](data_manifest_sha256.json) covers the archive README, checksum list and all data files, including 255 reports, 255 pairs of dense matrices and index metadata, the initial Dense Top-10 lists, the reference tokenizer and the FinDVer benchmark.
+   The [manifest](data_manifest_sha256.json) covers every file in the archive.
 3. Install the online dependencies in a Python 3.12 environment and create a private configuration.
 
    ```sh
@@ -127,6 +96,10 @@ The runner scores the new predictions after inference and writes `verdicts.csv` 
 | `no-router` | w/o Router | Source-bound verification with fixed evidence |
 | `no-verifier` | w/o Verifier | Structure-aware routing without the source-bound verifier |
 | `full` | Full | Structure-aware routing and source-bound verification |
+
+## Citation
+
+The [citation file](CITATION.cff) lists the authors, ORCIDs and software title. Please cite the [replication data](https://doi.org/10.5281/zenodo.25219844) separately when using the archive.
 
 ## License
 

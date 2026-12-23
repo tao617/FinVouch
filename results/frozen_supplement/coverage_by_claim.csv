@@ -1,0 +1,139 @@
+model,example_id,n_ref,hits_first,hits_last,gained,lost,all_first,all_last
+DeepSeek Flash,ie-val-136,2,0,1,1,0,0,0
+DeepSeek Flash,ie-val-178,4,3,2,1,2,0,0
+DeepSeek Flash,ie-val-184,2,1,2,1,0,0,1
+DeepSeek Flash,ie-val-195,4,1,2,1,0,0,0
+DeepSeek Flash,ie-val-197,4,0,3,3,0,0,0
+DeepSeek Flash,ie-val-200,4,1,2,2,1,0,0
+DeepSeek Flash,ie-val-238,2,1,2,1,0,0,1
+DeepSeek Flash,ie-val-30,2,1,2,1,0,0,1
+DeepSeek Flash,ie-val-32,4,0,3,3,0,0,0
+DeepSeek Flash,ie-val-40,4,0,2,2,0,0,0
+DeepSeek Flash,knowledge-val-173,6,0,3,3,0,0,0
+DeepSeek Flash,knowledge-val-59,4,0,2,2,0,0,0
+DeepSeek Flash,numeric-val-65,1,0,1,1,0,0,1
+DeepSeek Flash,numeric-val-66,1,0,1,1,0,0,1
+DeepSeek Flash,numeric-val-98,2,2,1,0,1,1,0
+Qwen3.8-Flash,ie-val-103,3,1,3,2,0,0,1
+Qwen3.8-Flash,ie-val-107,3,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-11,10,3,5,3,1,0,0
+Qwen3.8-Flash,ie-val-110,3,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-114,3,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-115,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-120,3,2,2,1,1,0,0
+Qwen3.8-Flash,ie-val-126,3,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-134,5,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-142,3,0,3,3,0,0,1
+Qwen3.8-Flash,ie-val-143,4,2,4,2,0,0,1
+Qwen3.8-Flash,ie-val-146,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-147,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-148,4,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-157,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-160,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-163,4,2,2,1,1,0,0
+Qwen3.8-Flash,ie-val-165,5,2,2,0,0,0,0
+Qwen3.8-Flash,ie-val-167,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-170,5,2,3,1,0,0,0
+Qwen3.8-Flash,ie-val-176,4,0,1,1,0,0,0
+Qwen3.8-Flash,ie-val-178,4,3,2,1,2,0,0
+Qwen3.8-Flash,ie-val-180,5,4,5,1,0,0,1
+Qwen3.8-Flash,ie-val-181,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-184,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-186,4,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-19,3,2,2,0,0,0,0
+Qwen3.8-Flash,ie-val-190,3,1,3,2,0,0,1
+Qwen3.8-Flash,ie-val-194,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-195,4,1,3,2,0,0,0
+Qwen3.8-Flash,ie-val-197,4,0,3,3,0,0,0
+Qwen3.8-Flash,ie-val-200,4,1,2,2,1,0,0
+Qwen3.8-Flash,ie-val-203,3,1,1,1,1,0,0
+Qwen3.8-Flash,ie-val-206,3,1,2,1,0,0,0
+Qwen3.8-Flash,ie-val-218,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-220,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-223,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-225,5,1,4,3,0,0,0
+Qwen3.8-Flash,ie-val-228,3,0,3,3,0,0,1
+Qwen3.8-Flash,ie-val-235,4,3,3,1,1,0,0
+Qwen3.8-Flash,ie-val-237,3,1,3,2,0,0,1
+Qwen3.8-Flash,ie-val-238,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-245,4,2,1,1,2,0,0
+Qwen3.8-Flash,ie-val-248,3,1,1,0,0,0,0
+Qwen3.8-Flash,ie-val-249,3,2,3,1,0,0,1
+Qwen3.8-Flash,ie-val-30,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-32,4,0,2,2,0,0,0
+Qwen3.8-Flash,ie-val-33,5,2,3,1,0,0,0
+Qwen3.8-Flash,ie-val-35,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-40,4,0,4,4,0,0,1
+Qwen3.8-Flash,ie-val-71,3,1,3,2,0,0,1
+Qwen3.8-Flash,ie-val-76,4,3,3,1,1,0,0
+Qwen3.8-Flash,ie-val-87,4,2,3,2,1,0,0
+Qwen3.8-Flash,ie-val-9,2,1,2,1,0,0,1
+Qwen3.8-Flash,ie-val-93,3,2,2,1,1,0,0
+Qwen3.8-Flash,ie-val-96,2,0,2,2,0,0,1
+Qwen3.8-Flash,ie-val-97,2,1,2,1,0,0,1
+Qwen3.8-Flash,knowledge-val-102,3,1,1,1,1,0,0
+Qwen3.8-Flash,knowledge-val-103,2,2,2,0,0,1,1
+Qwen3.8-Flash,knowledge-val-113,4,2,2,1,1,0,0
+Qwen3.8-Flash,knowledge-val-117,3,2,3,1,0,0,1
+Qwen3.8-Flash,knowledge-val-12,3,1,2,2,1,0,0
+Qwen3.8-Flash,knowledge-val-123,5,2,4,3,1,0,0
+Qwen3.8-Flash,knowledge-val-136,2,1,2,1,0,0,1
+Qwen3.8-Flash,knowledge-val-14,7,1,3,2,0,0,0
+Qwen3.8-Flash,knowledge-val-143,3,1,2,1,0,0,0
+Qwen3.8-Flash,knowledge-val-144,5,1,3,3,1,0,0
+Qwen3.8-Flash,knowledge-val-15,3,1,2,1,0,0,0
+Qwen3.8-Flash,knowledge-val-151,4,2,3,1,0,0,0
+Qwen3.8-Flash,knowledge-val-163,4,3,3,0,0,0,0
+Qwen3.8-Flash,knowledge-val-164,2,1,1,0,0,0,0
+Qwen3.8-Flash,knowledge-val-165,4,1,2,2,1,0,0
+Qwen3.8-Flash,knowledge-val-166,4,1,3,2,0,0,0
+Qwen3.8-Flash,knowledge-val-170,4,0,2,2,0,0,0
+Qwen3.8-Flash,knowledge-val-171,4,1,3,2,0,0,0
+Qwen3.8-Flash,knowledge-val-173,6,0,3,3,0,0,0
+Qwen3.8-Flash,knowledge-val-175,4,3,4,1,0,0,1
+Qwen3.8-Flash,knowledge-val-185,4,0,0,0,0,0,0
+Qwen3.8-Flash,knowledge-val-192,2,1,2,1,0,0,1
+Qwen3.8-Flash,knowledge-val-2,5,0,4,4,0,0,0
+Qwen3.8-Flash,knowledge-val-27,2,0,2,2,0,0,1
+Qwen3.8-Flash,knowledge-val-28,4,2,2,0,0,0,0
+Qwen3.8-Flash,knowledge-val-3,3,1,1,0,0,0,0
+Qwen3.8-Flash,knowledge-val-32,4,0,1,1,0,0,0
+Qwen3.8-Flash,knowledge-val-35,3,3,3,0,0,1,1
+Qwen3.8-Flash,knowledge-val-36,6,1,2,1,0,0,0
+Qwen3.8-Flash,knowledge-val-40,3,2,3,1,0,0,1
+Qwen3.8-Flash,knowledge-val-41,3,2,2,0,0,0,0
+Qwen3.8-Flash,knowledge-val-44,4,1,3,2,0,0,0
+Qwen3.8-Flash,knowledge-val-46,5,2,5,3,0,0,1
+Qwen3.8-Flash,knowledge-val-49,4,3,4,1,0,0,1
+Qwen3.8-Flash,knowledge-val-50,3,3,3,0,0,1,1
+Qwen3.8-Flash,knowledge-val-51,4,1,3,2,0,0,0
+Qwen3.8-Flash,knowledge-val-52,5,1,2,2,1,0,0
+Qwen3.8-Flash,knowledge-val-54,4,3,3,0,0,0,0
+Qwen3.8-Flash,knowledge-val-55,5,1,2,1,0,0,0
+Qwen3.8-Flash,knowledge-val-56,6,3,2,0,1,0,0
+Qwen3.8-Flash,knowledge-val-59,4,0,2,2,0,0,0
+Qwen3.8-Flash,knowledge-val-6,3,2,2,1,1,0,0
+Qwen3.8-Flash,knowledge-val-62,5,3,4,2,1,0,0
+Qwen3.8-Flash,knowledge-val-65,5,2,3,1,0,0,0
+Qwen3.8-Flash,knowledge-val-69,4,3,3,1,1,0,0
+Qwen3.8-Flash,knowledge-val-80,6,0,3,3,0,0,0
+Qwen3.8-Flash,knowledge-val-84,3,2,3,1,0,0,1
+Qwen3.8-Flash,knowledge-val-87,4,2,3,2,1,0,0
+Qwen3.8-Flash,knowledge-val-90,5,1,3,2,0,0,0
+Qwen3.8-Flash,knowledge-val-92,4,2,2,0,0,0,0
+Qwen3.8-Flash,knowledge-val-96,3,1,3,2,0,0,1
+Qwen3.8-Flash,knowledge-val-98,4,1,1,1,1,0,0
+Qwen3.8-Flash,numeric-val-139,1,0,1,1,0,0,1
+Qwen3.8-Flash,numeric-val-166,2,2,2,0,0,1,1
+Qwen3.8-Flash,numeric-val-183,2,1,1,1,1,0,0
+Qwen3.8-Flash,numeric-val-184,2,1,2,1,0,0,1
+Qwen3.8-Flash,numeric-val-216,2,1,2,1,0,0,1
+Qwen3.8-Flash,numeric-val-22,2,2,2,0,0,1,1
+Qwen3.8-Flash,numeric-val-223,2,1,2,1,0,0,1
+Qwen3.8-Flash,numeric-val-230,2,2,1,0,1,1,0
+Qwen3.8-Flash,numeric-val-25,3,3,2,0,1,1,0
+Qwen3.8-Flash,numeric-val-37,4,2,3,1,0,0,0
+Qwen3.8-Flash,numeric-val-65,1,0,1,1,0,0,1
+Qwen3.8-Flash,numeric-val-66,1,0,1,1,0,0,1
+Qwen3.8-Flash,numeric-val-77,5,3,1,0,2,0,0
+Qwen3.8-Flash,numeric-val-86,1,0,1,1,0,0,1

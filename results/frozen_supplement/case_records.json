@@ -1,0 +1,151 @@
+[
+  {
+    "table": 7,
+    "example_id": "ie-val-184",
+    "backbone": "DeepSeek Flash",
+    "configuration": "ReAct",
+    "searches": 2,
+    "prediction": "entailed",
+    "record_type": "answer_excerpt",
+    "explanation": "The filing states the Term Loan had an outstanding amount of $219.4 million, discounts and unamortized deferred financing fees of $3.3 million, and a net amount outstanding of $216.1 million as of December 31, 2023, and that the approximate book value of assets held as collateral under the Term Loan was $780 million as of December 31, 2023. All figures, period, and conditions in the statement align with the evidence.",
+    "cited_blocks": [
+      135,
+      323,
+      133
+    ]
+  },
+  {
+    "table": 7,
+    "example_id": "ie-val-184",
+    "backbone": "DeepSeek Flash",
+    "configuration": "ReAct + shared reranker",
+    "searches": 0,
+    "prediction": "refuted",
+    "record_type": "answer_excerpt",
+    "explanation": "The term loan figures ($219.4M outstanding, $3.3M discounts/unamortized deferred financing fees, $216.1M net) are directly supported by the filing. However, the statement's additional condition that the term loan 'was secured by assets with a book value of approximately $780 million' is not supported by any delivered evidence; the filing does not disclose a $780 million collateral book value for the term loan. The compound statement therefore fails on the collateral condition.",
+    "cited_blocks": [
+      135,
+      323,
+      310
+    ]
+  },
+  {
+    "table": 7,
+    "example_id": "ie-val-184",
+    "backbone": "DeepSeek Flash",
+    "configuration": "ReAct + Merged Reranker",
+    "searches": 1,
+    "prediction": "entailed",
+    "record_type": "scoring_fields",
+    "preliminary": "entailed",
+    "reviewed": false
+  },
+  {
+    "table": 7,
+    "example_id": "ie-val-184",
+    "backbone": "DeepSeek Flash",
+    "configuration": "Full",
+    "searches": 1,
+    "prediction": "entailed",
+    "record_type": "final_answer_fields",
+    "explanation": "The Term Loan key-terms table as of December 31, 2023 shows Outstanding $219.4M, Discounts and unamortized deferred financing fees $3.3M, and Net amount outstanding $216.1M, matching the statement. The Term Loan collateral disclosure states the approximate book value of assets held as collateral under the Term Loan was $780 million as of December 31, 2023, matching the secured-by clause. All compound conditions align.",
+    "citations": [
+      {
+        "source_id": "s-4782ba7dd9b026cd6504a259",
+        "block": 135
+      },
+      {
+        "source_id": "s-4ea837c42e5474690aaacad9",
+        "block": 323
+      },
+      {
+        "source_id": "s-91f0e674389333076c89e805",
+        "block": 133
+      },
+      {
+        "source_id": "s-488864d09e4577455b0aa41d",
+        "block": 321
+      }
+    ]
+  },
+  {
+    "table": 8,
+    "example_id": "numeric-val-128",
+    "backbone": "DeepSeek Flash",
+    "configuration": "ReAct",
+    "searches": 1,
+    "prediction": "refuted",
+    "record_type": "answer_excerpt",
+    "explanation": "The three redemption totals do sum to $224,454,409, but the statement mischaracterizes this as the net decrease in the trust account balance. The disclosed trust account fair value fell from $237,537,270 (Dec 31, 2022) to $72,731,536 (Dec 31, 2023), a decrease of $164,805,734—not $224,454,409. The $224.45M figure is the sum of redemption payments, not the trust account's net cash decrease, so the statement conflates total redemptions with the trust balance decline.",
+    "cited_blocks": [
+      5,
+      67
+    ]
+  },
+  {
+    "table": 8,
+    "example_id": "numeric-val-128",
+    "backbone": "DeepSeek Flash",
+    "configuration": "ReAct + shared reranker",
+    "searches": 0,
+    "prediction": "entailed",
+    "record_type": "answer_excerpt",
+    "explanation": "The three redemption totals disclosed in the filing ($94,489,075 + $79,652,874 + $50,312,460) sum to $224,454,409, matching the stated decrease in trust account cash due to the series of stockholder redemptions from February 2023 to February 2024.",
+    "cited_blocks": [
+      5,
+      67,
+      100
+    ]
+  },
+  {
+    "table": 8,
+    "example_id": "numeric-val-128",
+    "backbone": "DeepSeek Flash",
+    "configuration": "ReAct + Merged Reranker",
+    "searches": 0,
+    "prediction": "refuted",
+    "record_type": "scoring_fields",
+    "preliminary": "refuted",
+    "reviewed": true
+  },
+  {
+    "table": 8,
+    "example_id": "numeric-val-128",
+    "backbone": "DeepSeek Flash",
+    "configuration": "Full",
+    "searches": 0,
+    "prediction": "entailed",
+    "record_type": "final_answer_fields",
+    "explanation": "The three trust-account redemption withdrawals sum to $224,454,409: $94,489,075 (Feb 2023) + $79,652,874 (Aug 2023) + $50,312,460 (Feb 2024) = $224,454,409, matching the claimed decrease due to stockholder redemptions from February 2023 to February 2024.",
+    "citations": [
+      {
+        "source_id": "s-2e4b7563b378cabdcf486da1",
+        "block": 5
+      },
+      {
+        "source_id": "s-738fc056fab5f0a84d49c6d8",
+        "block": 67
+      }
+    ],
+    "withdrawals": [
+      {
+        "block": 5,
+        "start": 4460,
+        "end": 4471,
+        "text": "$94,489,075"
+      },
+      {
+        "block": 5,
+        "start": 4594,
+        "end": 4605,
+        "text": "$79,652,874"
+      },
+      {
+        "block": 5,
+        "start": 4727,
+        "end": 4738,
+        "text": "$50,312,460"
+      }
+    ]
+  }
+]

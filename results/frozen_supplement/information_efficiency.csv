@@ -1,4 +1,4 @@
-backbone,configuration,n,I_bits,H_residual_bits,delta_I_base_bits,table6_mean_tokens,bits_per_token,bits_per_100k_tokens,online_requests,requests_per_100_claims,delta_I_per_request_per_100_claims,net_bits_per_request
+backbone,configuration,n,I_bits,H_residual_bits,delta_I_base_bits,mean_backbone_tokens,bits_per_token,bits_per_100k_tokens,online_requests,requests_per_100_claims,delta_I_per_request_per_100_claims,net_bits_per_request
 Qwen3.5-27B,Direct,700,0.102210609806,0.897789390194,-0.097383350856,3600,0.000028391836,2.839183605717,0,0.000000000000,,
 Qwen3.5-27B,Base,700,0.199593960662,0.800406039338,0.000000000000,30000,0.000006653132,0.665313202205,0,0.000000000000,,
 Qwen3.5-27B,Skill,700,0.216868580679,0.783131419321,0.017274620017,31900,0.000006798388,0.679838810905,0,0.000000000000,,
